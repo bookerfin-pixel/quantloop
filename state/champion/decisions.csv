@@ -17507,3 +17507,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1795961442,champion,DOGE,0.057356,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return +0.86% not above entry band +1.0%,0.34
 1795961442,champion,DOT,0.639,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -4.72% not above entry band +1.0%,1.565
 1795961442,champion,LTC,43.865,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return +0.39% not above entry band +1.0%,1.14
+1795965042,champion,BTC,59881.25,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -1.29% not above entry band +1.0%,0.008
+1795965042,champion,ETH,1656.655,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -2.34% not above entry band +1.0%,0.03
+1795965042,champion,SOL,71.935,0.25,0.25,0.0,buy,enter long: 72h return +1.30% vs entry band +1.0% and price above 24h EMA; realised vol 74% -> weight 0.25,0.695
+1795965042,champion,ADA,0.145162,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -2.33% not above entry band +1.0%,1.929
+1795965042,champion,AVAX,6.4745,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -1.58% not above entry band +1.0%,2.317
+1795965042,champion,LINK,9.258405,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return +0.98% not above entry band +1.0%,2.09
+1795965042,champion,XRP,0.945375,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -0.46% not above entry band +1.0%,0.053
+1795965042,champion,DOGE,0.057991,0.25,0.25,0.0,buy,enter long: 72h return +1.89% vs entry band +1.0% and price above 24h EMA; realised vol 70% -> weight 0.25,0.586
+1795965042,champion,DOT,0.6391,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -4.24% not above entry band +1.0%,1.565
+1795965042,champion,LTC,44.11,0.25,0.25,0.0,buy,enter long: 72h return +1.52% vs entry band +1.0% and price above 24h EMA; realised vol 67% -> weight 0.25,2.267
