@@ -469,6 +469,11 @@
   "result": "added 1105 days; closes differ by 0.18% at the median and 1.00% at the ninth decile over 31 days",
   "want_from": 1636156800
  },
+ "FUN": {
+  "at": 1795939000,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638230400
+ },
  "G": {
   "at": 1793515806,
   "result": "added 162 days; closes differ by 0.53% at the median and 2.11% at the ninth decile over 31 days",
@@ -885,9 +890,9 @@
   "want_from": 1636761600
  },
  "PORTAL": {
-  "at": 1795854340,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638144000
+  "at": 1795939000,
+  "result": "not listed",
+  "want_from": 1638230400
  },
  "POWR": {
   "at": 1793515806,
@@ -1138,6 +1143,11 @@
   "at": 1792905418,
   "result": "added 0 days; closes differ by 0.49% at the median and 1.22% at the ninth decile over 31 days",
   "want_from": 1635206400
+ },
+ "TRU": {
+  "at": 1795939000,
+  "result": "added 1105 days; closes differ by 0.33% at the median and 1.01% at the ninth decile over 31 days",
+  "want_from": 1638230400
  },
  "TRUMP": {
   "at": 1791378076,

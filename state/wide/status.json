@@ -1,25 +1,27 @@
 {
  "coinbase": {
-  "coins": 0,
-  "days_added": 0,
+  "coins": 1,
+  "days_added": 1105,
   "failed": [],
   "mismatch": [],
-  "not_listed": 3
+  "not_listed": 2
  },
  "funding": {
-  "days_added": 451,
+  "days_added": 453,
   "failed": [],
-  "symbols": 85
+  "symbols": 86
  },
  "kraken": {
-  "days_added": 989,
+  "days_added": 1317,
   "failed": [],
   "joined_today": [
-   "PORTAL"
+   "BFI",
+   "FUN",
+   "TRU"
   ],
-  "listed": 270,
-  "on_the_list": 271,
-  "pairs_read": 270,
+  "listed": 273,
+  "on_the_list": 274,
+  "pairs_read": 273,
   "pegged_skipped": [
    "AUSD",
    "CASH",
@@ -35,10 +37,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 174,
+  "qualified_today": 155,
   "quoted": 636,
   "quotes_failed": "",
-  "quotes_written": 270,
+  "quotes_written": 273,
   "unquoted": [],
   "usd_pairs": 639
  },
@@ -55,7 +57,7 @@
    "ok": true
   }
  },
- "ran": 1795854340,
- "ran_utc": "2026-11-28 08:25Z",
+ "ran": 1795939000,
+ "ran_utc": "2026-11-29 07:56Z",
  "settings_not_used": []
 }
