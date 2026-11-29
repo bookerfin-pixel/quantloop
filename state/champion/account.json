@@ -3,7 +3,7 @@
   "created_at": 1789530957,
   "day": "2026-11-29",
   "day_open_equity": 7066.078138115119,
-  "equity_rows": 1758,
+  "equity_rows": 1759,
   "fees_paid": 770.064380293891,
   "fills_day": {
     "counts": {
@@ -16,8 +16,8 @@
   },
   "halted_day": "2026-11-05",
   "initial_cash": 10000.0,
-  "last_bar": 1795942800,
-  "last_run_ts": 1795947045,
+  "last_bar": 1795946400,
+  "last_run_ts": 1795950652,
   "marks": {},
   "n_trades": 567,
   "name": "champion",
