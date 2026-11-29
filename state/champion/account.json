@@ -3,7 +3,7 @@
   "created_at": 1789530957,
   "day": "2026-11-29",
   "day_open_equity": 7066.078138115119,
-  "equity_rows": 1770,
+  "equity_rows": 1771,
   "fees_paid": 778.6769284954054,
   "fills_day": {
     "counts": {
@@ -16,12 +16,12 @@
   },
   "halted_day": "2026-11-05",
   "initial_cash": 10000.0,
-  "last_bar": 1795986000,
-  "last_run_ts": 1795990249,
+  "last_bar": 1795989600,
+  "last_run_ts": 1795993842,
   "marks": {
     "DOGE": [
-      0.05656185,
-      1795990249
+      0.0563114,
+      1795993842
     ]
   },
   "n_trades": 572,
