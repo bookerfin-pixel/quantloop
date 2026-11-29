@@ -569,3 +569,5 @@ ts,account,pair,side,qty,price,ref_price,notional,fee,slippage_cost,reason,equit
 1795965042,champion,SOL,buy,24.16991143,71.9709675,71.935,1739.5319103,1.73953191,0.86933129,enter long: 72h return +1.30% vs entry band +1.0% and price above 24h EMA; realised vol 74% -> weight 0.25,6955.51877799,0.69507194,5.0
 1795965042,champion,DOGE,buy,29981.80013673,0.0580196,0.0579906,1739.5319103,1.73953191,0.86933129,enter long: 72h return +1.89% vs entry band +1.0% and price above 24h EMA; realised vol 70% -> weight 0.25,6952.9099148,0.58630192,5.0
 1795965042,champion,LTC,buy,39.41651732,44.132055,44.11,1739.5319103,1.73953191,0.86933129,enter long: 72h return +1.52% vs entry band +1.0% and price above 24h EMA; realised vol 67% -> weight 0.25,6950.3010516,2.26705962,5.0
+1795990249,champion,SOL,sell,24.16991143,70.22487,70.26,1697.32888837,1.69732889,0.84908899,exit: 72h return -1.24% fell below exit band -1.0%,6823.24327452,1.42328494,5.0
+1795990249,champion,LTC,sell,39.41651732,43.0434675,43.065,1696.62358225,1.69662358,0.84873616,exit: 72h return -1.86% fell below exit band -1.0%,6820.69791478,1.16103564,5.0
