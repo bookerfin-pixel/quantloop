@@ -13459,3 +13459,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796019048,challenger3,DOGE,0.057548,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 0.05142 not a higher low vs prior low 0.05611 (need +10.0%),0.139
 1796019048,challenger3,DOT,0.63195,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 0.6237 not a higher low vs prior low 0.6911 (need +10.0%),0.791
 1796019048,challenger3,LTC,43.455,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 38.05 not a higher low vs prior low 41.37 (need +10.0%),1.151
+1796022644,challenger3,BTC,59935.55,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 5.57e+04 not a higher low vs prior low 6.145e+04 (need +10.0%),0.008
+1796022644,challenger3,ETH,1669.485,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 1559 not a higher low vs prior low 1725 (need +10.0%),0.03
+1796022644,challenger3,SOL,71.925,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 65.36 not a higher low vs prior low 67.82 (need +10.0%),0.695
+1796022644,challenger3,ADA,0.144599,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 0.1347 not a higher low vs prior low 0.1437 (need +10.0%),2.559
+1796022644,challenger3,AVAX,6.432,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 6.093 not a higher low vs prior low 6.828 (need +10.0%),3.109
+1796022644,challenger3,LINK,9.11393,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 8.043 not a higher low vs prior low 8.677 (need +10.0%),1.745
+1796022644,challenger3,XRP,0.94613,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 0.8707 not a higher low vs prior low 0.8979 (need +10.0%),0.211
+1796022644,challenger3,DOGE,0.057831,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 0.05142 not a higher low vs prior low 0.05611 (need +10.0%),0.052
+1796022644,challenger3,DOT,0.6369,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 0.6237 not a higher low vs prior low 0.6911 (need +10.0%),1.57
+1796022644,challenger3,LTC,43.585,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: low 38.05 not a higher low vs prior low 41.37 (need +10.0%),1.147
