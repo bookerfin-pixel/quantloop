@@ -199,6 +199,11 @@
   "result": "added 0 days; closes differ by 0.15% at the median and 0.44% at the ninth decile over 31 days",
   "want_from": 1636934400
  },
+ "BFI": {
+  "at": 1796029148,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638316800
+ },
  "BIGTIME": {
   "at": 1795597672,
   "result": "added 420 days; closes differ by 0.34% at the median and 1.19% at the ninth decile over 31 days",
@@ -344,6 +349,11 @@
   "result": "no candles",
   "want_from": 1637971200
  },
+ "DCR": {
+  "at": 1796029148,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638316800
+ },
  "DEEP": {
   "at": 1795683171,
   "result": "no candles",
@@ -424,6 +434,11 @@
   "result": "no candles",
   "want_from": 1633910400
  },
+ "EUL": {
+  "at": 1796029148,
+  "result": "no candles, to be asked once more",
+  "want_from": 1638316800
+ },
  "EUROP": {
   "at": 1793690049,
   "result": "not listed",
@@ -443,6 +458,11 @@
   "at": 1791378076,
   "result": "added 1105 days; closes differ by 0.06% at the median and 0.22% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "FIGHT": {
+  "at": 1796029148,
+  "result": "added 0 days; closes differ by 0.38% at the median and 1.32% at the ninth decile over 31 days",
+  "want_from": 1638316800
  },
  "FIL": {
   "at": 1791378076,
@@ -470,9 +490,9 @@
   "want_from": 1636156800
  },
  "FUN": {
-  "at": 1795939000,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638230400
+  "at": 1796029148,
+  "result": "not listed",
+  "want_from": 1638316800
  },
  "G": {
   "at": 1793515806,
@@ -809,6 +829,11 @@
   "result": "added 517 days; closes differ by 0.32% at the median and 0.90% at the ninth decile over 31 days",
   "want_from": 1634169600
  },
+ "PACT": {
+  "at": 1796029148,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638316800
+ },
  "PARTI": {
   "at": 1793427378,
   "result": "not listed",
@@ -983,6 +1008,11 @@
   "at": 1792991790,
   "result": "added 0 days; closes differ by 0.31% at the median and 0.66% at the ninth decile over 31 days",
   "want_from": 1635292800
+ },
+ "ROBO": {
+  "at": 1796029148,
+  "result": "added 4 days; closes differ by 0.30% at the median and 0.93% at the ninth decile over 31 days",
+  "want_from": 1638316800
  },
  "RSR": {
   "at": 1791940519,
