@@ -1,8 +1,8 @@
 {
- "basket": -0.013617011338103446,
- "confidence": 0.10369703609022425,
+ "basket": -0.012658396334423117,
+ "confidence": 0.10356879248518733,
  "costs": 0.0,
- "days": 5,
+ "days": 6,
  "early_kill_day": null,
  "exposure": 0.0,
  "fills": 0,
@@ -10,10 +10,10 @@
  "max_drawdown": 0.0,
  "net": 0.0,
  "seen": "2026-11-24",
- "skill": 0.003582283377438073,
- "skill_t": 0.3180111475884068,
+ "skill": 0.0033312391025463696,
+ "skill_t": 0.29915118398604174,
  "slot": null,
  "strategy": "daily_trend",
- "usual": 0.26307412753737247,
+ "usual": 0.26316438627280386,
  "version": 1
 }
