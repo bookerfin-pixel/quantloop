@@ -1,31 +1,36 @@
 {
-  "cash": 5133.362556491955,
+  "cash": 3411.922426870128,
   "created_at": 1789530957,
-  "day": "2026-11-30",
-  "day_open_equity": 6847.672540362411,
-  "equity_rows": 1795,
-  "fees_paid": 782.112237359985,
+  "day": "2026-12-01",
+  "day_open_equity": 6878.881636850456,
+  "equity_rows": 1796,
+  "fees_paid": 783.8319577691976,
   "fills_day": {
     "counts": {
-      "DOGE": 2
+      "SOL": 1
     },
-    "day": "2026-11-30"
+    "day": "2026-12-01"
   },
   "halted_day": "2026-11-05",
   "initial_cash": 10000.0,
-  "last_bar": 1796076000,
-  "last_run_ts": 1796080250,
+  "last_bar": 1796079600,
+  "last_run_ts": 1796083851,
   "marks": {
     "DOGE": [
-      0.059032749999999995,
-      1796080250
+      0.059054499999999996,
+      1796083851
+    ],
+    "SOL": [
+      72.245,
+      1796083851
     ]
   },
-  "n_trades": 574,
+  "n_trades": 575,
   "name": "champion",
   "positions": {
-    "DOGE": 29557.765798685974
+    "DOGE": 29557.765798685974,
+    "SOL": 23.7921098861271
   },
-  "slippage_paid": 399.0636611443496,
+  "slippage_paid": 399.923091633711,
   "strategy_sig": "params:\n  ema_exit_buffer: 0.02\n  ema_hours: 24\n  entry_return: 0.01\n  exit_return: -0.01\n  lookback_hours: 72\n  max_weight: 0.25\n  target_vol_annual: 0.3\n  vol_lookback_hours: 168\nstrategy: ts_momentum\n"
 }
