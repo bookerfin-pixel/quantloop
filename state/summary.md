@@ -1,4 +1,4 @@
-# quantloop summary — generated 2026-12-01 05:11Z
+# quantloop summary — generated 2026-12-01 06:10Z
 
 Cost model: fee 10 bps + slippage 5 bps per side (~30 bps per round trip). Pairs: BTC, ETH, SOL, ADA, AVAX, LINK, XRP, DOGE, DOT, LTC. Paper only.
 
@@ -22,21 +22,21 @@ Cost model: fee 10 bps + slippage 5 bps per side (~30 bps per round trip). Pairs
 - challenger1: idle, holds cash (free for a hypothesis)
 - challenger2: idle, holds cash (free for a hypothesis)
 - challenger3: testing H5 since 2026-10-05 22:23Z, day 56.3 of 60, 3.7 days until the verdict (one look at day 60: promoted, killed, or kept 60 more days if its trades are of value and it does not pass)
-  so far: champion -37.86% (max drawdown -38.94%, 398 fills) vs challenger3 -1.27% (max drawdown -1.52%, 10 fills)
+  so far: champion -37.98% (max drawdown -38.94%, 398 fills) vs challenger3 -1.27% (max drawdown -1.52%, 10 fills)
   skill (net return minus the basket held at the strategy's usual exposure): champion -17.01% (usual 0.55, this window 0.35) vs challenger3 -0.20% (usual 0.03, this window 0.01); the rule compares on skill, daily edge t +2.10 over 56 days
   trades: its 1 finished trade made -1.27% of its starting equity after costs (0 won, 1 lost), and a test that does not pass the rule is kept only when they have made money
-  confidence: 9% that this is a real edge (every idea starts at 10%; the daily skill t is -0.00 over 56 days)
+  confidence: 9% that this is a real edge (every idea starts at 10%; the daily skill t is +0.01 over 56 days)
   fills: 10 in 56.3 days, 8 of them in the hour it began; at this pace about 12 by day 120, under the 30 a promotion needs. Trading little does not end a test by itself: day 60 keeps a test whose trades are of value and kills one whose are not, and a test that is kept and still short of 30 fills at its verdict ends unproven, not promoted
   two look rule (measured, not applied to this test): on today's numbers it would be killed at day 60, the same as under its own rule
   against cash (measured, not applied to this test): by its one look rule, on today's numbers it would be killed at day 60, the same as against the champion
-  market over the window: BTC -29.62%, equal weight basket of 10 pairs -37.96%, basket max drawdown -45%, basket realised vol 63% annualised
+  market over the window: BTC -29.74%, equal weight basket of 10 pairs -38.20%, basket max drawdown -45%, basket realised vol 63% annualised
 - challenger4: testing H6, judged against cash since 2026-10-15 23:10Z, day 46.3 of 120, 73.7 days until the verdict, first look at day 60 (two look rule)
-  so far: cash +0.00% (holds nothing) vs challenger4 -21.29% (max drawdown -28.22%, 71 fills)
-  skill (net return minus the basket held at the strategy's usual exposure): cash +0.00% (holds nothing) vs challenger4 -5.17% (usual 0.53, this window 0.80); the rule compares on skill, daily edge t -0.50 over 46 days
+  so far: cash +0.00% (holds nothing) vs challenger4 -21.30% (max drawdown -28.22%, 71 fills)
+  skill (net return minus the basket held at the strategy's usual exposure): cash +0.00% (holds nothing) vs challenger4 -5.04% (usual 0.53, this window 0.80); the rule compares on skill, daily edge t -0.48 over 46 days
   judged against cash: its drawdown guard is set against the equal weight basket's worst fall in the window, -38.92% so far
   trades: its 25 finished trades made -22.95% of its starting equity after costs (4 won, 21 lost, 19 of them closed by the daily loss halt or a strategy error), and a test that does not pass the rule is kept only when they have made money
-  confidence: 7% that this is a real edge (every idea starts at 10%; the daily skill t is -0.50 over 46 days)
-  market over the window: BTC -26.54%, equal weight basket of 10 pairs -30.52%, basket max drawdown -39%, basket realised vol 63% annualised
+  confidence: 7% that this is a real edge (every idea starts at 10%; the daily skill t is -0.48 over 46 days)
+  market over the window: BTC -26.66%, equal weight basket of 10 pairs -30.78%, basket max drawdown -39%, basket realised vol 63% annualised
 - free slots: challenger1, challenger2
 - shadow: none (no promotion within the last window)
 - interim readings are not verdicts. A test is ruled on at its looks, day 60 and day 120, and before them only by an early kill
@@ -49,25 +49,15 @@ retired by Fin (configs/risk.yaml, retired_champions): the champion's title is c
 
 params: {"ema_exit_buffer": 0.02, "ema_hours": 24, "entry_return": 0.01, "exit_return": -0.01, "lookback_hours": 72, "max_weight": 0.25, "target_vol_annual": 0.3, "vol_lookback_hours": 168}
 
-- equity 6,905.14 (started 10,000 at 2026-09-16 03:55Z), net -30.95% since start
-- 24h +0.80%, 7d -6.06%, 30d -20.42%, max drawdown -45.52%
+- equity 6,891.66 (started 10,000 at 2026-09-16 03:55Z), net -31.08% since start
+- 24h +0.48%, 7d -5.97%, 30d -20.59%, max drawdown -45.52%
 - fills 587 total, 86 in the last 7d
-- costs 1,197.08 (fees 792.72 + slippage 404.37); gross pnl -1,897.78; cost coverage -1.59
+- costs 1,197.08 (fees 792.72 + slippage 404.37); gross pnl -1,911.26; cost coverage -1.60
 - cash -0.00; positions: ADA 6539.35, AVAX 148.528, DOGE 16441.3, DOT 1467.92, ETH 0.583283, LINK 105.32, SOL 13.4502
-- last run 2026-12-01 05:10Z; halted today: False
+- last run 2026-12-01 06:10Z; halted today: False
 
 last decisions (newest last):
 
-- 2026-12-01 04:10Z SOL sell target 0.14 (held 0.20) — stay long: 72h return +3.06% vs exit band -1.0% and price above 24h EMA; realised vol 62% -> weight 0.25
-- 2026-12-01 04:10Z ADA sell target 0.14 (held 0.20) — stay long: 72h return +2.51% vs exit band -1.0% and price above 24h EMA; realised vol 70% -> weight 0.25
-- 2026-12-01 04:10Z AVAX buy target 0.14 (held 0.00) — enter long: 72h return +1.32% vs entry band +1.0% and price above 24h EMA; realised vol 63% -> weight 0.25
-- 2026-12-01 04:10Z LINK buy target 0.14 (held 0.00) — enter long: 72h return +1.90% vs entry band +1.0% and price above 24h EMA; realised vol 66% -> weight 0.25
-- 2026-12-01 04:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: 72h return +0.65% not above entry band +1.0%
-- 2026-12-01 04:10Z DOGE sell target 0.14 (held 0.20) — stay long: 72h return +4.67% vs exit band -1.0% and price above 24h EMA; realised vol 65% -> weight 0.25
-- 2026-12-01 04:10Z DOT sell target 0.14 (held 0.20) — stay long: 72h return +2.72% vs exit band -1.0% and price above 24h EMA; realised vol 73% -> weight 0.25
-- 2026-12-01 04:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: 72h return -0.85% not above entry band +1.0%
-- 2026-12-01 05:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: 72h return +0.89% not above entry band +1.0%
-- 2026-12-01 05:10Z ETH hold target 0.14 (held 0.14) — hold: weight change -0.000 below threshold 0.05 | stay long: 72h return +2.20% vs exit band -1.0% and price above 24h EMA; realised vol 5...
 - 2026-12-01 05:10Z SOL hold target 0.14 (held 0.14) — hold: weight change +0.000 below threshold 0.05 | stay long: 72h return +2.67% vs exit band -1.0% and price above 24h EMA; realised vol 6...
 - 2026-12-01 05:10Z ADA hold target 0.14 (held 0.14) — hold: weight change +0.000 below threshold 0.05 | stay long: 72h return +2.78% vs exit band -1.0% and price above 24h EMA; realised vol 6...
 - 2026-12-01 05:10Z AVAX hold target 0.14 (held 0.14) — hold: weight change -0.000 below threshold 0.05 | stay long: 72h return +1.43% vs exit band -1.0% and price above 24h EMA; realised vol 6...
@@ -76,18 +66,28 @@ last decisions (newest last):
 - 2026-12-01 05:10Z DOGE hold target 0.14 (held 0.14) — hold: weight change +0.000 below threshold 0.05 | stay long: 72h return +4.64% vs exit band -1.0% and price above 24h EMA; realised vol 6...
 - 2026-12-01 05:10Z DOT hold target 0.14 (held 0.14) — hold: weight change +0.000 below threshold 0.05 | stay long: 72h return +2.57% vs exit band -1.0% and price above 24h EMA; realised vol 7...
 - 2026-12-01 05:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: 72h return -1.37% not above entry band +1.0%
+- 2026-12-01 06:10Z BTC none target 0.12 (held 0.00) — waits for cash: the book is fully invested and no position is far enough above its target to trim, so this buy fills when an exit or a bi...
+- 2026-12-01 06:10Z ETH hold target 0.12 (held 0.14) — hold: weight change -0.019 below threshold 0.05 | stay long: 72h return +2.50% vs exit band -1.0% and price above 24h EMA; realised vol 5...
+- 2026-12-01 06:10Z SOL hold target 0.12 (held 0.14) — hold: weight change -0.018 below threshold 0.05 | stay long: 72h return +3.09% vs exit band -1.0% and price above 24h EMA; realised vol 6...
+- 2026-12-01 06:10Z ADA hold target 0.12 (held 0.14) — hold: weight change -0.018 below threshold 0.05 | stay long: 72h return +3.48% vs exit band -1.0% and price above 24h EMA; realised vol 6...
+- 2026-12-01 06:10Z AVAX hold target 0.12 (held 0.14) — hold: weight change -0.018 below threshold 0.05 | stay long: 72h return +1.84% vs exit band -1.0% and price above 24h EMA; realised vol 6...
+- 2026-12-01 06:10Z LINK hold target 0.12 (held 0.14) — hold: weight change -0.018 below threshold 0.05 | stay long: 72h return +2.14% vs exit band -1.0% and price above 24h EMA; realised vol 6...
+- 2026-12-01 06:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: 72h return +0.58% not above entry band +1.0%
+- 2026-12-01 06:10Z DOGE hold target 0.12 (held 0.14) — hold: weight change -0.017 below threshold 0.05 | stay long: 72h return +4.67% vs exit band -1.0% and price above 24h EMA; realised vol 6...
+- 2026-12-01 06:10Z DOT hold target 0.12 (held 0.14) — hold: weight change -0.018 below threshold 0.05 | stay long: 72h return +2.94% vs exit band -1.0% and price above 24h EMA; realised vol 7...
+- 2026-12-01 06:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: 72h return -1.43% not above entry band +1.0%
 
 by pair (gross pnl at last mark, bps per round trip = gross / half of traded notional):
 
-- ADA: 53 fills (24 buy / 29 sell), traded 63,950, gross pnl -224.26, -70 bps per round trip, avg half spread 2.1 bps, open 6539.35
-- AVAX: 63 fills (30 buy / 33 sell), traded 101,205, gross pnl -103.11, -20 bps per round trip, avg half spread 1.6 bps, open 148.528
+- ADA: 53 fills (24 buy / 29 sell), traded 63,950, gross pnl -223.99, -70 bps per round trip, avg half spread 2.1 bps, open 6539.35
+- AVAX: 63 fills (30 buy / 33 sell), traded 101,205, gross pnl -105.78, -21 bps per round trip, avg half spread 1.6 bps, open 148.528
 - BTC: 47 fills (26 buy / 21 sell), traded 63,275, gross pnl -230.05, -73 bps per round trip, avg half spread 0.1 bps
-- DOGE: 62 fills (32 buy / 30 sell), traded 74,755, gross pnl -403.87, -108 bps per round trip, avg half spread 0.9 bps, open 16441.3
-- DOT: 59 fills (28 buy / 31 sell), traded 79,791, gross pnl -291.97, -73 bps per round trip, avg half spread 2.4 bps, open 1467.92
-- ETH: 50 fills (24 buy / 26 sell), traded 63,043, gross pnl -226.27, -72 bps per round trip, avg half spread 0.2 bps, open 0.583283
-- LINK: 70 fills (35 buy / 35 sell), traded 108,630, gross pnl -530.85, -98 bps per round trip, avg half spread 2.0 bps, open 105.32
+- DOGE: 62 fills (32 buy / 30 sell), traded 74,755, gross pnl -412.22, -110 bps per round trip, avg half spread 0.9 bps, open 16441.3
+- DOT: 59 fills (28 buy / 31 sell), traded 79,791, gross pnl -292.85, -73 bps per round trip, avg half spread 2.4 bps, open 1467.92
+- ETH: 50 fills (24 buy / 26 sell), traded 63,043, gross pnl -225.92, -72 bps per round trip, avg half spread 0.2 bps, open 0.583283
+- LINK: 70 fills (35 buy / 35 sell), traded 108,630, gross pnl -532.25, -98 bps per round trip, avg half spread 2.0 bps, open 105.32
 - LTC: 60 fills (29 buy / 31 sell), traded 77,250, gross pnl +399.37, +103 bps per round trip, avg half spread 1.7 bps
-- SOL: 59 fills (30 buy / 29 sell), traded 80,639, gross pnl -183.26, -45 bps per round trip, avg half spread 0.6 bps, open 13.4502
+- SOL: 59 fills (30 buy / 29 sell), traded 80,639, gross pnl -184.07, -46 bps per round trip, avg half spread 0.6 bps, open 13.4502
 - XRP: 64 fills (31 buy / 33 sell), traded 80,182, gross pnl -103.50, -26 bps per round trip, avg half spread 0.5 bps
 
 last fills:
@@ -110,20 +110,10 @@ params: {}
 - fills 0 total, 0 in the last 7d
 - costs 0.00 (fees 0.00 + slippage 0.00); gross pnl 0.00; cost coverage n/a
 - cash 10,000.00; positions: none
-- last run 2026-12-01 05:10Z; halted today: False
+- last run 2026-12-01 06:10Z; halted today: False
 
 last decisions (newest last):
 
-- 2026-12-01 04:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z LINK hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 05:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 05:10Z ETH hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
@@ -132,6 +122,16 @@ last decisions (newest last):
 - 2026-12-01 05:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z ETH hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z LINK hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 
 ## challenger2: cash (cash)
 
@@ -142,20 +142,10 @@ params: {}
 - fills 0 total, 0 in the last 7d
 - costs 0.00 (fees 0.00 + slippage 0.00); gross pnl 0.00; cost coverage n/a
 - cash 10,000.00; positions: none
-- last run 2026-12-01 05:10Z; halted today: False
+- last run 2026-12-01 06:10Z; halted today: False
 
 last decisions (newest last):
 
-- 2026-12-01 04:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z LINK hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 04:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 05:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
-- 2026-12-01 05:10Z ETH hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
@@ -164,6 +154,16 @@ last decisions (newest last):
 - 2026-12-01 05:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 - 2026-12-01 05:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z ETH hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z LINK hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
+- 2026-12-01 06:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | cash: holds nothing
 
 ## challenger3: swing_reversal (H5)
 
@@ -174,20 +174,10 @@ params: {"exit_hours": 48, "fresh_cross": true, "max_weight": 0.25, "min_higher_
 - fills 26 total, 0 in the last 7d
 - costs 59.13 (fees 39.38 + slippage 19.75); gross pnl -57.25; cost coverage -0.97
 - cash 9,883.62; positions: none
-- last run 2026-12-01 05:10Z; halted today: False
+- last run 2026-12-01 06:10Z; halted today: False
 
 last decisions (newest last):
 
-- 2026-12-01 04:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 65.36 not a higher low vs prior low 67.39 (need +10.0%)
-- 2026-12-01 04:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.1347 not a higher low vs prior low 0.139 (need +10.0%)
-- 2026-12-01 04:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 6.093 not a higher low vs prior low 6.43 (need +10.0%)
-- 2026-12-01 04:10Z LINK hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 8.043 not a higher low vs prior low 8.312 (need +10.0%)
-- 2026-12-01 04:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.8707 not a higher low vs prior low 0.8865 (need +10.0%)
-- 2026-12-01 04:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.05142 not a higher low vs prior low 0.0527 (need +10.0%)
-- 2026-12-01 04:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.6237 not a higher low vs prior low 0.6555 (need +10.0%)
-- 2026-12-01 04:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 38.05 not a higher low vs prior low 39.7 (need +10.0%)
-- 2026-12-01 05:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 5.57e+04 not a higher low vs prior low 5.664e+04 (need +10.0%)
-- 2026-12-01 05:10Z ETH hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 1559 not a higher low vs prior low 1569 (need +10.0%)
 - 2026-12-01 05:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 65.36 not a higher low vs prior low 66.2 (need +10.0%)
 - 2026-12-01 05:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.1347 not a higher low vs prior low 0.1362 (need +10.0%)
 - 2026-12-01 05:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 6.093 not a higher low vs prior low 6.188 (need +10.0%)
@@ -196,6 +186,16 @@ last decisions (newest last):
 - 2026-12-01 05:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.05142 not a higher low vs prior low 0.05205 (need +10.0%)
 - 2026-12-01 05:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.6237 not a higher low vs prior low 0.6329 (need +10.0%)
 - 2026-12-01 05:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 38.05 not a higher low vs prior low 38.68 (need +10.0%)
+- 2026-12-01 06:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 5.57e+04 not a higher low vs prior low 5.622e+04 (need +10.0%)
+- 2026-12-01 06:10Z ETH hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 1559 not a higher low vs prior low 1559 (need +10.0%)
+- 2026-12-01 06:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 65.36 not a higher low vs prior low 65.97 (need +10.0%)
+- 2026-12-01 06:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.1347 not a higher low vs prior low 0.1356 (need +10.0%)
+- 2026-12-01 06:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 6.093 not a higher low vs prior low 6.171 (need +10.0%)
+- 2026-12-01 06:10Z LINK hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 8.043 not a higher low vs prior low 8.15 (need +10.0%)
+- 2026-12-01 06:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.8707 not a higher low vs prior low 0.875 (need +10.0%)
+- 2026-12-01 06:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.05142 not a higher low vs prior low 0.05183 (need +10.0%)
+- 2026-12-01 06:10Z DOT hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 0.6237 not a higher low vs prior low 0.6295 (need +10.0%)
+- 2026-12-01 06:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: low 38.05 not a higher low vs prior low 38.5 (need +10.0%)
 
 by pair (gross pnl at last mark, bps per round trip = gross / half of traded notional):
 
@@ -223,25 +223,15 @@ last fills:
 
 params: {"entry_z": 2.0, "exit_z": 0.25, "max_weight": 0.25, "ratio_hours": 720, "target_vol_annual": 0.3, "vol_lookback_hours": 168}
 
-- equity 7,868.38 (started 10,000 at 2026-10-13 17:26Z), net -21.32% since start
-- 24h +1.93%, 7d -0.71%, 30d -19.15%, max drawdown -28.22%
-- fills 71 total, 1 in the last 7d
-- costs 164.29 (fees 106.73 + slippage 57.55); gross pnl -1,967.34; cost coverage -11.98
+- equity 7,867.29 (started 10,000 at 2026-10-13 17:26Z), net -21.33% since start
+- 24h +1.73%, 7d -0.49%, 30d -18.91%, max drawdown -28.22%
+- fills 71 total, 0 in the last 7d
+- costs 164.29 (fees 106.73 + slippage 57.55); gross pnl -1,968.42; cost coverage -11.98
 - cash 3,893.95; positions: DOT 2971.63, ETH 1.16622
-- last run 2026-12-01 05:10Z; halted today: False
+- last run 2026-12-01 06:10Z; halted today: False
 
 last decisions (newest last):
 
-- 2026-12-01 04:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.71 not below -2.0
-- 2026-12-01 04:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.13 not below -2.0
-- 2026-12-01 04:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.15 not below -2.0
-- 2026-12-01 04:10Z LINK hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.16 not below -2.0
-- 2026-12-01 04:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.73 not below -2.0
-- 2026-12-01 04:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.80 not below -2.0
-- 2026-12-01 04:10Z DOT hold target 0.25 (held 0.25) — hold: weight change -0.005 below threshold 0.05 | stay long: ratio to BTC z -0.43 vs 720h mean (entry -2.0, exit -0.25); vol 73% -> weigh...
-- 2026-12-01 04:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.67 not below -2.0
-- 2026-12-01 05:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held
-- 2026-12-01 05:10Z ETH hold target 0.25 (held 0.25) — hold: weight change -0.001 below threshold 0.05 | stay long: ratio to BTC z -0.48 vs 720h mean (entry -2.0, exit -0.25); vol 59% -> weigh...
 - 2026-12-01 05:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.51 not below -2.0
 - 2026-12-01 05:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.02 not below -2.0
 - 2026-12-01 05:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.23 not below -2.0
@@ -250,14 +240,24 @@ last decisions (newest last):
 - 2026-12-01 05:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.49 not below -2.0
 - 2026-12-01 05:10Z DOT hold target 0.25 (held 0.25) — hold: weight change -0.004 below threshold 0.05 | stay long: ratio to BTC z -0.55 vs 720h mean (entry -2.0, exit -0.25); vol 73% -> weigh...
 - 2026-12-01 05:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.39 not below -2.0
+- 2026-12-01 06:10Z BTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held
+- 2026-12-01 06:10Z ETH hold target 0.25 (held 0.25) — hold: weight change -0.001 below threshold 0.05 | stay long: ratio to BTC z -0.47 vs 720h mean (entry -2.0, exit -0.25); vol 59% -> weigh...
+- 2026-12-01 06:10Z SOL hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.53 not below -2.0
+- 2026-12-01 06:10Z ADA hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.95 not below -2.0
+- 2026-12-01 06:10Z AVAX hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.37 not below -2.0
+- 2026-12-01 06:10Z LINK hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.02 not below -2.0
+- 2026-12-01 06:10Z XRP hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.64 not below -2.0
+- 2026-12-01 06:10Z DOGE hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.20 not below -2.0
+- 2026-12-01 06:10Z DOT hold target 0.25 (held 0.25) — hold: weight change -0.004 below threshold 0.05 | stay long: ratio to BTC z -0.73 vs 720h mean (entry -2.0, exit -0.25); vol 72% -> weigh...
+- 2026-12-01 06:10Z LTC hold target 0.00 (held 0.00) — hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.20 not below -2.0
 
 by pair (gross pnl at last mark, bps per round trip = gross / half of traded notional):
 
 - ADA: 5 fills (3 buy / 2 sell), traded 7,243, gross pnl -292.12, -807 bps per round trip, avg half spread 3.8 bps
 - AVAX: 5 fills (3 buy / 2 sell), traded 7,243, gross pnl -155.50, -429 bps per round trip, avg half spread 3.3 bps
 - DOGE: 9 fills (4 buy / 5 sell), traded 13,665, gross pnl -505.62, -740 bps per round trip, avg half spread 1.4 bps
-- DOT: 7 fills (4 buy / 3 sell), traded 10,079, gross pnl +19.14, +38 bps per round trip, avg half spread 4.1 bps, open 2971.63
-- ETH: 11 fills (6 buy / 5 sell), traded 14,682, gross pnl -430.46, -586 bps per round trip, avg half spread 0.7 bps, open 1.16622
+- DOT: 7 fills (4 buy / 3 sell), traded 10,079, gross pnl +17.36, +34 bps per round trip, avg half spread 4.1 bps, open 2971.63
+- ETH: 11 fills (6 buy / 5 sell), traded 14,682, gross pnl -429.76, -585 bps per round trip, avg half spread 0.7 bps, open 1.16622
 - LINK: 5 fills (3 buy / 2 sell), traded 8,173, gross pnl +207.92, +509 bps per round trip, avg half spread 2.0 bps
 - LTC: 7 fills (3 buy / 4 sell), traded 12,296, gross pnl +84.38, +137 bps per round trip, avg half spread 1.6 bps
 - SOL: 12 fills (5 buy / 7 sell), traded 18,884, gross pnl -572.56, -606 bps per round trip, avg half spread 0.9 bps
@@ -278,13 +278,13 @@ last fills:
 
 live candles (Kraken, grows hourly) and history (Coinbase backfill, for backtests):
 
-- BTC: live 2546 candles, 2026-08-17 03:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42610 candles from 2021-10-06; avg half spread last 7d 0.1 bps
-- ETH: live 2546 candles, 2026-08-17 03:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42610 candles from 2021-10-06; avg half spread last 7d 0.2 bps
-- SOL: live 2546 candles, 2026-08-17 03:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42608 candles from 2021-10-06; avg half spread last 7d 0.8 bps
-- ADA: live 2546 candles, 2026-08-17 03:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42608 candles from 2021-10-06; avg half spread last 7d 1.9 bps
-- AVAX: live 2546 candles, 2026-08-17 03:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42609 candles from 2021-10-06; avg half spread last 7d 1.9 bps
-- LINK: live 2546 candles, 2026-08-17 03:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42608 candles from 2021-10-06; avg half spread last 7d 1.8 bps
-- XRP: live 2518 candles, 2026-08-18 07:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 27145 candles from 2023-07-13; avg half spread last 7d 0.4 bps
-- DOGE: live 2518 candles, 2026-08-18 07:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42636 candles from 2021-10-06; avg half spread last 7d 0.4 bps
-- DOT: live 2518 candles, 2026-08-18 07:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42636 candles from 2021-10-06; avg half spread last 7d 1.7 bps
-- LTC: live 2518 candles, 2026-08-18 07:00Z to 2026-12-01 04:00Z, missing hours in last 7d: 0; history 42636 candles from 2021-10-06; avg half spread last 7d 1.6 bps
+- BTC: live 2547 candles, 2026-08-17 03:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42610 candles from 2021-10-06; avg half spread last 7d 0.1 bps
+- ETH: live 2547 candles, 2026-08-17 03:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42610 candles from 2021-10-06; avg half spread last 7d 0.2 bps
+- SOL: live 2547 candles, 2026-08-17 03:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42608 candles from 2021-10-06; avg half spread last 7d 0.8 bps
+- ADA: live 2547 candles, 2026-08-17 03:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42608 candles from 2021-10-06; avg half spread last 7d 1.9 bps
+- AVAX: live 2547 candles, 2026-08-17 03:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42609 candles from 2021-10-06; avg half spread last 7d 1.9 bps
+- LINK: live 2547 candles, 2026-08-17 03:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42608 candles from 2021-10-06; avg half spread last 7d 1.8 bps
+- XRP: live 2519 candles, 2026-08-18 07:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 27145 candles from 2023-07-13; avg half spread last 7d 0.4 bps
+- DOGE: live 2519 candles, 2026-08-18 07:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42636 candles from 2021-10-06; avg half spread last 7d 0.4 bps
+- DOT: live 2519 candles, 2026-08-18 07:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42636 candles from 2021-10-06; avg half spread last 7d 1.7 bps
+- LTC: live 2519 candles, 2026-08-18 07:00Z to 2026-12-01 05:00Z, missing hours in last 7d: 0; history 42636 candles from 2021-10-06; avg half spread last 7d 1.6 bps
