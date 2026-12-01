@@ -924,6 +924,11 @@
   "result": "added 1088 days; closes differ by 0.47% at the median and 1.28% at the ninth decile over 31 days",
   "want_from": 1635811200
  },
+ "PRIME": {
+  "at": 1796094582,
+  "result": "added 651 days; closes differ by 0.33% at the median and 0.76% at the ninth decile over 31 days",
+  "want_from": 1638403200
+ },
  "PROMPT": {
   "at": 1794033298,
   "result": "added 0 days; closes differ by 0.12% at the median and 0.41% at the ninth decile over 31 days",
@@ -998,6 +1003,11 @@
   "at": 1794726597,
   "result": "added 1105 days; closes differ by 0.61% at the median and 1.49% at the ninth decile over 31 days",
   "want_from": 1637020800
+ },
+ "RIVER": {
+  "at": 1796094582,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638403200
  },
  "RLC": {
   "at": 1791378076,
@@ -1138,6 +1148,11 @@
   "at": 1792991790,
   "result": "added 649 days; closes differ by 0.29% at the median and 0.76% at the ninth decile over 31 days",
   "want_from": 1635292800
+ },
+ "TAC": {
+  "at": 1796094582,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638403200
  },
  "TAO": {
   "at": 1791507774,
