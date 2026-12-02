@@ -39,7 +39,7 @@ def test_every_check_keeps_its_output_and_the_gate_hands_on_its_last_lines():
     job = gate["jobs"]["gate"]
     assert job["outputs"] == {"why": "${{ steps.why.outputs.why }}"}
     checks = [s for s in job["steps"] if re.match(r"\d\. ", s.get("name", ""))]
-    assert [s["name"][:2] for s in checks] == ["1.", "2.", "3.", "4."]
+    assert [s["name"][:2] for s in checks] == ["1.", "2.", "3.", "4.", "5."]
     for s in checks:
         assert s["shell"] == "bash" and s["run"].startswith("set -o pipefail\n") and s["working-directory"] == "pr"
         assert re.search(r'2>&1 \| tee -a "\$RUNNER_TEMP/gate\.log"\n$', s["run"]), s["name"]

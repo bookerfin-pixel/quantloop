@@ -89,6 +89,14 @@ jobs:
           echo "== 4. Backtest plausibility ==" >> "$RUNNER_TEMP/gate.log"
           python ../base/gate/backtest_gate.py 2>&1 | tee -a "$RUNNER_TEMP/gate.log"
 
+      - name: 5. Brain calls and events
+        working-directory: pr
+        shell: bash
+        run: |
+          set -o pipefail
+          echo "== 5. Brain calls and events ==" >> "$RUNNER_TEMP/gate.log"
+          python ../base/gate/check_calls.py --base origin/main --head HEAD 2>&1 | tee -a "$RUNNER_TEMP/gate.log"
+
       # The agent cannot open this run's log, so a failure used to reach it as a link it could not follow, and it
       # could not tell a slip in its ledger entry from a failing test. The last lines the checks printed go out
       # as this workflow's `why`, for agent.yml's closing comment. The delimiter is made here, after the PR's own

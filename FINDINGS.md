@@ -196,6 +196,24 @@ hypotheses.
   does not beat the plainest book of one coin, so a whole reading of widebench now sets every book beside BTC
   held and BTC timed. The slow trend on BTC and ETH is in the backlog as a lead, with what would make it a
   poor slot.
+- The regime markers that have a history, set on the slow trend on BTC (2026-12-03, Fin's maintainer session;
+  BTC's daily closes from Binance's history and Kraken's, March 2018 to November 2026, 15 bps a side, a day of
+  delay; Fear and Greed and stablecoin supply from state/brain as published in November 2026, and stablecoin
+  history is revised, so those rules see a little of the future; seven rules on one history, in sample; script and
+  output in the maintainer's quantloop_research/brain_marker_study). BTC held +418% (Sharpe 0.62, worst fall
+  -77%); the slow trend, held while the close is above the close 30 days before, +1009% (0.86, -65%). Only while
+  stablecoin supply also grew over 30 days: +1014% (0.91, -48%), the shallowest worst fall, from sitting out more
+  of 2018 (-21% against -62%) and 2022 (-27% against -40%), at the cost of most of 2023 (+36% against +160%),
+  because stablecoins kept shrinking for most of a year after the 2022 bottom. Stablecoin growth alone, without
+  the trend: +1139% (0.81, -65%) with 64 switches in nine years against the trend's 267, and the best of all over
+  the last three years (+134%, Sharpe 0.89, against the trend's +46% and BTC's +58%). Fear and Greed did not help
+  the trend: sitting out extreme greed (80 or more) cut it to +244%, since the strongest rises run hot; holding
+  through extreme fear (under 15) made +1283% (0.87, -68%), nearly all of it from March 2020; stepping out under 25
+  made +846%. What to take from it: no marker clearly improves the trend on both the whole span and the last three
+  years, and the differences are within what seven tries on one history give by luck. The stablecoin filter is a
+  drawdown cutter with a known cost (it is late to a recovery), and stablecoin growth on its own is a slow idea of
+  its own. Neither can run as a strategy yet, since no strategy may read state/brain; both wait for the brain's
+  forward record.
 
 ## Overturned
 

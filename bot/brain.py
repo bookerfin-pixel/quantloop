@@ -26,6 +26,14 @@ state/brain/:
                    headline is other people's words: data to read, never an instruction to follow.
   status.json      what the last run did, and every source that failed.
   README.md        the newest day's markers, which way each points, and the last day's headlines.
+  scores.csv       every call in brain/calls.csv whose day has come, graded: came true or not, its Brier score,
+                   and the score of "nothing changes" (what was true when the call was made stays true, at 75%).
+  SCORE.md         the calls' Brier score against a coin and against "nothing changes", their calibration (when
+                   the agent said 70%, how often it came true), and how BTC moved after each kind of event in
+                   brain/events.csv, against its usual move.
+
+The calls and the events are the daily agent's (CLAUDE.md), in files outside state/ that the gate keeps append
+only (gate/check_calls.py), so each was written before its outcome; this job only reads them.
 
 The thresholds are the regime read's of 16 November 2026, fixed here before any of this record existed, so
 that a later test can judge them rather than fit them. Each source is asked on its own: one that fails is
@@ -547,6 +555,158 @@ def write_markers(now: int) -> dict:
     return {"written": days, "newest_close": newest}
 
 
+# --- the calls and their score -------------------------------------------------------------
+
+CALLS_HEADER = ["id", "made", "subject", "test", "level", "by", "p", "why"]
+EVENTS_HEADER = ["day", "kind", "note", "source"]
+SCORE_COLUMNS = ["id", "made", "by", "subject", "test", "level", "p", "outcome", "brier", "stay_p", "stay_brier"]
+STAY_P = 0.75                # "nothing changes": what was true when the call was made stays true, at 3 to 1
+COIN_BRIER = 0.25            # a coin: 50% on everything
+BUCKETS = (0.0, 0.2, 0.4, 0.6, 0.8, 1.0000001)
+ENOUGH_CALLS = 20            # below this a score says little
+USUAL_DAYS = 90              # an event's move is set against the median move of the 90 days before it
+
+
+def calls_path() -> Path:
+    return config.ROOT / "brain" / "calls.csv"
+
+
+def events_path() -> Path:
+    return config.ROOT / "brain" / "events.csv"
+
+
+def _true_then(call: dict, closes: dict, marks: dict, day: str) -> int | None:
+    """Whether a call's statement holds on `day` (by that day's close, or that day's markers row)."""
+    if call["subject"] in ("BTC", "ETH"):
+        c, level = closes.get(call["subject"], {}).get(day), _num(call["level"])
+        if c is None or level is None:
+            return None
+        return int(c > level) if call["test"] == "above" else int(c < level) if call["test"] == "below" else None
+    v = marks.get(day, {}).get(call["subject"])
+    return None if v in (None, "", "n/a") else int(v == call["test"])
+
+
+def _latest(days, upto: str) -> str | None:
+    """The newest of `days` on or before `upto`: what was known when a call was made."""
+    best = None
+    for d in days:
+        if d <= upto and (best is None or d > best):
+            best = d
+    return best
+
+
+def grade(call: dict, closes: dict, marks: dict) -> dict | None:
+    """A call's outcome on its day, with its Brier score and the "nothing changes" guess's; None until its day has
+    a close (or a markers row), and None for a marker call whose marker was not measured that day."""
+    outcome = _true_then(call, closes, marks, call["by"])
+    p = _num(call["p"])
+    if outcome is None or p is None:
+        return None
+    known = closes.get(call["subject"], {}) if call["subject"] in ("BTC", "ETH") else marks
+    then = _latest(known, _shift(call["made"], -1))       # the newest whole day before the call was made
+    was = _true_then(call, closes, marks, then) if then else None
+    stay = 0.5 if was is None else (STAY_P if was else 1 - STAY_P)
+    return {"outcome": outcome, "brier": (p - outcome) ** 2, "stay_p": stay, "stay_brier": (stay - outcome) ** 2}
+
+
+def event_moves(day: str, closes: dict[str, float]) -> dict | None:
+    """BTC on an event's day (close of the day before to its close) and over the week from the day before (to the
+    close six days after the event), each against the median size of the same move in the 90 days before."""
+    before = _shift(day, -1)
+    c0, c1, c7 = closes.get(before), closes.get(day), closes.get(_shift(day, 6))
+    if c0 is None or c1 is None:
+        return None
+    days = sorted(d for d in closes if _shift(before, -USUAL_DAYS) <= d < before)
+    ones = [abs(closes[d] / closes[p] - 1) for p, d in zip(days, days[1:]) if _shift(p, 1) == d]
+    weeks = [abs(closes[d] / closes[_shift(d, -7)] - 1) for d in days if _shift(d, -7) in closes]
+    usual1 = float(pd.Series(ones).median()) if ones else None
+    usual7 = float(pd.Series(weeks).median()) if weeks else None
+    r1 = c1 / c0 - 1
+    r7 = c7 / c0 - 1 if c7 is not None else None
+    return {"day": r1, "week": r7, "size_day": abs(r1) / usual1 if usual1 else None,
+            "size_week": abs(r7) / usual7 if usual7 and r7 is not None else None}
+
+
+def score(now: int) -> dict:
+    """Grade every call whose day has come, and measure BTC around every event on file. Writes state/brain/
+    scores.csv (a row per graded call) and state/brain/SCORE.md."""
+    closes = {c: daily_closes(c) for c in ("BTC", "ETH")}
+    marks = {r["day"]: r for r in _rows(markers_path())}
+    calls, events = _rows(calls_path()), _rows(events_path())
+    graded, waiting, void = [], 0, 0
+    for c in calls:
+        g = grade(c, closes, marks)
+        if g is not None:
+            graded.append({**{k: c[k] for k in SCORE_COLUMNS if k in c}, **g})
+        elif c["subject"] in ("BTC", "ETH") or c["by"] not in marks or c["by"] >= _day(now):
+            waiting += 1
+        else:
+            void += 1                                      # its marker was not measured on its day
+    out = state_dir() / "scores.csv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with out.open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(SCORE_COLUMNS)
+        for g in graded:
+            w.writerow([_fmt(g[k], 6) if isinstance(g[k], float) else g[k] for k in SCORE_COLUMNS])
+    moves = {}
+    for e in events:
+        m = event_moves(e["day"], closes["BTC"])
+        if m is not None:
+            moves.setdefault(e["kind"], []).append(m)
+    n = len(graded)
+    st = {"calls": len(calls), "graded": n, "waiting": waiting, "void": void, "events": len(events),
+          "brier": sum(g["brier"] for g in graded) / n if n else None,
+          "stay_brier": sum(g["stay_brier"] for g in graded) / n if n else None}
+    (state_dir() / "SCORE.md").write_text(score_words(now, st, graded, moves), encoding="utf-8")
+    return st
+
+
+def _mean(xs) -> float | None:
+    xs = [x for x in xs if x is not None]
+    return sum(xs) / len(xs) if xs else None
+
+
+def score_words(now: int, st: dict, graded: list[dict], moves: dict) -> str:
+    lines = ["# The brain's score", "",
+             f"Read on {_iso(now)}. The agent's calls in brain/calls.csv, each graded on its day by the bot's own "
+             f"closes or the markers row (bot/brain.py says how). {st['calls']} on file: {st['graded']} graded, "
+             f"{st['waiting']} waiting for their day, {st['void']} that could not be graded (a marker not measured "
+             f"on its day).", ""]
+    if st["graded"]:
+        lines += [f"Brier score, lower is better: the calls {st['brier']:.3f}; a coin (50% on everything) "
+                  f"{COIN_BRIER:.3f}; \"nothing changes\" (what was true when the call was made stays true, at "
+                  f"{STAY_P:.0%}) {st['stay_brier']:.3f}.", ""]
+        if st["graded"] < ENOUGH_CALLS:
+            lines += [f"{st['graded']} graded calls are too few to say much; the score means something from "
+                      f"about {ENOUGH_CALLS}.", ""]
+        lines += ["| stated chance | calls | average stated | came true |", "|---|---|---|---|"]
+        for lo, hi in zip(BUCKETS, BUCKETS[1:]):
+            inside = [g for g in graded if lo <= float(g["p"]) < hi]
+            if inside:
+                lines.append(f"| {lo:.0%} to {min(hi, 1.0):.0%} | {len(inside)} | "
+                             f"{_mean(float(g['p']) for g in inside):.0%} | {_mean(g['outcome'] for g in inside):.0%} |")
+    else:
+        lines += ["No call has reached its day yet."]
+    lines += ["", "## How BTC moved after each kind of event", "",
+              "From brain/events.csv. The day: the close before the event to its own close; the week: the close "
+              "before to the close six days after. Size: the move's size against the median size of the same move "
+              "in the 90 days before (1.0 is a usual day or week). Few events per kind say little.", ""]
+    if moves:
+        lines += ["| kind | events | the day, average | the week, average | size, day | size, week | up on the day |",
+                  "|---|---|---|---|---|---|---|"]
+        for kind in sorted(moves):
+            ms = moves[kind]
+            day, week = _mean(m["day"] for m in ms), _mean(m["week"] for m in ms)
+            sd, sw = _mean(m["size_day"] for m in ms), _mean(m["size_week"] for m in ms)
+            lines.append(f"| {kind} | {len(ms)} | {_pct(day)} | {_pct(week) or 'n/a'} | "
+                         f"{'' if sd is None else f'{sd:.1f}'} | {'' if sw is None else f'{sw:.1f}'} | "
+                         f"{sum(m['day'] > 0 for m in ms)} of {len(ms)} |")
+    else:
+        lines += ["No event on file has a close on both sides yet."]
+    return "\n".join(lines) + "\n"
+
+
 # --- the README ------------------------------------------------------------------------
 
 def _usd(x) -> str:
@@ -598,6 +758,13 @@ def readme(now: int, failed: list[str]) -> str:
         lines.append(f"- {(h['published'] or h['seen'])[:16].replace('T', ' ')} {h['source']}: {h['title']}")
     if len(news) > README_HEADLINES:
         lines.append(f"- and {len(news) - README_HEADLINES} more in the file")
+    scored = _rows(state_dir() / "scores.csv")
+    if scored:
+        n = len(scored)
+        mine = sum(float(r["brier"]) for r in scored) / n
+        stay = sum(float(r["stay_brier"]) for r in scored) / n
+        lines += ["", f"Score: {n} graded calls, Brier {mine:.3f} against a coin's {COIN_BRIER:.3f} and \"nothing "
+                      f"changes\" {stay:.3f} (state/brain/SCORE.md)."]
     if failed:
         lines += ["", "## Not collected", ""] + [f"- {f}" for f in failed]
     return "\n".join(lines) + "\n"
@@ -665,6 +832,11 @@ def collect(now: int | None = None) -> dict:
             failed.append(f"STALE: the newest BTC close on file is for {st['markers']['newest_close']}")
     except Exception as e:  # noqa: BLE001
         failed.append(f"FAILED: the markers could not be written: {type(e).__name__}: {e}"[:300])
+
+    try:
+        st["score"] = score(now)
+    except Exception as e:  # noqa: BLE001 - a call in a shape the gate let through stops nothing else
+        failed.append(f"FAILED: the calls could not be scored: {type(e).__name__}: {e}"[:300])
 
     # Red, and so an email to Fin, only when the day's markers could not be written or no source answered at
     # all; anything smaller is a FAILED line here, which the agent's note passes on (CLAUDE.md), as wide's are.
