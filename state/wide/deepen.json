@@ -200,9 +200,9 @@
   "want_from": 1636934400
  },
  "BFI": {
-  "at": 1796029148,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638316800
+  "at": 1796210309,
+  "result": "not listed",
+  "want_from": 1638489600
  },
  "BIGTIME": {
   "at": 1795597672,
@@ -350,9 +350,9 @@
   "want_from": 1637971200
  },
  "DCR": {
-  "at": 1796029148,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638316800
+  "at": 1796210309,
+  "result": "not listed",
+  "want_from": 1638489600
  },
  "DEEP": {
   "at": 1795683171,
@@ -435,9 +435,9 @@
   "want_from": 1633910400
  },
  "EUL": {
-  "at": 1796029148,
-  "result": "no candles, to be asked once more",
-  "want_from": 1638316800
+  "at": 1796210309,
+  "result": "no candles",
+  "want_from": 1638489600
  },
  "EUROP": {
   "at": 1793690049,
@@ -764,6 +764,11 @@
   "result": "no candles",
   "want_from": 1633824000
  },
+ "MYX": {
+  "at": 1796210309,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638489600
+ },
  "NEAR": {
   "at": 1791378076,
   "result": "added 777 days; closes differ by 0.07% at the median and 0.17% at the ninth decile over 31 days",
@@ -830,9 +835,9 @@
   "want_from": 1634169600
  },
  "PACT": {
-  "at": 1796029148,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638316800
+  "at": 1796210309,
+  "result": "not listed",
+  "want_from": 1638489600
  },
  "PARTI": {
   "at": 1793427378,
@@ -929,6 +934,11 @@
   "result": "added 651 days; closes differ by 0.33% at the median and 0.76% at the ninth decile over 31 days",
   "want_from": 1638403200
  },
+ "PRO": {
+  "at": 1796210309,
+  "result": "added 1343 days; closes differ by 0.26% at the median and 0.95% at the ninth decile over 31 days",
+  "want_from": 1638489600
+ },
  "PROMPT": {
   "at": 1794033298,
   "result": "added 0 days; closes differ by 0.12% at the median and 0.41% at the ninth decile over 31 days",
@@ -1005,9 +1015,9 @@
   "want_from": 1637020800
  },
  "RIVER": {
-  "at": 1796094582,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638403200
+  "at": 1796210309,
+  "result": "not listed",
+  "want_from": 1638489600
  },
  "RLC": {
   "at": 1791378076,
@@ -1150,9 +1160,9 @@
   "want_from": 1635292800
  },
  "TAC": {
-  "at": 1796094582,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638403200
+  "at": 1796210309,
+  "result": "not listed",
+  "want_from": 1638489600
  },
  "TAO": {
   "at": 1791507774,
