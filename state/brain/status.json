@@ -3,33 +3,33 @@
  "fng": {
   "added": 1,
   "holes_left": 0,
-  "last": "2026-12-01",
+  "last": "2026-12-02",
   "revised": 0
  },
  "headlines": {
-  "coindesk": 15,
-  "cointelegraph": 16,
-  "decrypt": 16,
-  "fed": 0,
-  "theblock": 11
+  "coindesk": 18,
+  "cointelegraph": 18,
+  "decrypt": 14,
+  "fed": 1,
+  "theblock": 20
  },
  "markers": {
-  "newest_close": "2026-11-30",
+  "newest_close": "2026-12-01",
   "written": [
-   "2026-11-30"
+   "2026-12-01"
   ]
  },
  "ok": true,
  "perps": {
   "read": 9
  },
- "ran": 1796091692,
- "ran_utc": "2026-12-01T02:21Z",
+ "ran": 1796179689,
+ "ran_utc": "2026-12-02T02:48Z",
  "red": false,
  "stablecoins": {
   "added": 1,
   "holes_left": 0,
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "revised": 2096
  },
  "version": 1
