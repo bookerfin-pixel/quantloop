@@ -588,3 +588,4 @@ ts,account,pair,side,qty,price,ref_price,notional,fee,slippage_cost,reason,equit
 1796098250,champion,LINK,buy,105.31977739,9.38332932,9.37864,988.25015518,0.98825016,0.49387814,enter long: 72h return +1.90% vs entry band +1.0% and price above 24h EMA; realised vol 66% -> weight 0.25,6939.55800897,1.81262955,5.0
 1796166654,champion,LINK,sell,105.31977739,8.90992712,8.914405,938.39154076,0.93839154,0.47160943,exit: 72h return -1.45% fell below exit band -1.0% and price more than 2.0% below 24h EMA,6761.04262725,3.02319672,5.02319672
 1796199045,champion,BTC,buy,0.01552025,60341.605725,60311.45,936.51663258,0.93651663,0.4680243,enter long: 72h return +1.34% vs entry band +1.0% and price above 24h EMA; realised vol 52% -> weight 0.25,6819.59917676,0.0082903,5.0
+1796238649,champion,BTC,sell,0.01552025,59519.075575,59548.85,923.75076139,0.92375076,0.46210643,exit: 72h return -2.03% fell below exit band -1.0%,6729.74382772,0.00839647,5.0
