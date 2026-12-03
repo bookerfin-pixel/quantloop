@@ -1,51 +1,46 @@
 {
-  "cash": -1.1368683772161603e-13,
+  "cash": 1650.7372226385128,
   "created_at": 1789530957,
   "day": "2026-12-03",
   "day_open_equity": 6622.899875002063,
-  "equity_rows": 1848,
-  "fees_paid": 800.1971465558846,
+  "equity_rows": 1849,
+  "fees_paid": 801.8495361681354,
   "fills_day": {
     "counts": {
       "ADA": 1,
       "AVAX": 1,
       "DOGE": 1,
       "DOT": 1,
-      "ETH": 1,
+      "ETH": 2,
       "SOL": 1
     },
     "day": "2026-12-03"
   },
   "halted_day": "2026-11-05",
   "initial_cash": 10000.0,
-  "last_bar": 1796266800,
-  "last_run_ts": 1796271044,
+  "last_bar": 1796270400,
+  "last_run_ts": 1796274654,
   "marks": {
     "AVAX": [
-      6.427,
-      1796271044
+      6.37,
+      1796274654
     ],
     "DOGE": [
-      0.05791,
-      1796271044
+      0.057500300000000004,
+      1796274654
     ],
     "DOT": [
-      0.6645,
-      1796271044
-    ],
-    "ETH": [
-      1660.065,
-      1796271044
+      0.65915,
+      1796274654
     ]
   },
-  "n_trades": 596,
+  "n_trades": 597,
   "name": "champion",
   "positions": {
     "AVAX": 260.1351240204739,
     "DOGE": 28714.481555782368,
-    "DOT": 2509.480605195084,
-    "ETH": 1.0052604915956158
+    "DOT": 2509.480605195084
   },
-  "slippage_paid": 408.13692930947025,
+  "slippage_paid": 408.9635374196505,
   "strategy_sig": "params:\n  ema_exit_buffer: 0.02\n  ema_hours: 24\n  entry_return: 0.01\n  exit_return: -0.01\n  lookback_hours: 72\n  max_weight: 0.25\n  target_vol_annual: 0.3\n  vol_lookback_hours: 168\nstrategy: ts_momentum\n"
 }
