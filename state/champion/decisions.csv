@@ -18517,3 +18517,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796325045,champion,DOGE,0.055104,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -4.48% not above entry band +1.0% and price below 24h EMA,0.445
 1796325045,champion,DOT,0.64105,0.25,0.25,0.2457,hold,hold: weight change +0.004 below threshold 0.05 | stay long: 72h return +0.59% vs exit band -1.0% and price above 24h EMA; realised vol 95% -> weight 0.25,3.9
 1796325045,champion,LTC,40.085,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -6.89% not above entry band +1.0% and price below 24h EMA,1.247
+1796328664,champion,BTC,52901.2,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -11.64% not above entry band +1.0% and price below 24h EMA,0.794
+1796328664,champion,ETH,1608.445,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -3.31% not above entry band +1.0% and price below 24h EMA,4.321
+1796328664,champion,SOL,68.145,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -5.51% not above entry band +1.0% and price below 24h EMA,6.604
+1796328664,champion,ADA,0.139645,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -3.99% not above entry band +1.0% and price below 24h EMA,3.151
+1796328664,champion,AVAX,6.2095,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -4.78% not above entry band +1.0% and price below 24h EMA,7.247
+1796328664,champion,LINK,8.55749,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -6.68% not above entry band +1.0% and price below 24h EMA,5.597
+1796328664,champion,XRP,0.861445,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -8.57% not above entry band +1.0% and price below 24h EMA,4.353
+1796328664,champion,DOGE,0.055885,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -4.99% not above entry band +1.0% and price below 24h EMA,2.612
+1796328664,champion,DOT,0.64575,0.25,0.25,0.2471,hold,hold: weight change +0.003 below threshold 0.05 | stay long: 72h return -0.82% vs exit band -1.0% and price within 2.0% of 24h EMA; realised vol 96% -> weight 0.25,2.323
+1796328664,champion,LTC,40.305,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -7.47% not above entry band +1.0% and price below 24h EMA,8.684
