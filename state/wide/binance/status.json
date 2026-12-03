@@ -127,38 +127,49 @@
  ],
  "breaks_count": 12,
  "files": {
-  "asked": 4,
-  "days_merged": 2,
+  "asked": 0,
+  "days_merged": 0,
   "failed": 0,
   "failed_first": [],
-  "fetched": 4,
+  "fetched": 0,
   "rows_left_out": 0,
-  "volumes_unknown": 5
+  "volumes_unknown": 0
  },
  "months": {
-  "changed": [
-   "2019-01",
-   "2019-02",
-   "2026-02",
-   "2026-07"
-  ],
+  "changed": [],
   "first": "2018-01",
   "last": "2026-10",
   "left_for_next_run": [],
-  "newest_waiting_count": 0,
-  "newest_waiting_for": [],
+  "newest_waiting_count": 500,
+  "newest_waiting_for": [
+   "0GUSDT",
+   "1000CATUSDT",
+   "1000CHEEMSUSDT",
+   "1000SATSUSDT",
+   "1INCHUSDT",
+   "1MBABYDOGEUSDT",
+   "2ZUSDT",
+   "AAOIBUSDT",
+   "AAPLBUSDT",
+   "AAVEUSDT",
+   "ACEUSDT",
+   "ACHUSDT",
+   "ACMUSDT",
+   "ACTUSDT",
+   "ADAUSDT",
+   "ADBEBUSDT",
+   "ADXUSDT",
+   "AEROUSDT",
+   "AEVOUSDT",
+   "AGLDUSDT"
+  ],
   "on_file": 106,
-  "settled_this_run": [
-   "2019-01",
-   "2019-02",
-   "2026-02",
-   "2026-07"
-  ]
+  "settled_this_run": []
  },
- "newest_month": "2026-10",
+ "newest_month": "2026-11",
  "ok": true,
  "pairs": {
-  "ended_before_newest": 191,
+  "ended_before_newest": 695,
   "found": 774,
   "kept": 695,
   "left_out": {
@@ -247,10 +258,29 @@
   },
   "months_unreadable": 0,
   "months_unreadable_first": [],
-  "trading_not_in_archive": []
+  "trading_not_in_archive": [
+   "ANTBUSDT",
+   "ARTYBUSDT",
+   "EWJBUSDT",
+   "EWTBUSDT",
+   "EWZBUSDT",
+   "EWZSBUSDT",
+   "FRHCBUSDT",
+   "IBITBUSDT",
+   "IGVBUSDT",
+   "IWMBUSDT",
+   "MELIBUSDT",
+   "MINIMAXBUSDT",
+   "MONUSDT",
+   "NUBUSDT",
+   "SOXXBUSDT",
+   "TENCENTBUSDT",
+   "TTWOBUSDT",
+   "ZHIPUBUSDT"
+  ]
  },
- "ran": 1794827324,
- "ran_utc": "2026-11-16 11:08Z",
+ "ran": 1796263590,
+ "ran_utc": "2026-12-03 02:06Z",
  "redenominated_count": 8,
  "settled": [
   "2018-01",
@@ -373,8 +403,8 @@
   "exchange_info": {
    "note": "",
    "ok": true,
-   "pairs": 773,
-   "trading": 516
+   "pairs": 791,
+   "trading": 534
   },
   "fallback": false
  },

@@ -615,6 +615,16 @@
   "last_month": "2026-10",
   "left_out": ""
  },
+ "ANTBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "ANTB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
+  "left_out": ""
+ },
  "ANTUSDT": {
   "binance_status": "BREAK",
   "coin": "ANT",
@@ -745,6 +755,16 @@
    "exchangeInfo"
   ],
   "last_month": "2026-10",
+  "left_out": ""
+ },
+ "ARTYBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "ARTYB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "ARUSDT": {
@@ -2870,6 +2890,26 @@
   "last_month": "2026-10",
   "left_out": "pegged"
  },
+ "EWJBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "EWJB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
+  "left_out": ""
+ },
+ "EWTBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "EWTB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
+  "left_out": ""
+ },
  "EWYBUSDT": {
   "binance_status": "TRADING",
   "coin": "EWYB",
@@ -2879,6 +2919,26 @@
    "exchangeInfo"
   ],
   "last_month": "2026-10",
+  "left_out": ""
+ },
+ "EWZBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "EWZB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
+  "left_out": ""
+ },
+ "EWZSBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "EWZSB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "FARMUSDT": {
@@ -3110,6 +3170,16 @@
    "exchangeInfo"
   ],
   "last_month": "2026-10",
+  "left_out": ""
+ },
+ "FRHCBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "FRHCB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "FRONTUSDT": {
@@ -3739,6 +3809,16 @@
   "last_month": "2026-10",
   "left_out": ""
  },
+ "IBITBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "IBITB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
+  "left_out": ""
+ },
  "IBMBUSDT": {
   "binance_status": "TRADING",
   "coin": "IBMB",
@@ -3792,6 +3872,16 @@
    "exchangeInfo"
   ],
   "last_month": "2026-10",
+  "left_out": ""
+ },
+ "IGVBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "IGVB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "ILVUSDT": {
@@ -3935,6 +4025,16 @@
    "exchangeInfo"
   ],
   "last_month": "2024-12",
+  "left_out": ""
+ },
+ "IWMBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "IWMB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "JASMYUSDT": {
@@ -4696,6 +4796,16 @@
   "last_month": "2026-10",
   "left_out": ""
  },
+ "MELIBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "MELIB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
+  "left_out": ""
+ },
  "MEMEUSDT": {
   "binance_status": "TRADING",
   "coin": "MEME",
@@ -4771,6 +4881,16 @@
    "exchangeInfo"
   ],
   "last_month": "2026-10",
+  "left_out": ""
+ },
+ "MINIMAXBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "MINIMAXB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "MIRAUSDT": {
@@ -4859,6 +4979,16 @@
    "exchangeInfo"
   ],
   "last_month": "2024-04",
+  "left_out": ""
+ },
+ "MONUSDT": {
+  "binance_status": "TRADING",
+  "coin": "MON",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "MORPHOUSDT": {
@@ -5232,6 +5362,16 @@
    "exchangeInfo"
   ],
   "last_month": "2026-04",
+  "left_out": ""
+ },
+ "NUBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "NUB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "NULSUSDT": {
@@ -6741,6 +6881,16 @@
   "last_month": "2026-10",
   "left_out": ""
  },
+ "SOXXBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "SOXXB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
+  "left_out": ""
+ },
  "SPCXBUSDT": {
   "binance_status": "TRADING",
   "coin": "SPCXB",
@@ -7137,6 +7287,16 @@
   "last_month": "2022-10",
   "left_out": ""
  },
+ "TENCENTBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "TENCENTB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
+  "left_out": ""
+ },
  "TFUELUSDT": {
   "binance_status": "TRADING",
   "coin": "TFUEL",
@@ -7410,6 +7570,16 @@
    "exchangeInfo"
   ],
   "last_month": "2026-10",
+  "left_out": ""
+ },
+ "TTWOBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "TTWOB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "TURBOUSDT": {
@@ -8433,6 +8603,16 @@
    "exchangeInfo"
   ],
   "last_month": "2026-10",
+  "left_out": ""
+ },
+ "ZHIPUBUSDT": {
+  "binance_status": "TRADING",
+  "coin": "ZHIPUB",
+  "first_month": null,
+  "found_in": [
+   "exchangeInfo"
+  ],
+  "last_month": null,
   "left_out": ""
  },
  "ZILUSDT": {
