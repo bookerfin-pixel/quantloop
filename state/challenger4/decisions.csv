@@ -12169,3 +12169,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796289047,challenger4,DOGE,0.055744,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.66 not below -2.0,0.215
 1796289047,challenger4,DOT,0.64455,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.47 not below -2.0,3.879
 1796289047,challenger4,LTC,40.375,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.32 not below -2.0,1.238
+1796292652,challenger4,BTC,54043.6,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,3.497
+1796292652,challenger4,ETH,1538.8,0.0,0.0,0.2341,sell,flat: ratio to BTC z +0.83 not below -0.25,0.65
+1796292652,challenger4,SOL,65.825,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.05 not below -2.0,2.279
+1796292652,challenger4,ADA,0.137671,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.44 not below -2.0,2.978
+1796292652,challenger4,AVAX,6.0445,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.70 not below -2.0,0.827
+1796292652,challenger4,LINK,8.39489,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.18 not below -2.0,2.597
+1796292652,challenger4,XRP,0.89127,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.07 not below -2.0,0.898
+1796292652,challenger4,DOGE,0.054502,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.45 not below -2.0,0.303
+1796292652,challenger4,DOT,0.61355,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.34 not below -2.0,2.445
+1796292652,challenger4,LTC,39.71,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.24 not below -2.0,2.518
