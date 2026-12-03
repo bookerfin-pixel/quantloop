@@ -439,6 +439,11 @@
   "result": "no candles",
   "want_from": 1638489600
  },
+ "EURCV": {
+  "at": 1796311073,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638576000
+ },
  "EUROP": {
   "at": 1793690049,
   "result": "not listed",
@@ -724,6 +729,11 @@
   "result": "not listed",
   "want_from": 1635984000
  },
+ "MEME": {
+  "at": 1796311073,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638576000
+ },
  "MET": {
   "at": 1791421266,
   "result": "added 11 days; closes differ by 0.40% at the median and 1.46% at the ninth decile over 31 days",
@@ -765,9 +775,9 @@
   "want_from": 1633824000
  },
  "MYX": {
-  "at": 1796210309,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638489600
+  "at": 1796311073,
+  "result": "not listed",
+  "want_from": 1638576000
  },
  "NEAR": {
   "at": 1791378076,
