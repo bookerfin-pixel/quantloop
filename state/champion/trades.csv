@@ -599,3 +599,4 @@ ts,account,pair,side,qty,price,ref_price,notional,fee,slippage_cost,reason,equit
 1796278243,champion,AVAX,sell,260.13512402,6.1037785,6.1075,1587.80717709,1.58780718,0.96809286,exit: 72h return -4.16% fell below exit band -1.0% and price more than 2.0% below 24h EMA,6422.21614348,4.09332788,6.09332788
 1796278243,champion,DOGE,sell,28714.48155578,0.05557595,0.05560375,1595.83453738,1.59583454,0.79831643,exit: 72h return -2.98% fell below exit band -1.0% and price more than 2.0% below 24h EMA,6419.82199251,2.4548704,5.0
 1796278243,champion,DOT,sell,2509.4806052,0.63267339,0.63305,1587.68160163,1.5876816,0.94509549,exit: price more than 2.0% below 24h EMA,6417.28921542,3.94913514,5.94913514
+1796314242,champion,DOT,buy,2444.95013126,0.65617793,0.65585,1604.32230386,1.6043223,0.80176027,enter long: 72h return +3.45% vs entry band +1.0% and price above 24h EMA; realised vol 94% -> weight 0.25,6414.88313285,0.76236944,5.0
