@@ -1,92 +1,98 @@
 # The brain's sensors
 
-Read on 2026-12-02T02:48Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-03T07:36Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
-Markers for 2026-12-01 (written 2026-12-02T02:48Z): 4 of 5 measured point lower, 0 to a turn.
+Markers for 2026-12-02 (written 2026-12-03T07:36Z): 4 of 5 measured point lower, 0 to a turn.
 
 | marker | measured as | reading | points |
 |---|---|---|---|
 | 1. BTC against its 52 week low | last weekly close against the lowest of the 52 weeks before | $59,954 (week to 2026-11-29) against $59,490 | neither |
 | 2. BTC against its 200 week average | weekly close against the average of the last 200 | $59,954 against $68,348 | lower |
-| 3. BTC's own trend | close against the close 30 days before | -23.8% (BTC $59,636) | lower |
-| 4. Stablecoin supply | change in the total over 30 days | -5.6% ($281.5 billion) | lower |
+| 3. BTC's own trend | close against the close 30 days before | -23.2% (BTC $58,866) | lower |
+| 4. Stablecoin supply | change in the total over 30 days | -5.1% ($282.4 billion) | lower |
 | 5. US spot BTC ETF flows | not collected: no free feed yet | not collected | n/a |
 | 6. The Fed and the dollar | not collected: needs a FRED key | not collected | n/a |
 | 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | not enough record yet (30 days of readings) | n/a |
-| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 12; BTC funding over 7 days +0.1%; BTC over 7 days -0.2% | lower |
+| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 12; BTC funding over 7 days +0.1%; BTC over 7 days -2.5% | lower |
 
-## Headlines first seen in the last 24 hours (71)
+## Headlines first seen in the last 24 hours (77)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
-- 2026-12-02 01:42 cointelegraph: Amazon enters open-weight AI race with first frontier model, Ergo
-- 2026-12-01 23:23 cointelegraph: Warren Buffett, billionaire investor and Berkshire icon, dies at 96
-- 2026-12-01 22:36 decrypt: OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans
-- 2026-12-01 22:25 cointelegraph: Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date
-- 2026-12-01 22:21 coindesk: U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation
-- 2026-12-01 22:13 cointelegraph: Binance admits delay in firing executive over suspicious transfers
-- 2026-12-01 21:46 decrypt: Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding
-- 2026-12-01 21:00 fed: Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure
-- 2026-12-01 20:57 decrypt: Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy
-- 2026-12-01 20:36 decrypt: Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT
-- 2026-12-01 20:32 theblock: Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote
-- 2026-12-01 20:23 cointelegraph: New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?
-- 2026-12-01 20:16 decrypt: Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking
-- 2026-12-01 19:38 theblock: Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses
-- 2026-12-01 19:36 decrypt: Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft
-- 2026-12-01 19:26 cointelegraph: Cypherpunk brings Zcash mining home with $8M data center deal
-- 2026-12-01 18:50 theblock: Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack
-- 2026-12-01 18:06 decrypt: Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models
-- 2026-12-01 17:19 cointelegraph: Nvidia CEO faces closed-door congressional panel over China security concerns
-- 2026-12-01 17:09 cointelegraph: Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high
-- 2026-12-01 17:00 decrypt: Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life
-- 2026-12-01 16:54 theblock: 52 Week Lows; Last Bidder Standing
-- 2026-12-01 16:50 coindesk: WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool
-- 2026-12-01 16:45 theblock: World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%
-- 2026-12-01 16:29 theblock: Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans
-- 2026-12-01 16:23 decrypt: Inside The Community Racing to Port GTA 6 to PC
-- 2026-12-01 16:17 coindesk: Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report
-- 2026-12-01 16:13 theblock: Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027
-- 2026-12-01 15:44 theblock: Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe
-- 2026-12-01 15:38 coindesk: Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting
-- 2026-12-01 15:06 coindesk: Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead
-- 2026-12-01 14:46 theblock: Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%
-- 2026-12-01 14:46 theblock: MoonPay’s DFlow launches API to expand tokenized stock trading on Solana
-- 2026-12-01 14:19 theblock: Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million
-- 2026-12-01 14:05 coindesk: Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme
-- 2026-12-01 14:01 decrypt: Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade
-- 2026-12-01 14:00 theblock: Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research
-- 2026-12-01 13:53 cointelegraph: ECB digital euro initiative draws interest from 130 institutions
-- 2026-12-01 13:30 cointelegraph: What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan
-- 2026-12-01 13:21 decrypt: Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe
-- 2026-12-01 13:14 decrypt: Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware
-- 2026-12-01 13:05 theblock: Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies
-- 2026-12-01 13:05 cointelegraph: Judge backs six-week deadline to return crypto from Binance hack
-- 2026-12-01 13:00 coindesk: Uphold buys DLT Finance to expand into regulated tokenized securities in Europe
-- 2026-12-01 12:55 coindesk: Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
-- 2026-12-01 12:51 coindesk: Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble
-- 2026-12-01 12:47 cointelegraph: Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support
-- 2026-12-01 12:34 theblock: ‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today
-- 2026-12-01 12:33 theblock: Bitcoin flirts with $60,000 after worst month since June 2022
-- 2026-12-01 12:29 coindesk: Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks
-- 2026-12-01 12:22 coindesk: Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed
-- 2026-12-01 12:11 coindesk: OpenAI struggles to close $20 billion round after cutting valuation
-- 2026-12-01 11:51 cointelegraph: Blockstream researcher expects quantum-safe Bitcoin proposal in 2027
-- 2026-12-01 11:50 decrypt: Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K
-- 2026-12-01 11:43 coindesk: Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day
-- 2026-12-01 10:46 coindesk: Russia blocks crypto purchases by investors from 'unfriendly' countries for six months
-- 2026-12-01 10:40 cointelegraph: Bitcoin price rebounds to $61K after worst monthly loss since June 2022
-- 2026-12-01 10:28 decrypt: Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining
-- 2026-12-01 09:56 coindesk: WisdomTree wins UK regulatory approval to operate as a registered crypto provider
-- 2026-12-01 09:49 cointelegraph: French bank’s $133M hack tops November crypto-linked thefts: PeckShield
-- 2026-12-01 09:04 theblock: Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud
-- 2026-12-01 08:49 cointelegraph: Bitcoin ETFs post worst month on record with $6.2B in outflows
-- 2026-12-01 08:25 cointelegraph: Trump Media borrows $450M against Bitcoin to repay convertible debt
-- 2026-12-01 06:53 theblock: South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games
-- 2026-12-01 06:35 coindesk: Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical
-- 2026-12-01 06:21 theblock: House Democrats seek broader prediction market ban for top officials
-- 2026-12-01 05:41 coindesk: Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first
-- 2026-12-01 05:08 theblock: Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows
-- 2026-12-01 04:30 theblock: Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more
-- 2026-12-01 04:30 cointelegraph: Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant
-- 2026-12-01 04:24 coindesk: Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC
+- 2026-12-03 07:28 coindesk: U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk
+- 2026-12-03 06:54 theblock: Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing
+- 2026-12-03 06:46 coindesk: Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work
+- 2026-12-03 05:46 cointelegraph: Ex-White House crypto adviser leaves door open to partial CLARITY revival
+- 2026-12-03 05:45 coindesk: Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk
+- 2026-12-03 05:40 theblock: CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more
+- 2026-12-03 05:14 coindesk: Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan
+- 2026-12-03 04:32 coindesk: Nvidia's General Counsel contradicts CEO Jensen Huang before Congress
+- 2026-12-03 03:30 coindesk: Cash is getting tight again and the Dollar Index is rallying
+- 2026-12-03 01:41 cointelegraph: California becomes 14th state to sue Kalshi over sports contracts
+- 2026-12-02 23:19 cointelegraph: ApeCoin drops 18% after exploiter turns 1 APE into $9.9M
+- 2026-12-02 22:46 decrypt: OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50
+- 2026-12-02 22:16 decrypt: NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries
+- 2026-12-02 22:04 cointelegraph: Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares
+- 2026-12-02 21:46 cointelegraph: NSA urges immediate shift to quantum-resistant security after AI breakthroughs
+- 2026-12-02 21:42 theblock: ‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy
+- 2026-12-02 21:33 cointelegraph: Brazil probes former economy minister over alleged crypto Ponzi scheme: Report
+- 2026-12-02 21:16 decrypt: The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say
+- 2026-12-02 20:58 theblock: California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’
+- 2026-12-02 20:36 decrypt: Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI
+- 2026-12-02 20:18 cointelegraph: Why Coinbase took its stablecoin rewards case to the Fed
+- 2026-12-02 19:55 theblock: NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research
+- 2026-12-02 19:54 cointelegraph: Metaplanet expands into US as Bitcoin treasury firms face growing pressure
+- 2026-12-02 19:48 coindesk: Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing
+- 2026-12-02 19:41 coindesk: California calls out Kalshi as illegal gambling operation in latest state lawsuit
+- 2026-12-02 19:37 theblock: CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak
+- 2026-12-02 19:18 decrypt: Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence
+- 2026-12-02 19:13 cointelegraph: South Korean parliament passes bill delaying crypto tax until 2029
+- 2026-12-02 19:10 theblock: Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul
+- 2026-12-02 18:36 decrypt: Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules
+- 2026-12-02 18:00 theblock: B2C2 wins BitLicense for New York OTC crypto trading
+- 2026-12-02 17:41 cointelegraph: Frozen USD1 from Binance hack returned to exchange
+- 2026-12-02 17:36 decrypt: You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust
+- 2026-12-02 17:10 theblock: GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million
+- 2026-12-02 17:10 cointelegraph: Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
+- 2026-12-02 17:06 decrypt: Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
+- 2026-12-02 16:54 coindesk: Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open
+- 2026-12-02 16:50 theblock: Alpaca wins FINRA approval to custody and clear tokenized stocks
+- 2026-12-02 16:41 decrypt: Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines
+- 2026-12-02 16:00 coindesk: Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%
+- 2026-12-02 15:52 coindesk: Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA
+- 2026-12-02 15:36 coindesk: SBI-backed B2C2 wins New York crypto license as it expands on Wall Street
+- 2026-12-02 15:21 theblock: Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months
+- 2026-12-02 15:00 cointelegraph: EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack
+- 2026-12-02 14:55 theblock: FBI warns fake European VCs are targeting US startups in crypto theft scheme
+- 2026-12-02 14:43 theblock: NFTs and Gaming Explained
+- 2026-12-02 14:42 theblock: StoneX raises Hut 8 price target to $183 on $7.2 billion AI data center lease
+- 2026-12-02 14:00 coindesk: Why crypto companies are rushing to get national bank status
+- 2026-12-02 14:00 coindesk: Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs
+- 2026-12-02 13:45 coindesk: Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet
+- 2026-12-02 13:43 theblock: Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles
+- 2026-12-02 13:33 decrypt: Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day
+- 2026-12-02 13:30 cointelegraph: Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung
+- 2026-12-02 13:09 coindesk: Live updates: Bitcoin holding near $60,000 with interest rates back on the rise
+- 2026-12-02 12:38 cointelegraph: At least a fifth of French adults have dabbled in crypto assets, AMF finds
+- 2026-12-02 12:33 coindesk: Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize
+- 2026-12-02 12:13 cointelegraph: Dutch cop jailed for stealing crypto using police records
+- 2026-12-02 12:09 coindesk: Russia's top stock exchange logs only 50 crypto trades on first day
+- 2026-12-02 11:56 decrypt: FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams
+- 2026-12-02 11:45 coindesk: Spot bitcoin ETF outflow streak hits 10 days as price rebound fades
+- 2026-12-02 11:22 coindesk: Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs
+- 2026-12-02 11:05 cointelegraph: Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data
+- 2026-12-02 10:53 decrypt: OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress
+- 2026-12-02 10:37 theblock: FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures
+- 2026-12-02 10:32 cointelegraph: Trump-backed World Liberty faces OCC review over USD1 depeg
+- 2026-12-02 10:21 theblock: New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older
+- 2026-12-02 09:51 cointelegraph: Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs
+- 2026-12-02 08:51 theblock: ‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks
+- 2026-12-02 08:32 cointelegraph: Bitcoin ETF outflow streak nears record as holders face 25% losses
+- 2026-12-02 08:14 coindesk: World’s second-largest Perp DEX opens registrations for its VAR token airdrop
+- 2026-12-02 07:13 coindesk: Kalshi to stop taking sports bets from New Yorkers under 21
+- 2026-12-02 07:05 theblock: US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says
+- 2026-12-02 07:03 coindesk: Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments
+- 2026-12-02 05:16 coindesk: Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish
+- 2026-12-02 05:11 theblock: Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more
+- 2026-12-02 04:57 cointelegraph: New York judge bars Kalshi from offering sports contracts to under-21s
+- 2026-12-02 04:49 coindesk: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound
