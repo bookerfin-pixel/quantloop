@@ -12189,3 +12189,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796296250,challenger4,DOGE,0.054001,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.55 not below -2.0,0.259
 1796296250,challenger4,DOT,0.60355,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.43 not below -2.0,4.142
 1796296250,challenger4,LTC,39.215,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.19 not below -2.0,1.275
+1796299848,challenger4,BTC,51357.75,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,3.865
+1796299848,challenger4,ETH,1484.825,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.03 not below -2.0,4.613
+1796299848,challenger4,SOL,62.465,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.75 not below -2.0,7.204
+1796299848,challenger4,ADA,0.132663,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +4.07 not below -2.0,12.098
+1796299848,challenger4,AVAX,5.8065,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.97 not below -2.0,14.639
+1796299848,challenger4,LINK,8.16219,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.63 not below -2.0,6.591
+1796299848,challenger4,XRP,0.85257,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.09 not below -2.0,5.513
+1796299848,challenger4,DOGE,0.052663,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.61 not below -2.0,11.004
+1796299848,challenger4,DOT,0.58535,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.43 not below -2.0,5.979
+1796299848,challenger4,LTC,38.45,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.48 not below -2.0,7.802
