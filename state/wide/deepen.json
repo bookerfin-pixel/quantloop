@@ -440,9 +440,9 @@
   "want_from": 1638489600
  },
  "EURCV": {
-  "at": 1796311073,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638576000
+  "at": 1796390953,
+  "result": "not listed",
+  "want_from": 1638662400
  },
  "EUROP": {
   "at": 1793690049,
@@ -730,9 +730,9 @@
   "want_from": 1635984000
  },
  "MEME": {
-  "at": 1796311073,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638576000
+  "at": 1796390953,
+  "result": "not listed",
+  "want_from": 1638662400
  },
  "MET": {
   "at": 1791421266,
@@ -1128,6 +1128,11 @@
   "at": 1795854340,
   "result": "not listed",
   "want_from": 1638144000
+ },
+ "STABLE": {
+  "at": 1796390953,
+  "result": "no candles, to be asked once more",
+  "want_from": 1638662400
  },
  "STBL": {
   "at": 1792213106,
