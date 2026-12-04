@@ -12509,3 +12509,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796411447,challenger4,DOGE,0.054353,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +4.27 not below -2.0,2.925
 1796411447,challenger4,DOT,0.57455,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.63 not below -2.0,2.611
 1796411447,challenger4,LTC,38.325,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.93 not below -2.0,3.914
+1796415044,challenger4,BTC,48186.3,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,2.76
+1796415044,challenger4,ETH,1533.735,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +4.42 not below -2.0,1.141
+1796415044,challenger4,SOL,61.48,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.55 not below -2.0,1.627
+1796415044,challenger4,ADA,0.13352,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +4.67 not below -2.0,4.082
+1796415044,challenger4,AVAX,5.87,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.96 not below -2.0,3.407
+1796415044,challenger4,LINK,8.141,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.42 not below -2.0,3.12
+1796415044,challenger4,XRP,0.76827,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.99 not below -2.0,1.692
+1796415044,challenger4,DOGE,0.053393,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +4.33 not below -2.0,2.5
+1796415044,challenger4,DOT,0.5695,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.08 not below -2.0,1.756
+1796415044,challenger4,LTC,37.54,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.03 not below -2.0,2.664
