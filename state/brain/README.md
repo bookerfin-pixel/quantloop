@@ -1,6 +1,6 @@
 # The brain's sensors
 
-Read on 2026-12-04T07:59Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-04T20:55Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
 Markers for 2026-12-03 (written 2026-12-04T07:59Z): 4 of 5 measured point lower, 0 to a turn.
 
@@ -15,10 +15,58 @@ Markers for 2026-12-03 (written 2026-12-04T07:59Z): 4 of 5 measured point lower,
 | 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | not enough record yet (30 days of readings) | n/a |
 | 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 13; BTC funding over 7 days +0.1%; BTC over 7 days -12.8% | lower |
 
-## Headlines first seen in the last 24 hours (72)
+## Headlines first seen in the last 24 hours (120)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-04 20:39 cointelegraph: ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
+- 2026-12-04 20:37 theblock: Democrats push to block World Liberty Financial bank charter after crypto turmoil
+- 2026-12-04 20:22 coindesk: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan
+- 2026-12-04 20:15 cointelegraph: Bitcoin exchange inflows reach highest level since FTX collapse
+- 2026-12-04 20:06 decrypt: Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes
+- 2026-12-04 19:52 cointelegraph: Token Terminal to acquire Artemis’ crypto data business
+- 2026-12-04 19:40 theblock: AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says
+- 2026-12-04 19:15 theblock: Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion
+- 2026-12-04 18:44 decrypt: Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?
+- 2026-12-04 18:22 theblock: Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks
+- 2026-12-04 18:15 decrypt: Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount
+- 2026-12-04 17:48 cointelegraph: CFTC sets out public-interest test for prediction markets
+- 2026-12-04 17:36 decrypt: Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'
+- 2026-12-04 17:18 cointelegraph: US economy loses 6,000 jobs in November ahead of Fed rate decision
+- 2026-12-04 17:11 coindesk: U.S. CFTC issues prediction markets rule to ensure trades are in public interest
+- 2026-12-04 17:02 cointelegraph: Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes
+- 2026-12-04 16:57 decrypt: Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin
+- 2026-12-04 16:49 theblock: CFTC moves to cement sports betting oversight with public interest rule
+- 2026-12-04 16:40 coindesk: Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years
+- 2026-12-04 16:28 theblock: F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals
+- 2026-12-04 16:16 theblock: ‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum
+- 2026-12-04 16:00 theblock: Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction
+- 2026-12-04 16:00 cointelegraph: Espresso clocks 17-second average in quantum-resistant Bitcoin test
+- 2026-12-04 15:45 decrypt: Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks
+- 2026-12-04 15:41 theblock: Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight
+- 2026-12-04 15:10 coindesk: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade
+- 2026-12-04 13:59 theblock: Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security
+- 2026-12-04 13:49 cointelegraph: Hyperliquid’s post-quantum technical proposal expected in Q1 2027
+- 2026-12-04 13:32 coindesk: U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%
+- 2026-12-04 13:17 decrypt: Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January
+- 2026-12-04 13:01 cointelegraph: BlackRock says L2 fee sharing may improve Ether value accrual
+- 2026-12-04 12:39 theblock: Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI
+- 2026-12-04 12:38 cointelegraph: Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning
+- 2026-12-04 12:27 decrypt: Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target
+- 2026-12-04 12:17 coindesk: Quantum security scare aside, don’t forget the dollar and U.S. payrolls data
+- 2026-12-04 11:55 coindesk: Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally
+- 2026-12-04 11:31 theblock: Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’
+- 2026-12-04 11:20 coindesk: Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift
+- 2026-12-04 11:01 coindesk: Ark buys the market slump with biggest Coinbase, Circle purchases in months
+- 2026-12-04 11:00 coindesk: Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000
+- 2026-12-04 10:54 cointelegraph: Bitcoin price tags $50K as developers pledge January quantum ‘proposals’
+- 2026-12-04 10:52 theblock: Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
+- 2026-12-04 10:45 coindesk: MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay
+- 2026-12-04 10:36 decrypt: 'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips
+- 2026-12-04 10:27 coindesk: OpenAI revenue said to fall short of target, sparking global AI selloff
+- 2026-12-04 09:41 coindesk: Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’
+- 2026-12-04 09:40 cointelegraph: Hardware wallet implants may share a source, Mark Karpelès says
+- 2026-12-04 07:52 cointelegraph: Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings
 - 2026-12-04 07:25 theblock: Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target
 - 2026-12-04 07:17 cointelegraph: Ethereum’s next post-quantum test puts 65,536 validators on the clock
 - 2026-12-04 06:48 coindesk: Quantum scare makes bitcoin nearly 3 times more risky than gold
@@ -51,43 +99,4 @@ Other people's words, kept as data with their links in state/brain/headlines/: n
 - 2026-12-03 17:50 theblock: SEC Chair Atkins signals broader tokenized securities rulemaking in coming months
 - 2026-12-03 17:21 cointelegraph: Who gets paid when stablecoins reach Jamaica?
 - 2026-12-03 17:03 coindesk: Bitcoin slid on a cryptography warning that never said which systems were at risk
-- 2026-12-03 16:58 decrypt: Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears
-- 2026-12-03 16:54 cointelegraph: Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels
-- 2026-12-03 16:31 decrypt: This Week, Crypto Remembered What Its Name Means
-- 2026-12-03 16:30 theblock: StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer
-- 2026-12-03 16:14 theblock: Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor
-- 2026-12-03 16:00 coindesk: Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did
-- 2026-12-03 16:00 theblock: Tokenized Gold Keeps Adding Ounces as the Price Falls
-- 2026-12-03 15:43 theblock: Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation
-- 2026-12-03 15:26 coindesk: Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp
-- 2026-12-03 15:17 theblock: BlackRock says blockchain adoption alone does not guarantee value for native crypto assets
-- 2026-12-03 14:49 theblock: Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023
-- 2026-12-03 14:32 coindesk: Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027
-- 2026-12-03 14:19 cointelegraph: Sky co-founder resigns as foundation director after liquidity crunch
-- 2026-12-03 14:05 theblock: Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7
-- 2026-12-03 14:01 decrypt: Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base
-- 2026-12-03 14:00 coindesk: Sequoia backs new crypto trading tech platform Twilight
-- 2026-12-03 14:00 theblock: Lido expands into lending with checks for stolen crypto collateral
-- 2026-12-03 13:52 decrypt: ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE
-- 2026-12-03 13:46 cointelegraph: Crypto teams set timelines for quantum defenses after NSA warning
-- 2026-12-03 13:45 coindesk: Polygon brings payments to rival Base, even though its POL token gets no fees
-- 2026-12-03 13:19 decrypt: Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now
-- 2026-12-03 12:38 coindesk: As bitcoin wilts, there’s one crypto-market sector that’s forging ahead
-- 2026-12-03 12:21 theblock: Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion
-- 2026-12-03 12:10 coindesk: Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks
-- 2026-12-03 12:02 cointelegraph: Bitcoin falls to 28-month low of $52K on quantum, AI security fears
-- 2026-12-03 11:48 coindesk: Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears
-- 2026-12-03 11:28 decrypt: Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography
-- 2026-12-03 11:23 cointelegraph: Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy
-- 2026-12-03 11:18 coindesk: South Korea delays crypto income tax for fourth time
-- 2026-12-03 11:11 decrypt: Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto
-- 2026-12-03 11:03 theblock: Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report
-- 2026-12-03 10:45 theblock: Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread
-- 2026-12-03 10:27 coindesk: U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000
-- 2026-12-03 10:12 decrypt: Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography
-- 2026-12-03 10:00 coindesk: Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix
-- 2026-12-03 09:55 theblock: Bitcoin OG addresses wake up from decade-plus dormancy as analysts link activity to AI-quantum concerns
-- 2026-12-03 09:20 decrypt: 'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping
-- 2026-12-03 09:13 cointelegraph: Anthropic, Google, Microsoft join US push for post-quantum cryptography
-- 2026-12-03 08:56 coindesk: Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert
-- 2026-12-03 08:21 cointelegraph: Bitcoin breaks below $56K after NSA urges quantum security upgrade
+- and 40 more in the file
