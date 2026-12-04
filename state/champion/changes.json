@@ -1,0 +1,9 @@
+[
+  {
+    "ts": 1796425853,
+    "from": "H0",
+    "to": "cash",
+    "why": "H0 retired (configs/risk.yaml, retired_champions)",
+    "exposure": 0.0
+  }
+]
