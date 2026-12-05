@@ -39,6 +39,8 @@ says how to condense it first.
 
 - H1, mean reversion at ten times the horizon (killed 2026-11-14, day 59.0, early kill on losses; LEDGER Result H1). It lost 15.16% against a basket that lost 14.36%, with 46 finished trades (29 won, 17 lost, -4.34% of starting equity after costs), 153 fills, average exposure 0.56, daily skill t -1.12, max drawdown -18.80% (champion -37.62%). Confidence 5%. Market line: basket -14.36%, BTC -12.07%, max drawdown -33%, a falling window, where a dip buyer is long the wrong way. Gross pnl -1236 on costs of 290. It beat the champion (edge t +0.30), which is not skill. One window does not close the family, but a dip buyer needs a mechanism that is flat in a one directional fall.
 
+- H5, reversal off a confirmed higher low, entered only on the fresh cross (killed 2026-12-04, day 60; LEDGER Result H5). It made 10 fills and 1 finished trade (lost, -1.27% of starting equity after costs), average exposure 0.01, return -1.27%, daily skill t +0.51 over 60 days. Killed: fewer than 30 fills and its one trade lost, so not kept on value. Confidence 11%, read with care: its +0.17% skill is a standing tilt (held 0.01 of the market against a usual 0.03 while the basket fell 51.22%), one bet. Market line: BTC -46.49%, basket -51.22%, max drawdown -52%, a steep one directional fall in which the entry almost never fired. So the window had nothing to test its exits on: it says the idea sat out a crash, not that it has no edge; do not count it hard against the family. The bench's in-sample reading (beats 99% of twins, left +13.2%/yr) therefore went untested live.
+
 ## Calibration
 
 How the ledger's "Expected gross bps per round trip" compared with the
@@ -49,6 +51,8 @@ hypotheses.
 - H4: expected +294 bps per round trip, realised -516 (15 finished trades, all lost, 17.8 days). Expectation ran far high, and the sign was wrong, on a small sample in a falling window. H3 was voided and is not counted.
 - H1: expected +225 bps per round trip, realised -130 (46 finished trades, 29 won, 17 lost, 59 days). Expectation ran about 355 bps high, sign wrong, in a falling window. Three of three counted verdicts (H4, H2, H1) expected a positive figure and realised a negative one.
 - H2: expected +200 bps per round trip, realised -510 (11 finished trades, all lost, 45.3 days). Expectation ran high and the sign was wrong again, in a falling window; two of two counted verdicts now read about 700 bps below the ledger. Entries written from a plausible mechanism plus the basket's volatility overstate what long-only entries earn in a fall.
+
+- H5: expected +200 bps per round trip, realised -163 (1 finished trade, lost, 10 fills, 60 days). Sign wrong again, but on one trade, so it is weak evidence; the larger miss is fills: 10 against the 30 a look asks for. Four of four counted verdicts expected a positive figure and realised a negative one, all in falling windows.
 
 ## Open questions
 
