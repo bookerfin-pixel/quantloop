@@ -4,7 +4,7 @@
   "days_added": 0,
   "failed": [],
   "mismatch": [],
-  "not_listed": 2
+  "not_listed": 0
  },
  "funding": {
   "days_added": 88,
@@ -12,11 +12,9 @@
   "symbols": 88
  },
  "kraken": {
-  "days_added": 647,
+  "days_added": 287,
   "failed": [],
-  "joined_today": [
-   "STABLE"
-  ],
+  "joined_today": [],
   "listed": 287,
   "on_the_list": 288,
   "pairs_read": 287,
@@ -26,7 +24,6 @@
    "FIDD",
    "FRNT",
    "OUSD",
-   "SOFID",
    "USAT",
    "USDGO",
    "USDPT",
@@ -35,8 +32,8 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 215,
-  "quoted": 637,
+  "qualified_today": 249,
+  "quoted": 636,
   "quotes_failed": "",
   "quotes_written": 287,
   "unquoted": [],
@@ -55,7 +52,7 @@
    "ok": true
   }
  },
- "ran": 1796390953,
- "ran_utc": "2026-12-04 13:29Z",
+ "ran": 1796459117,
+ "ran_utc": "2026-12-05 08:25Z",
  "settings_not_used": []
 }
