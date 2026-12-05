@@ -1,24 +1,22 @@
 {
   "cash": 6362.310269059761,
   "created_at": 1789530957,
-  "day": "2026-12-04",
-  "day_open_equity": 6364.6394076489305,
-  "equity_rows": 1891,
+  "day": "2026-12-05",
+  "day_open_equity": 6362.310269059761,
+  "equity_rows": 1892,
   "fees_paid": 809.7776819680676,
   "fills_day": {
-    "counts": {
-      "DOT": 1
-    },
-    "day": "2026-12-04"
+    "counts": {},
+    "day": "2026-12-05"
   },
   "halted_day": "2026-11-05",
   "initial_cash": 10000.0,
-  "last_bar": 1796421600,
-  "last_run_ts": 1796425842,
+  "last_bar": 1796425200,
+  "last_run_ts": 1796429450,
   "marks": {},
   "n_trades": 602,
   "name": "champion",
   "positions": {},
   "slippage_paid": 413.2534408823038,
-  "strategy_sig": "params:\n  ema_exit_buffer: 0.02\n  ema_hours: 24\n  entry_return: 0.01\n  exit_return: -0.01\n  lookback_hours: 72\n  max_weight: 0.25\n  target_vol_annual: 0.3\n  vol_lookback_hours: 168\nstrategy: ts_momentum\n"
+  "strategy_sig": "params: {}\nstrategy: cash\n"
 }

@@ -18797,3 +18797,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796425842,champion,DOGE,0.045374,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -19.04% not above entry band +1.0% and price below 24h EMA,10.524
 1796425842,champion,DOT,0.4802,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -23.67% not above entry band +1.0% and price below 24h EMA,52.062
 1796425842,champion,LTC,32.305,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: 72h return -20.54% not above entry band +1.0% and price below 24h EMA,17.025
+1796429450,champion,BTC,44817.4,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",7.609
+1796429450,champion,ETH,1407.48,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",4.618
+1796429450,champion,SOL,56.79,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",5.283
+1796429450,champion,ADA,0.119428,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",8.624
+1796429450,champion,AVAX,5.3965,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",2.78
+1796429450,champion,LINK,7.50129,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",15.757
+1796429450,champion,XRP,0.725715,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",4.892
+1796429450,champion,DOGE,0.046283,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",3.09
+1796429450,champion,DOT,0.50345,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",6.952
+1796429450,champion,LTC,33.27,0.0,0.0,0.0,hold,"hold: weight change +0.000 below threshold 0.05 | first hour under a new strategy, decided as if flat | cash: holds nothing",6.011
