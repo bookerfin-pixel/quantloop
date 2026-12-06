@@ -24,6 +24,7 @@
    "FIDD",
    "FRNT",
    "OUSD",
+   "SOFID",
    "USAT",
    "USDGO",
    "USDPT",
@@ -32,8 +33,8 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 249,
-  "quoted": 636,
+  "qualified_today": 203,
+  "quoted": 635,
   "quotes_failed": "",
   "quotes_written": 287,
   "unquoted": [],
@@ -52,7 +53,7 @@
    "ok": true
   }
  },
- "ran": 1796459117,
- "ran_utc": "2026-12-05 08:25Z",
+ "ran": 1796544583,
+ "ran_utc": "2026-12-06 08:09Z",
  "settings_not_used": []
 }
