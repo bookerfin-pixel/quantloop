@@ -12839,3 +12839,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796530243,challenger4,DOGE,0.04538,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.00 not below -2.0,0.154
 1796530243,challenger4,DOT,0.5078,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.71 not below -2.0,1.969
 1796530243,challenger4,LTC,33.01,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.66 not below -2.0,3.029
+1796533851,challenger4,BTC,43747.3,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,2.492
+1796533851,challenger4,ETH,1378.81,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.51 not below -2.0,2.321
+1796533851,challenger4,SOL,58.42,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.21 not below -2.0,1.712
+1796533851,challenger4,ADA,0.121439,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.18 not below -2.0,4.035
+1796533851,challenger4,AVAX,5.4,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.73 not below -2.0,3.704
+1796533851,challenger4,LINK,7.367905,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.60 not below -2.0,3.861
+1796533851,challenger4,XRP,0.7374,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.33 not below -2.0,0.271
+1796533851,challenger4,DOGE,0.04513,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.02 not below -2.0,0.011
+1796533851,challenger4,DOT,0.5049,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.42 not below -2.0,1.981
+1796533851,challenger4,LTC,32.83,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.58 not below -2.0,3.046
