@@ -13079,3 +13079,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796616656,challenger4,DOGE,0.04934,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.13 not below -2.0,0.243
 1796616656,challenger4,DOT,0.5191,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.86 not below -2.0,1.926
 1796616656,challenger4,LTC,35.13,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.43 not below -2.0,2.847
+1796620246,challenger4,BTC,47610.35,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.158
+1796620246,challenger4,ETH,1489.47,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.66 not below -2.0,0.671
+1796620246,challenger4,SOL,61.92,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.18 not below -2.0,1.615
+1796620246,challenger4,ADA,0.130354,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.52 not below -2.0,3.03
+1796620246,challenger4,AVAX,5.792,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.98 not below -2.0,3.453
+1796620246,challenger4,LINK,7.702225,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.61 not below -2.0,4.278
+1796620246,challenger4,XRP,0.78405,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.61 not below -2.0,0.383
+1796620246,challenger4,DOGE,0.04988,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.15 not below -2.0,1.213
+1796620246,challenger4,DOT,0.5261,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.73 not below -2.0,3.802
+1796620246,challenger4,LTC,35.725,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.47 not below -2.0,4.199
