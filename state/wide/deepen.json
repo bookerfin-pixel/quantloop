@@ -154,6 +154,11 @@
   "result": "not listed",
   "want_from": 1634428800
  },
+ "AVAAI": {
+  "at": 1796633739,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638921600
+ },
  "AVAX": {
   "at": 1791378076,
   "result": "added 1105 days; closes differ by 0.07% at the median and 0.16% at the ninth decile over 31 days",
@@ -508,6 +513,11 @@
   "at": 1791421266,
   "result": "not used: only 0 days in common",
   "want_from": 1633737600
+ },
+ "GFI": {
+  "at": 1796633739,
+  "result": "added 1071 days; closes differ by 0.22% at the median and 0.92% at the ninth decile over 31 days",
+  "want_from": 1638921600
  },
  "GLMR": {
   "at": 1794904102,
@@ -1309,6 +1319,11 @@
   "result": "no candles",
   "want_from": 1637712000
  },
+ "WELL": {
+  "at": 1796633739,
+  "result": "added 154 days; closes differ by 0.31% at the median and 1.06% at the ninth decile over 31 days",
+  "want_from": 1638921600
+ },
  "WIF": {
   "at": 1791507774,
   "result": "not used: only 6 days in common",
@@ -1333,6 +1348,11 @@
   "at": 1794904102,
   "result": "no candles",
   "want_from": 1637193600
+ },
+ "WOO": {
+  "at": 1796633739,
+  "result": "not listed, to be asked once more",
+  "want_from": 1638921600
  },
  "XAN": {
   "at": 1793168195,
