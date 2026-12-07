@@ -13139,3 +13139,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1796638240,challenger4,DOGE,0.050304,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.13 not below -2.0,0.537
 1796638240,challenger4,DOT,0.5232,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.26 not below -2.0,1.911
 1796638240,challenger4,LTC,34.945,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.87 not below -2.0,1.431
+1796641859,challenger4,BTC,47621.05,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.01
+1796641859,challenger4,ETH,1480.56,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.59 not below -2.0,0.946
+1796641859,challenger4,SOL,62.105,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.21 not below -2.0,0.805
+1796641859,challenger4,ADA,0.130979,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.53 not below -2.0,3.665
+1796641859,challenger4,AVAX,5.73,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.74 not below -2.0,3.49
+1796641859,challenger4,LINK,7.64077,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.49 not below -2.0,3.023
+1796641859,challenger4,XRP,0.79824,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.13 not below -2.0,0.501
+1796641859,challenger4,DOGE,0.05011,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.23 not below -2.0,0.399
+1796641859,challenger4,DOT,0.52115,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.01 not below -2.0,0.959
+1796641859,challenger4,LTC,34.925,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.97 not below -2.0,1.432
