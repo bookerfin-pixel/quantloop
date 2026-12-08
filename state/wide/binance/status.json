@@ -127,51 +127,34 @@
  ],
  "breaks_count": 12,
  "files": {
-  "asked": 0,
+  "asked": 515,
   "days_merged": 0,
   "failed": 0,
   "failed_first": [],
-  "fetched": 0,
+  "fetched": 515,
   "rows_left_out": 0,
   "volumes_unknown": 0
  },
  "months": {
-  "changed": [],
-  "first": "2018-01",
-  "last": "2026-10",
-  "left_for_next_run": [],
-  "newest_waiting_count": 500,
-  "newest_waiting_for": [
-   "0GUSDT",
-   "1000CATUSDT",
-   "1000CHEEMSUSDT",
-   "1000SATSUSDT",
-   "1INCHUSDT",
-   "1MBABYDOGEUSDT",
-   "2ZUSDT",
-   "AAOIBUSDT",
-   "AAPLBUSDT",
-   "AAVEUSDT",
-   "ACEUSDT",
-   "ACHUSDT",
-   "ACMUSDT",
-   "ACTUSDT",
-   "ADAUSDT",
-   "ADBEBUSDT",
-   "ADXUSDT",
-   "AEROUSDT",
-   "AEVOUSDT",
-   "AGLDUSDT"
+  "changed": [
+   "2026-11"
   ],
-  "on_file": 106,
-  "settled_this_run": []
+  "first": "2018-01",
+  "last": "2026-11",
+  "left_for_next_run": [],
+  "newest_waiting_count": 0,
+  "newest_waiting_for": [],
+  "on_file": 107,
+  "settled_this_run": [
+   "2026-11"
+  ]
  },
  "newest_month": "2026-11",
  "ok": true,
  "pairs": {
-  "ended_before_newest": 695,
-  "found": 774,
-  "kept": 695,
+  "ended_before_newest": 194,
+  "found": 792,
+  "kept": 709,
   "left_out": {
    "leveraged token": [
     "1INCHDOWNUSDT",
@@ -258,29 +241,10 @@
   },
   "months_unreadable": 0,
   "months_unreadable_first": [],
-  "trading_not_in_archive": [
-   "ANTBUSDT",
-   "ARTYBUSDT",
-   "EWJBUSDT",
-   "EWTBUSDT",
-   "EWZBUSDT",
-   "EWZSBUSDT",
-   "FRHCBUSDT",
-   "IBITBUSDT",
-   "IGVBUSDT",
-   "IWMBUSDT",
-   "MELIBUSDT",
-   "MINIMAXBUSDT",
-   "MONUSDT",
-   "NUBUSDT",
-   "SOXXBUSDT",
-   "TENCENTBUSDT",
-   "TTWOBUSDT",
-   "ZHIPUBUSDT"
-  ]
+  "trading_not_in_archive": []
  },
- "ran": 1796649218,
- "ran_utc": "2026-12-07 13:13Z",
+ "ran": 1796739543,
+ "ran_utc": "2026-12-08 14:19Z",
  "redenominated_count": 8,
  "settled": [
   "2018-01",
@@ -388,7 +352,8 @@
   "2026-07",
   "2026-08",
   "2026-09",
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ],
  "sources": {
   "archive_list": {
@@ -398,13 +363,13 @@
    ],
    "note": "",
    "ok": true,
-   "pairs": 774
+   "pairs": 792
   },
   "exchange_info": {
    "note": "",
    "ok": true,
    "pairs": 791,
-   "trading": 534
+   "trading": 533
   },
   "fallback": false
  },
