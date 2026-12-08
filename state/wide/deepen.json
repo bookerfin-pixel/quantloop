@@ -419,6 +419,11 @@
   "result": "no candles",
   "want_from": 1633824000
  },
+ "ESP": {
+  "at": 1796697257,
+  "result": "added 0 days; closes differ by 0.36% at the median and 0.93% at the ninth decile over 30 days",
+  "want_from": 1639008000
+ },
  "ESPORTS": {
   "at": 1793602097,
   "result": "not listed",
@@ -468,6 +473,11 @@
   "at": 1791378076,
   "result": "added 1105 days; closes differ by 0.06% at the median and 0.22% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "FHE": {
+  "at": 1796697257,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639008000
  },
  "FIGHT": {
   "at": 1796029148,
@@ -1074,6 +1084,11 @@
   "result": "added 875 days; closes differ by 0.07% at the median and 0.17% at the ninth decile over 31 days",
   "want_from": 1633651200
  },
+ "SAPIEN": {
+  "at": 1796697257,
+  "result": "added 0 days; closes differ by 0.21% at the median and 0.44% at the ninth decile over 31 days",
+  "want_from": 1639008000
+ },
  "SEI": {
   "at": 1791378076,
   "result": "added 429 days; closes differ by 0.07% at the median and 0.17% at the ninth decile over 31 days",
@@ -1314,6 +1329,11 @@
   "result": "no candles",
   "want_from": 1634428800
  },
+ "WBT": {
+  "at": 1796697257,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639008000
+ },
  "WCT": {
   "at": 1795421531,
   "result": "no candles",
@@ -1433,6 +1453,11 @@
   "at": 1792113157,
   "result": "not listed",
   "want_from": 1634428800
+ },
+ "ZETA": {
+  "at": 1796697257,
+  "result": "added 321 days; closes differ by 0.30% at the median and 0.69% at the ninth decile over 31 days",
+  "want_from": 1639008000
  },
  "ZEUS": {
   "at": 1791507774,
