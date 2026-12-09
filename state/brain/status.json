@@ -1,34 +1,35 @@
 {
- "failed": [
-  "FAILED: headlines from decrypt (https://decrypt.co/feed): ReadTimeout: HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20.0)"
- ],
+ "failed": [],
  "fng": {
-  "added": 0,
+  "added": 1,
   "holes_left": 0,
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "revised": 0
  },
  "headlines": {
-  "coindesk": 20,
-  "cointelegraph": 18,
+  "coindesk": 14,
+  "cointelegraph": 11,
+  "decrypt": 13,
   "fed": 0,
-  "theblock": 16
+  "theblock": 12
  },
  "markers": {
-  "newest_close": "2026-12-07",
-  "written": []
+  "newest_close": "2026-12-08",
+  "written": [
+   "2026-12-08"
+  ]
  },
- "ok": false,
+ "ok": true,
  "perps": {
   "read": 9
  },
- "ran": 1796755146,
- "ran_utc": "2026-12-08T18:39Z",
+ "ran": 1796816083,
+ "ran_utc": "2026-12-09T11:34Z",
  "red": false,
  "stablecoins": {
-  "added": 0,
+  "added": 1,
   "holes_left": 0,
-  "last": "2026-12-07",
+  "last": "2026-12-08",
   "revised": 2101
  },
  "version": 1
