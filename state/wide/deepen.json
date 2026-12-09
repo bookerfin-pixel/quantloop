@@ -155,9 +155,9 @@
   "want_from": 1634428800
  },
  "AVAAI": {
-  "at": 1796633739,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638921600
+  "at": 1796817513,
+  "result": "not listed",
+  "want_from": 1639094400
  },
  "AVAX": {
   "at": 1791378076,
@@ -475,9 +475,9 @@
   "want_from": 1633651200
  },
  "FHE": {
-  "at": 1796697257,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639008000
+  "at": 1796817513,
+  "result": "not listed",
+  "want_from": 1639094400
  },
  "FIGHT": {
   "at": 1796029148,
@@ -794,6 +794,11 @@
   "result": "no candles",
   "want_from": 1633824000
  },
+ "MOVR": {
+  "at": 1796817513,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639094400
+ },
  "MYX": {
   "at": 1796311073,
   "result": "not listed",
@@ -818,6 +823,11 @@
   "at": 1791507774,
   "result": "not listed",
   "want_from": 1633824000
+ },
+ "NMR": {
+  "at": 1796817513,
+  "result": "added 1105 days; closes differ by 0.36% at the median and 1.15% at the ninth decile over 31 days",
+  "want_from": 1639094400
  },
  "NPC": {
   "at": 1791507774,
@@ -1139,6 +1149,11 @@
   "result": "added 1105 days; closes differ by 0.03% at the median and 0.07% at the ninth decile over 31 days",
   "want_from": 1633651200
  },
+ "SOMI": {
+  "at": 1796817513,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639094400
+ },
  "SPACE": {
   "at": 1794988527,
   "result": "not listed",
@@ -1163,6 +1178,11 @@
   "at": 1792213106,
   "result": "not listed",
   "want_from": 1634515200
+ },
+ "STG": {
+  "at": 1796817513,
+  "result": "added 868 days; closes differ by 0.37% at the median and 1.03% at the ninth decile over 31 days",
+  "want_from": 1639094400
  },
  "STORJ": {
   "at": 1793690049,
@@ -1330,9 +1350,9 @@
   "want_from": 1634428800
  },
  "WBT": {
-  "at": 1796697257,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639008000
+  "at": 1796817513,
+  "result": "not listed",
+  "want_from": 1639094400
  },
  "WCT": {
   "at": 1795421531,
@@ -1348,6 +1368,11 @@
   "at": 1791507774,
   "result": "not used: only 6 days in common",
   "want_from": 1633824000
+ },
+ "WIN": {
+  "at": 1796817513,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639094400
  },
  "WINGS": {
   "at": 1792300016,
@@ -1370,9 +1395,9 @@
   "want_from": 1637193600
  },
  "WOO": {
-  "at": 1796633739,
-  "result": "not listed, to be asked once more",
-  "want_from": 1638921600
+  "at": 1796817513,
+  "result": "not listed",
+  "want_from": 1639094400
  },
  "XAN": {
   "at": 1793168195,

@@ -1,10 +1,10 @@
 {
  "coinbase": {
-  "coins": 3,
-  "days_added": 321,
+  "coins": 2,
+  "days_added": 1973,
   "failed": [],
   "mismatch": [],
-  "not_listed": 2
+  "not_listed": 7
  },
  "funding": {
   "days_added": 89,
@@ -12,18 +12,19 @@
   "symbols": 89
  },
  "kraken": {
-  "days_added": 2670,
+  "days_added": 3487,
   "failed": [],
   "joined_today": [
-   "ZETA",
-   "FHE",
-   "SAPIEN",
-   "ESP",
-   "WBT"
+   "ANTS",
+   "WIN",
+   "NMR",
+   "MOVR",
+   "SOMI",
+   "STG"
   ],
-  "listed": 296,
-  "on_the_list": 297,
-  "pairs_read": 296,
+  "listed": 302,
+  "on_the_list": 303,
+  "pairs_read": 302,
   "pegged_skipped": [
    "AUSD",
    "CASH",
@@ -32,21 +33,20 @@
    "OUSD",
    "SOFID",
    "USAT",
-   "USDGO",
    "USDPT",
    "USDSM",
    "USDSUI",
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 171,
-  "quoted": 633,
+  "qualified_today": 179,
+  "quoted": 635,
   "quotes_failed": "",
-  "quotes_written": 295,
+  "quotes_written": 301,
   "unquoted": [
    "TRU"
   ],
-  "usd_pairs": 641
+  "usd_pairs": 642
  },
  "ok": true,
  "probes": {
@@ -61,7 +61,7 @@
    "ok": true
   }
  },
- "ran": 1796697257,
- "ran_utc": "2026-12-08 02:34Z",
+ "ran": 1796817513,
+ "ran_utc": "2026-12-09 11:58Z",
  "settings_not_used": []
 }
