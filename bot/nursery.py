@@ -37,6 +37,7 @@ import argparse
 import hashlib
 import json
 import math
+import re
 import sys
 from datetime import datetime, timezone
 
@@ -47,6 +48,8 @@ from . import backtest, bench, config, promote
 YEAR_DAYS = 365         # the year before an idea was seen, replayed for its usual exposure
 LEADER_DAYS = 60        # days on paper before an idea can lead the table
 VERSION = 1
+RESULT_RE = re.compile(r"^### Result (H\d+): (\w+)", re.M)
+ENDED = ("killed", "voided")   # a verdict that rules an idea out of the line for a slot
 
 
 def ideas_dir():
@@ -142,6 +145,12 @@ def reading(s: dict, seen_ts: int, rules: dict) -> dict:
     return out
 
 
+def verdicts() -> dict[str, str]:
+    """Each hypothesis's last verdict in LEDGER.md's results (killed, voided, unproven, promoted, ...)."""
+    path = config.ROOT / "LEDGER.md"
+    return dict(RESULT_RE.findall(path.read_text(encoding="utf-8"))) if path.exists() else {}
+
+
 def in_slots() -> dict[str, str]:
     """Which hypothesis each running test, and the champion, is: hypothesis -> where it runs."""
     out = {}
@@ -157,9 +166,10 @@ def in_slots() -> dict[str, str]:
 
 def leader(rows: list[dict]) -> str | None:
     """The idea a free slot goes to first: the highest confidence among those with LEADER_DAYS days or more on
-    paper, in no slot, and not ended by the early kill on losses. None when no idea is there yet."""
+    paper, in no slot, not ended by the early kill on losses, and not killed or voided by a test of its own (on
+    2026-12-09 the table named H5 five days after its test killed it). None when no idea is there yet."""
     fit = [r for r in rows if (r.get("days") or 0) >= LEADER_DAYS and not r.get("slot") and r.get("early_kill_day") is None
-           and r.get("confidence") is not None]
+           and r.get("confidence") is not None and r.get("verdict") not in ENDED]
     return max(fit, key=lambda r: (r["confidence"], r["days"]))["idea"] if fit else None
 
 
@@ -173,16 +183,16 @@ def table(rows: list[dict], problems: list[str], made_on: str) -> str:
     lines = [f"# The nursery", "", f"Read on {made_on}, on candles to the end of that day's last whole UTC day. "
              f"Each idea on paper from the day it was first seen, replayed through the engine; out of sample, and "
              f"a replay, not a slot. Nothing is promoted from here (bot/nursery.py says how it is read).", "",
-             f"Next in line for a free slot: {lead or 'none yet (an idea needs ' + str(LEADER_DAYS) + ' days on paper, no slot, and no early kill)'}",
+             f"Next in line for a free slot: {lead or 'none yet (an idea needs ' + str(LEADER_DAYS) + ' days on paper, no slot, no early kill, and no test of its own that killed it)'}",
              "", "| idea | strategy | first seen | days | net | basket | skill | daily skill t | confidence | fills | "
-             "worst fall | early kill | slot |", "|" + "---|" * 13]
+             "worst fall | early kill | slot | verdict |", "|" + "---|" * 14]
     for r in rows:
         kill = "" if r.get("early_kill_day") is None else f"day {r['early_kill_day']:.0f}"
         t = "" if r.get("skill_t") is None else f"{r['skill_t']:+.2f}"
         lines.append(f"| {r['idea']} | {r.get('strategy', '')} | {r.get('seen', '')} | {r.get('days', 0)} | "
                      f"{_pct(r.get('net'))} | {_pct(r.get('basket'))} | {_pct(r.get('skill'))} | {t} | "
                      f"{_pct(r.get('confidence'), signed=False)} | {r.get('fills', '')} | {_pct(r.get('max_drawdown'))} | "
-                     f"{kill} | {r.get('slot') or ''} |")
+                     f"{kill} | {r.get('slot') or ''} | {r.get('verdict') or ''} |")
     if problems:
         lines += ["", "## Not read", ""] + [f"- {p}" for p in problems]
     return "\n".join(lines) + "\n"
@@ -205,11 +215,12 @@ def main(argv: list[str] | None = None) -> int:
     seen_path = state_dir() / "seen.json"
     seen = json.loads(seen_path.read_text(encoding="utf-8")) if seen_path.exists() else {}
     seen = stamp(seen, found, today)
-    slots = in_slots()
+    slots, ended = in_slots(), verdicts()
     rows = []
     for name, cfg in found:
         day = seen[name]["seen"]
-        row = {"idea": name, "strategy": cfg["strategy"], "seen": day, "slot": slots.get(name), "days": 0}
+        row = {"idea": name, "strategy": cfg["strategy"], "seen": day, "slot": slots.get(name), "days": 0,
+               "verdict": ended.get(name)}
         forward = (_day_ts(today) - _day_ts(day)) // 86400
         if forward >= 1:
             try:

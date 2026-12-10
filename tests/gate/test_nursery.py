@@ -112,6 +112,12 @@ def test_the_leader_is_the_most_confident_idea_with_sixty_days_in_no_slot_and_no
             {"idea": "F", "days": 0, "slot": None}]
     assert nursery.leader(rows) == "E"
     assert nursery.leader(rows[:4]) == "D" and nursery.leader(rows[:3]) is None
+    # an idea its own test killed or voided is out of the line; one left unproven is not
+    killed = [dict(r, verdict="killed") if r["idea"] == "E" else r for r in rows]
+    assert nursery.leader(killed) == "D"
+    assert nursery.leader([dict(r, verdict="voided") for r in rows[3:5]]) is None
+    assert nursery.leader([dict(r, verdict="unproven") if r["idea"] == "E" else r for r in rows]) == "E"
+    assert "| E | " in nursery.table(killed, [], "2026-12-09") and "| killed |" in nursery.table(killed, [], "2026-12-09")
     text = nursery.table(rows, ["FAILED: X could not be replayed (boom)"], "2026-11-15")
     assert "Next in line for a free slot: E" in text and "## Not read" in text and "- FAILED: X could not be replayed" in text
     assert text.index("| C |") < text.index("| A |") < text.index("| B |")               # by confidence, highest first
@@ -254,3 +260,15 @@ def test_a_nursery_idea_may_bring_a_strategy_of_its_own_and_never_change_one_a_t
     assert broken.returncode == 1 and "cannot be read as Python" in broken.stdout
     docs = gate_on(tmp_path / "g", {}, {"bot/strategy.py": NEW_ONE.replace('"""strategies"""', '"""all the strategies"""'), **IDEA})
     assert docs.returncode == 0, docs.stdout                         # the module's docstring runs nothing
+
+
+def test_the_verdicts_are_read_from_the_ledger_as_the_bot_writes_them(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "ROOT", tmp_path)
+    assert nursery.verdicts() == {}
+    (tmp_path / "LEDGER.md").write_text("# Ledger\n\n## H5: x\n\n## Results\n\n### Result H4: killed\n- Slot: c1\n"
+                                         "### Result H5: killed\n### Result H3: voided\n### First look H6: passed\n"
+                                         "### Result H8: promoted\n### Result H8: reverted\n", encoding="utf-8")
+    assert nursery.verdicts() == {"H4": "killed", "H5": "killed", "H3": "voided", "H8": "reverted"}
+    monkeypatch.setattr(config, "ROOT", REPO)
+    assert nursery.verdicts().get("H5") == "killed"          # the repo's own ledger: H5 was killed on 2026-12-04
+
