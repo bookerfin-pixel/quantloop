@@ -1,10 +1,10 @@
 {
  "coinbase": {
-  "coins": 2,
-  "days_added": 1973,
+  "coins": 1,
+  "days_added": 0,
   "failed": [],
   "mismatch": [],
-  "not_listed": 7
+  "not_listed": 1
  },
  "funding": {
   "days_added": 89,
@@ -12,19 +12,15 @@
   "symbols": 89
  },
  "kraken": {
-  "days_added": 3487,
+  "days_added": 697,
   "failed": [],
   "joined_today": [
-   "ANTS",
-   "WIN",
-   "NMR",
-   "MOVR",
-   "SOMI",
-   "STG"
+   "STRN",
+   "ALLO"
   ],
-  "listed": 302,
-  "on_the_list": 303,
-  "pairs_read": 302,
+  "listed": 304,
+  "on_the_list": 305,
+  "pairs_read": 304,
   "pegged_skipped": [
    "AUSD",
    "CASH",
@@ -39,10 +35,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 179,
+  "qualified_today": 182,
   "quoted": 635,
   "quotes_failed": "",
-  "quotes_written": 301,
+  "quotes_written": 303,
   "unquoted": [
    "TRU"
   ],
@@ -61,7 +57,7 @@
    "ok": true
   }
  },
- "ran": 1796817513,
- "ran_utc": "2026-12-09 11:58Z",
+ "ran": 1796873845,
+ "ran_utc": "2026-12-10 03:37Z",
  "settings_not_used": []
 }

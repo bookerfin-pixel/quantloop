@@ -89,6 +89,11 @@
   "result": "added 0 days; closes differ by 0.55% at the median and 1.03% at the ninth decile over 31 days",
   "want_from": 1634515200
  },
+ "ALLO": {
+  "at": 1796873845,
+  "result": "added 0 days; closes differ by 0.66% at the median and 2.74% at the ninth decile over 30 days",
+  "want_from": 1639180800
+ },
  "ALT": {
   "at": 1792732825,
   "result": "no candles",
@@ -1443,6 +1448,11 @@
   "at": 1791378076,
   "result": "added 462 days; closes differ by 0.02% at the median and 0.07% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "XTEN": {
+  "at": 1796873845,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639180800
  },
  "XTZ": {
   "at": 1791767043,
