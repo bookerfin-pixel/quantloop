@@ -3,7 +3,7 @@
   "created_at": 1791912405,
   "day": "2026-12-10",
   "day_open_equity": 7666.310289342966,
-  "equity_rows": 1386,
+  "equity_rows": 1387,
   "fees_paid": 113.72952272583628,
   "fills_day": {
     "counts": {
@@ -13,8 +13,8 @@
   },
   "halted_day": "2026-11-20",
   "initial_cash": 10000.0,
-  "last_bar": 1796893200,
-  "last_run_ts": 1796897449,
+  "last_bar": 1796896800,
+  "last_run_ts": 1796901045,
   "marks": {},
   "n_trades": 75,
   "name": "challenger4",
