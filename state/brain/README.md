@@ -1,24 +1,61 @@
 # The brain's sensors
 
-Read on 2026-12-10T22:56Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-11T15:16Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
-Markers for 2026-12-09 (written 2026-12-10T03:13Z): 5 of 5 measured point lower, 0 to a turn.
+Markers for 2026-12-10 (written 2026-12-11T15:16Z): 5 of 5 measured point lower, 0 to a turn.
 
 | marker | measured as | reading | points |
 |---|---|---|---|
 | 1. BTC against its 52 week low | last weekly close against the lowest of the 52 weeks before | $46,386 (week to 2026-12-06) against $59,490 | lower |
 | 2. BTC against its 200 week average | weekly close against the average of the last 200 | $46,386 against $68,465 | lower |
-| 3. BTC's own trend | close against the close 30 days before | -33.0% (BTC $50,430) | lower |
-| 4. Stablecoin supply | change in the total over 30 days | -3.8% ($282.0 billion) | lower |
+| 3. BTC's own trend | close against the close 30 days before | -36.4% (BTC $46,867) | lower |
+| 4. Stablecoin supply | change in the total over 30 days | -3.3% ($282.5 billion) | lower |
 | 5. US spot BTC ETF flows | not collected: no free feed yet | not collected | n/a |
 | 6. The Fed and the dollar | not collected: needs a FRED key | not collected | n/a |
 | 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | not enough record yet (30 days of readings) | n/a |
-| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 5; BTC funding over 7 days +0.1%; BTC over 7 days -14.3% | lower |
+| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 5; BTC funding over 7 days +0.1%; BTC over 7 days -11.2% | lower |
 
-## Headlines first seen in the last 24 hours (128)
+## Headlines first seen in the last 24 hours (105)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-11 15:03 decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto
+- 2026-12-11 14:45 coindesk: Reports of bitcoin's death have always been greatly exaggerated
+- 2026-12-11 14:02 decrypt: 'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing
+- 2026-12-11 13:33 decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates
+- 2026-12-11 13:15 cointelegraph: Robinhood event contracts increase 117% as crypto trading volume nearly halves
+- 2026-12-11 13:14 theblock: Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today
+- 2026-12-11 12:41 cointelegraph: Zcash testnet adds post-quantum addresses, freezes Sapling deposits
+- 2026-12-11 12:37 decrypt: Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears
+- 2026-12-11 12:15 coindesk: Bitcoin trades at 33% below its long-term trend, other assets are faring worse
+- 2026-12-11 11:52 cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November
+- 2026-12-11 11:45 theblock: Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years
+- 2026-12-11 11:35 decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads
+- 2026-12-11 11:08 cointelegraph: THORChain proposal offers nodes a way to turn away illicit funds
+- 2026-12-11 11:02 coindesk: Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto
+- 2026-12-11 10:27 coindesk: Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow
+- 2026-12-11 10:02 cointelegraph: Blockchain.com among first crypto exchanges registered by Nigerian SEC
+- 2026-12-11 10:01 decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today
+- 2026-12-11 09:14 cointelegraph: Washington state judge rules Coinbase staking is not a security
+- 2026-12-11 09:10 theblock: FDIC board approves final rule implementing GENIUS Act for payment stablecoins
+- 2026-12-11 09:01 theblock: Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value
+- 2026-12-11 07:58 cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks
+- 2026-12-11 06:52 coindesk: Zcash’s quantum-resistant payment upgrade goes live on official testnet
+- 2026-12-11 06:42 coindesk: No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities
+- 2026-12-11 06:06 coindesk: Goldman pulls the plug on its Bitcoin income ETF before it ever launches
+- 2026-12-11 06:00 theblock: Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle
+- 2026-12-11 05:50 coindesk: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks
+- 2026-12-11 05:35 theblock: Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more
+- 2026-12-11 05:31 coindesk: Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth
+- 2026-12-11 05:09 coindesk: KuCoin calls EU sanctions plan confusing, says it was never heard
+- 2026-12-11 05:08 coindesk: Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins
+- 2026-12-11 03:51 cointelegraph: Anthropic warns it may be unable to stop AI from deploying itself
+- 2026-12-11 03:06 theblock: Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys
+- 2026-12-11 02:43 cointelegraph: Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade
+- 2026-12-11 00:55 cointelegraph: Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
+- 2026-12-11 00:11 cointelegraph: Ledger users urged to update devices over Bitcoin Taproot flaw
+- 2026-12-10 23:29 coindesk: Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat
+- 2026-12-10 23:16 cointelegraph: Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express
 - 2026-12-10 22:16 decrypt: A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike
 - 2026-12-10 21:29 cointelegraph: Coinbase sets January deadline for Bitcoin quantum security upgrades
 - 2026-12-10 21:14 cointelegraph: US regulators push ahead with crypto rules before Democrats take control
@@ -62,41 +99,4 @@ Other people's words, kept as data with their links in state/brain/headlines/: n
 - 2026-12-10 13:20 cointelegraph: Ethereum Foundation sets first Kernel funding review for Q2 2027
 - 2026-12-10 13:01 theblock: BitGo launches AI-assisted security service for businesses in and beyond crypto
 - 2026-12-10 12:49 cointelegraph: Dolomite’s USD1 pool has less than a cent available for withdrawals
-- 2026-12-10 12:31 theblock: Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years
-- 2026-12-10 12:22 coindesk: Bitcoin traders still have their seat belts on
-- 2026-12-10 12:06 cointelegraph: US bill targets anonymous access to foreign AI hacking tools
-- 2026-12-10 11:48 coindesk: Dormant bitcoin address moves $28 million after 15 years
-- 2026-12-10 11:41 decrypt: EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs
-- 2026-12-10 11:34 cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures
-- 2026-12-10 11:30 coindesk: Optimism developer OP Labs lays off roughly half its workforce, engineer says
-- 2026-12-10 11:17 coindesk: Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines
-- 2026-12-10 11:11 coindesk: U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target
-- 2026-12-10 11:11 cointelegraph: Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts
-- 2026-12-10 11:02 theblock: Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia
-- 2026-12-10 10:56 coindesk: Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps
-- 2026-12-10 10:51 theblock: Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats
-- 2026-12-10 10:39 decrypt: Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries
-- 2026-12-10 10:26 cointelegraph: DeepSeek eyes $250B IPO valuation with February filing target: Report
-- 2026-12-10 10:09 theblock: EU institutions reach digital euro deal, paving way for 2027 pilot
-- 2026-12-10 09:54 cointelegraph: EU Council and Parliament reach agreement on digital euro rules
-- 2026-12-10 09:52 coindesk: Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%
-- 2026-12-10 09:37 theblock: Hong Kong passes crypto tax break bill for private funds and family offices
-- 2026-12-10 06:15 coindesk: EU announces digital euro deal, lays groundwork for future offline payments
-- 2026-12-10 06:03 coindesk: This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000
-- 2026-12-10 05:55 coindesk: New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork
-- 2026-12-10 05:20 theblock: CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more
-- 2026-12-10 04:48 coindesk: Bitcoin falls below $48,000 ahead of U.S. CPI inflation report
-- 2026-12-10 03:17 theblock: SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets
-- 2026-12-10 03:03 cointelegraph: Hong Kong passes crypto tax break, courting funds and family offices
-- 2026-12-10 02:23 coindesk: UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower
-- 2026-12-10 01:03 cointelegraph: Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’
-- 2026-12-09 23:37 coindesk: Some U.S. House Democrats think there’s still a place for next version of Clarity Act
-- 2026-12-09 23:10 cointelegraph: Broadridge pilots stock tokenization for employee shareholders
-- 2026-12-09 22:23 cointelegraph: Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief
-- 2026-12-09 22:20 theblock: Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats
-- 2026-12-09 22:19 coindesk: AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says
-- 2026-12-09 21:36 decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says
-- 2026-12-09 21:19 cointelegraph: Cypherpunk moves to shore up share price with reverse stock split
-- 2026-12-09 20:54 cointelegraph: Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint
-- 2026-12-09 20:46 decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade
-- and 48 more in the file
+- and 25 more in the file
