@@ -800,9 +800,9 @@
   "want_from": 1633824000
  },
  "MOVR": {
-  "at": 1796817513,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639094400
+  "at": 1796969355,
+  "result": "not listed",
+  "want_from": 1639267200
  },
  "MYX": {
   "at": 1796311073,
@@ -1155,9 +1155,9 @@
   "want_from": 1633651200
  },
  "SOMI": {
-  "at": 1796817513,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639094400
+  "at": 1796969355,
+  "result": "not listed",
+  "want_from": 1639267200
  },
  "SPACE": {
   "at": 1794988527,
@@ -1208,6 +1208,11 @@
   "at": 1791378076,
   "result": "added 518 days; closes differ by 0.06% at the median and 0.15% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "SUSHI": {
+  "at": 1796969355,
+  "result": "added 1105 days; closes differ by 0.18% at the median and 0.78% at the ninth decile over 31 days",
+  "want_from": 1639267200
  },
  "SYN": {
   "at": 1791421266,
@@ -1288,6 +1293,11 @@
   "at": 1791594078,
   "result": "not listed",
   "want_from": 1633910400
+ },
+ "UMA": {
+  "at": 1796969355,
+  "result": "added 1105 days; closes differ by 0.35% at the median and 1.34% at the ninth decile over 31 days",
+  "want_from": 1639267200
  },
  "UMXM": {
   "at": 1794988527,
@@ -1375,9 +1385,9 @@
   "want_from": 1633824000
  },
  "WIN": {
-  "at": 1796817513,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639094400
+  "at": 1796969355,
+  "result": "not listed",
+  "want_from": 1639267200
  },
  "WINGS": {
   "at": 1792300016,
@@ -1450,9 +1460,9 @@
   "want_from": 1633651200
  },
  "XTEN": {
-  "at": 1796873845,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639180800
+  "at": 1796969355,
+  "result": "not listed",
+  "want_from": 1639267200
  },
  "XTZ": {
   "at": 1791767043,

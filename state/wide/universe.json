@@ -4,209 +4,209 @@
    "altname": "0GUSD",
    "joined_at": 1791594078,
    "kraken": "0GUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 354,
+   "rank": 302,
    "since": "2026-10-10",
-   "usd_volume_24h": 10515.36
+   "usd_volume_24h": 12443.1
   },
   "2Z": {
    "altname": "2ZUSD",
    "joined_at": 1794380768,
    "kraken": "2ZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 308,
+   "rank": 401,
    "since": "2026-11-11",
-   "usd_volume_24h": 16716.73
+   "usd_volume_24h": 4970.13
   },
   "A": {
    "altname": "AUSD",
    "joined_at": 1792213106,
    "kraken": "AUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 204,
+   "rank": 153,
    "since": "2026-10-17",
-   "usd_volume_24h": 38287.81
+   "usd_volume_24h": 59972.26
   },
   "AAVE": {
    "altname": "AAVEUSD",
    "joined_at": 1791378076,
    "kraken": "AAVEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 17,
+   "rank": 18,
    "since": "2026-10-07",
-   "usd_volume_24h": 2985688.24
+   "usd_volume_24h": 2255448.87
   },
   "AB": {
    "altname": "ABUSD",
    "joined_at": 1795246872,
    "kraken": "ABUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 195,
+   "rank": 366,
    "since": "2026-11-21",
-   "usd_volume_24h": 44570.69
+   "usd_volume_24h": 7161.93
   },
   "ACT": {
    "altname": "ACTUSD",
    "joined_at": 1794120080,
    "kraken": "ACTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 199,
+   "rank": 114,
    "since": "2026-11-08",
-   "usd_volume_24h": 42875.59
+   "usd_volume_24h": 113399.44
   },
   "ACU": {
    "altname": "ACUUSD",
    "joined_at": 1792113157,
    "kraken": "ACUUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 185,
+   "rank": 244,
    "since": "2026-10-16",
-   "usd_volume_24h": 50420.91
+   "usd_volume_24h": 20307.01
   },
   "ADA": {
    "altname": "ADAUSD",
    "joined_at": 1791378076,
    "kraken": "ADAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 13,
+   "rank": 26,
    "since": "2026-10-07",
-   "usd_volume_24h": 4438783.25
+   "usd_volume_24h": 1570548.18
   },
   "ADI": {
    "altname": "ADIUSD",
    "joined_at": 1794554170,
    "kraken": "ADIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 151,
+   "rank": 141,
    "since": "2026-11-13",
-   "usd_volume_24h": 76813.31
+   "usd_volume_24h": 68143.96
   },
   "AERO": {
    "altname": "AEROUSD",
    "joined_at": 1791378076,
    "kraken": "AEROUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 54,
+   "rank": 67,
    "since": "2026-10-07",
-   "usd_volume_24h": 569207.61
+   "usd_volume_24h": 321254.61
   },
   "AI": {
    "altname": "AIUSD",
    "joined_at": 1791680427,
    "kraken": "AIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 426,
+   "rank": 234,
    "since": "2026-10-11",
-   "usd_volume_24h": 5319.43
+   "usd_volume_24h": 22077.53
   },
   "AIN": {
    "altname": "AINUSD",
    "joined_at": 1793079300,
    "kraken": "AINUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 422,
+   "rank": 344,
    "since": "2026-10-27",
-   "usd_volume_24h": 5576.3
+   "usd_volume_24h": 8510.94
   },
   "AIOZ": {
    "altname": "AIOZUSD",
    "joined_at": 1791680427,
    "kraken": "AIOZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
    "rank": 181,
    "since": "2026-10-11",
-   "usd_volume_24h": 53396.94
+   "usd_volume_24h": 38373.27
   },
   "AKE": {
    "altname": "AKEUSD",
    "joined_at": 1791378076,
    "kraken": "AKEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 78,
+   "rank": 83,
    "since": "2026-10-07",
-   "usd_volume_24h": 286474.64
+   "usd_volume_24h": 233070.45
   },
   "AKT": {
    "altname": "AKTUSD",
    "joined_at": 1791378076,
    "kraken": "AKTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 76,
+   "rank": 90,
    "since": "2026-10-07",
-   "usd_volume_24h": 305770.85
+   "usd_volume_24h": 206187.78
   },
   "ALEO": {
    "altname": "ALEOUSD",
    "joined_at": 1792213106,
    "kraken": "ALEOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 395,
+   "rank": 144,
    "since": "2026-10-17",
-   "usd_volume_24h": 7168.84
+   "usd_volume_24h": 67706.88
   },
   "ALGO": {
    "altname": "ALGOUSD",
    "joined_at": 1791378076,
    "kraken": "ALGOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 16,
+   "rank": 9,
    "since": "2026-10-07",
-   "usd_volume_24h": 3584966.07
+   "usd_volume_24h": 4430826.36
   },
   "ALIGN": {
    "altname": "ALIGNUSD",
    "joined_at": 1792213106,
    "kraken": "ALIGNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 457,
+   "rank": 477,
    "since": "2026-10-17",
-   "usd_volume_24h": 3333.58
+   "usd_volume_24h": 1749.95
   },
   "ALLO": {
    "altname": "ALLOUSD",
    "joined_at": 1796873845,
    "kraken": "ALLOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 66,
+   "rank": 108,
    "since": "2026-12-10",
-   "usd_volume_24h": 427741.73
+   "usd_volume_24h": 125361.94
   },
   "ALT": {
    "altname": "ALTUSD",
    "joined_at": 1792646441,
    "kraken": "ALTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 462,
+   "rank": 307,
    "since": "2026-10-22",
-   "usd_volume_24h": 3185.23
+   "usd_volume_24h": 11611.59
   },
   "ALTHEA": {
    "altname": "ALTHEAUSD",
    "joined_at": 1792387109,
    "kraken": "ALTHEAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 603,
+   "rank": 597,
    "since": "2026-10-19",
    "usd_volume_24h": 0.0
   },
@@ -214,311 +214,311 @@
    "altname": "ANTSUSD",
    "joined_at": 1796817513,
    "kraken": "ANTSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 87,
+   "rank": 125,
    "since": "2026-12-09",
-   "usd_volume_24h": 252107.5
+   "usd_volume_24h": 90195.62
   },
   "APE": {
    "altname": "APEUSD",
    "joined_at": 1792213106,
    "kraken": "APEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 82,
+   "rank": 58,
    "since": "2026-10-17",
-   "usd_volume_24h": 268622.22
+   "usd_volume_24h": 385638.93
   },
   "APR": {
    "altname": "APRUSD",
    "joined_at": 1791767043,
    "kraken": "APRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 295,
+   "rank": 342,
    "since": "2026-10-12",
-   "usd_volume_24h": 18397.61
+   "usd_volume_24h": 8544.7
   },
   "APT": {
    "altname": "APTUSD",
    "joined_at": 1791378076,
    "kraken": "APTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 112,
+   "rank": 119,
    "since": "2026-10-07",
-   "usd_volume_24h": 145730.31
+   "usd_volume_24h": 104430.18
   },
   "AR": {
    "altname": "ARUSD",
    "joined_at": 1791421266,
    "kraken": "ARUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 218,
+   "rank": 251,
    "since": "2026-10-08",
-   "usd_volume_24h": 34728.95
+   "usd_volume_24h": 19163.55
   },
   "ARB": {
    "altname": "ARBUSD",
    "joined_at": 1791378076,
    "kraken": "ARBUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 24,
+   "rank": 27,
    "since": "2026-10-07",
-   "usd_volume_24h": 2323613.6
+   "usd_volume_24h": 1563068.27
   },
   "ARKM": {
    "altname": "ARKMUSD",
    "joined_at": 1792732825,
    "kraken": "ARKMUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 229,
+   "rank": 184,
    "since": "2026-10-23",
-   "usd_volume_24h": 32855.75
+   "usd_volume_24h": 37153.55
   },
   "ARX": {
    "altname": "ARXUSD",
    "joined_at": 1792113157,
    "kraken": "ARXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 159,
+   "rank": 164,
    "since": "2026-10-16",
-   "usd_volume_24h": 67156.23
+   "usd_volume_24h": 48708.48
   },
   "ASTER": {
    "altname": "ASTERUSD",
    "joined_at": 1791378076,
    "kraken": "ASTERUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 72,
+   "rank": 76,
    "since": "2026-10-07",
-   "usd_volume_24h": 351944.11
+   "usd_volume_24h": 267660.71
   },
   "ATOM": {
    "altname": "ATOMUSD",
    "joined_at": 1791378076,
    "kraken": "ATOMUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 85,
+   "rank": 100,
    "since": "2026-10-07",
-   "usd_volume_24h": 254485.22
+   "usd_volume_24h": 144583.59
   },
   "AUDX": {
    "altname": "AUDXUSD",
    "joined_at": 1794033298,
    "kraken": "AUDXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 475,
+   "rank": 377,
    "since": "2026-11-07",
-   "usd_volume_24h": 2523.69
+   "usd_volume_24h": 6718.93
   },
   "AVA": {
    "altname": "AVAUSD",
    "joined_at": 1792026833,
    "kraken": "AVAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 224,
+   "rank": 315,
    "since": "2026-10-15",
-   "usd_volume_24h": 33684.52
+   "usd_volume_24h": 10616.25
   },
   "AVAAI": {
    "altname": "AVAAIUSD",
    "joined_at": 1796633739,
    "kraken": "AVAAIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 286,
+   "rank": 214,
    "since": "2026-12-07",
-   "usd_volume_24h": 19245.27
+   "usd_volume_24h": 26106.67
   },
   "AVAX": {
    "altname": "AVAXUSD",
    "joined_at": 1791378076,
    "kraken": "AVAXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 28,
+   "rank": 31,
    "since": "2026-10-07",
-   "usd_volume_24h": 1908135.24
+   "usd_volume_24h": 1393900.48
   },
   "AVL": {
    "altname": "AVLUSD",
    "joined_at": 1793168195,
    "kraken": "AVLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 565,
+   "rank": 426,
    "since": "2026-10-28",
-   "usd_volume_24h": 165.33
+   "usd_volume_24h": 3933.72
   },
   "AXS": {
    "altname": "AXSUSD",
    "joined_at": 1791680427,
    "kraken": "AXSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 262,
+   "rank": 383,
    "since": "2026-10-11",
-   "usd_volume_24h": 24612.87
+   "usd_volume_24h": 6351.73
   },
   "AZTEC": {
    "altname": "AZTECUSD",
    "joined_at": 1791940519,
    "kraken": "AZTECUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 152,
+   "rank": 117,
    "since": "2026-10-14",
-   "usd_volume_24h": 76063.25
+   "usd_volume_24h": 107346.55
   },
   "BABY": {
    "altname": "BABYUSD",
    "joined_at": 1791680427,
    "kraken": "BABYUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 149,
+   "rank": 187,
    "since": "2026-10-11",
-   "usd_volume_24h": 79302.33
+   "usd_volume_24h": 34950.17
   },
   "BAT": {
    "altname": "BATUSD",
    "joined_at": 1791507774,
    "kraken": "BATUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 124,
+   "rank": 156,
    "since": "2026-10-09",
-   "usd_volume_24h": 119407.3
+   "usd_volume_24h": 57877.88
   },
   "BCH": {
    "altname": "BCHUSD",
    "joined_at": 1791378076,
    "kraken": "BCHUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 40,
+   "rank": 45,
    "since": "2026-10-07",
-   "usd_volume_24h": 1051896.37
+   "usd_volume_24h": 653451.3
   },
   "BEAM": {
    "altname": "BEAMUSD",
    "joined_at": 1793427378,
    "kraken": "BEAMUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 156,
+   "rank": 140,
    "since": "2026-10-31",
-   "usd_volume_24h": 72205.99
+   "usd_volume_24h": 69069.14
   },
   "BERA": {
    "altname": "BERAUSD",
    "joined_at": 1794639592,
    "kraken": "BERAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 325,
+   "rank": 298,
    "since": "2026-11-14",
-   "usd_volume_24h": 14136.02
+   "usd_volume_24h": 12772.45
   },
   "BFI": {
    "altname": "BFIUSD",
    "joined_at": 1795939000,
    "kraken": "BFIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 541,
+   "rank": 474,
    "since": "2026-11-29",
-   "usd_volume_24h": 604.21
+   "usd_volume_24h": 1808.09
   },
   "BIGTIME": {
    "altname": "BIGTIMEUSD",
    "joined_at": 1795597672,
    "kraken": "BIGTIMEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 280,
+   "rank": 306,
    "since": "2026-11-25",
-   "usd_volume_24h": 19893.94
+   "usd_volume_24h": 12078.3
   },
   "BILL": {
    "altname": "BILLUSD",
    "joined_at": 1791940519,
    "kraken": "BILLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 96,
+   "rank": 107,
    "since": "2026-10-14",
-   "usd_volume_24h": 206001.56
+   "usd_volume_24h": 125656.92
   },
   "BLESS": {
    "altname": "BLESSUSD",
    "joined_at": 1793255211,
    "kraken": "BLESSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 43,
+   "rank": 28,
    "since": "2026-10-29",
-   "usd_volume_24h": 970823.52
+   "usd_volume_24h": 1543160.78
   },
   "BLUR": {
    "altname": "BLURUSD",
    "joined_at": 1795160641,
    "kraken": "BLURUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 338,
+   "rank": 247,
    "since": "2026-11-20",
-   "usd_volume_24h": 11900.82
+   "usd_volume_24h": 19693.41
   },
   "BMT": {
    "altname": "BMTUSD",
    "joined_at": 1792646441,
    "kraken": "BMTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 153,
+   "rank": 285,
    "since": "2026-10-22",
-   "usd_volume_24h": 75391.64
+   "usd_volume_24h": 14293.29
   },
   "BNB": {
    "altname": "BNBUSD",
    "joined_at": 1791378076,
    "kraken": "BNBUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 38,
+   "rank": 32,
    "since": "2026-10-07",
-   "usd_volume_24h": 1326899.78
+   "usd_volume_24h": 1352538.0
   },
   "BONK": {
    "altname": "BONKUSD",
    "joined_at": 1791378076,
    "kraken": "BONKUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 97,
+   "rank": 115,
    "since": "2026-10-07",
-   "usd_volume_24h": 205956.38
+   "usd_volume_24h": 109721.89
   },
   "BREV": {
    "altname": "BREVUSD",
    "joined_at": 1794988527,
    "kraken": "BREVUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 427,
+   "rank": 439,
    "since": "2026-11-18",
-   "usd_volume_24h": 5290.33
+   "usd_volume_24h": 3076.27
   },
   "BRL1": {
    "altname": "BRL1USD",
@@ -535,2027 +535,2037 @@
    "altname": "XBTUSD",
    "joined_at": 1791378076,
    "kraken": "XXBTZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
    "rank": 1,
    "since": "2026-10-07",
-   "usd_volume_24h": 446002308.35
+   "usd_volume_24h": 293752031.81
   },
   "BTR": {
    "altname": "BTRUSD",
    "joined_at": 1792732825,
    "kraken": "BTRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 367,
+   "rank": 217,
    "since": "2026-10-23",
-   "usd_volume_24h": 9418.39
+   "usd_volume_24h": 24873.84
   },
   "CAKE": {
    "altname": "CAKEUSD",
    "joined_at": 1792300016,
    "kraken": "CAKEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 188,
+   "rank": 207,
    "since": "2026-10-18",
-   "usd_volume_24h": 47455.43
+   "usd_volume_24h": 28102.96
   },
   "CAP": {
    "altname": "CAPUSD",
    "joined_at": 1791378076,
    "kraken": "CAPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 34,
+   "rank": 33,
    "since": "2026-10-07",
-   "usd_volume_24h": 1537549.22
+   "usd_volume_24h": 1285941.81
   },
   "CC": {
    "altname": "CCUSD",
    "joined_at": 1791378076,
    "kraken": "CCUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 51,
+   "rank": 42,
    "since": "2026-10-07",
-   "usd_volume_24h": 733316.27
+   "usd_volume_24h": 765705.78
   },
   "CCD": {
    "altname": "CCDUSD",
    "joined_at": 1793949762,
    "kraken": "CCDUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 178,
+   "rank": 166,
    "since": "2026-11-06",
-   "usd_volume_24h": 54628.05
+   "usd_volume_24h": 47921.16
   },
   "CFG": {
    "altname": "CFGUSD",
    "joined_at": 1794469385,
    "kraken": "CFGUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 177,
+   "rank": 322,
    "since": "2026-11-12",
-   "usd_volume_24h": 54670.83
+   "usd_volume_24h": 10172.17
   },
   "CFX": {
    "altname": "CFXUSD",
    "joined_at": 1791680427,
    "kraken": "CFXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 346,
+   "rank": 411,
    "since": "2026-10-11",
-   "usd_volume_24h": 11227.02
+   "usd_volume_24h": 4604.53
   },
   "CHIP": {
    "altname": "CHIPUSD",
    "joined_at": 1791378076,
    "kraken": "CHIPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 288,
+   "rank": 233,
    "since": "2026-10-07",
-   "usd_volume_24h": 19108.97
+   "usd_volume_24h": 22129.58
   },
   "CLANKER": {
    "altname": "CLANKERUSD",
    "joined_at": 1793863374,
    "kraken": "CLANKERUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 384,
+   "rank": 420,
    "since": "2026-11-05",
-   "usd_volume_24h": 7770.25
+   "usd_volume_24h": 4340.2
   },
   "CLOUD": {
    "altname": "CLOUDUSD",
    "joined_at": 1794554170,
    "kraken": "CLOUDUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 421,
+   "rank": 327,
    "since": "2026-11-13",
-   "usd_volume_24h": 5689.09
+   "usd_volume_24h": 9890.9
   },
   "COMP": {
    "altname": "COMPUSD",
    "joined_at": 1791680427,
    "kraken": "COMPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 202,
+   "rank": 179,
    "since": "2026-10-11",
-   "usd_volume_24h": 39951.6
+   "usd_volume_24h": 39778.99
   },
   "CPOOL": {
    "altname": "CPOOLUSD",
    "joined_at": 1795421531,
    "kraken": "CPOOLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 246,
+   "rank": 335,
    "since": "2026-11-23",
-   "usd_volume_24h": 30250.59
+   "usd_volume_24h": 9172.61
   },
   "CRV": {
    "altname": "CRVUSD",
    "joined_at": 1791378076,
    "kraken": "CRVUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 46,
+   "rank": 49,
    "since": "2026-10-07",
-   "usd_volume_24h": 877281.0
+   "usd_volume_24h": 534222.41
   },
   "CSPR": {
    "altname": "CSPRUSD",
    "joined_at": 1793255211,
    "kraken": "CSPRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 263,
+   "rank": 268,
    "since": "2026-10-29",
-   "usd_volume_24h": 24568.32
+   "usd_volume_24h": 16705.28
   },
   "CT": {
    "altname": "CTUSD",
    "joined_at": 1791940519,
    "kraken": "CTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 100,
+   "rank": 96,
    "since": "2026-10-14",
-   "usd_volume_24h": 197011.59
+   "usd_volume_24h": 161964.68
   },
   "CVX": {
    "altname": "CVXUSD",
    "joined_at": 1792559885,
    "kraken": "CVXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 84,
+   "rank": 85,
    "since": "2026-10-21",
-   "usd_volume_24h": 257363.19
+   "usd_volume_24h": 228017.64
   },
   "CYBER": {
    "altname": "CYBERUSD",
    "joined_at": 1794033298,
    "kraken": "CYBERUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 528,
+   "rank": 537,
    "since": "2026-11-07",
-   "usd_volume_24h": 815.12
+   "usd_volume_24h": 488.73
   },
   "DASH": {
    "altname": "DASHUSD",
    "joined_at": 1791378076,
    "kraken": "DASHUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 52,
+   "rank": 80,
    "since": "2026-10-07",
-   "usd_volume_24h": 622744.57
+   "usd_volume_24h": 251933.98
   },
   "DBR": {
    "altname": "DBRUSD",
    "joined_at": 1795597672,
    "kraken": "DBRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 210,
+   "rank": 149,
    "since": "2026-11-25",
-   "usd_volume_24h": 37284.92
+   "usd_volume_24h": 63252.09
   },
   "DCR": {
    "altname": "DCRUSD",
    "joined_at": 1796029148,
    "kraken": "DCRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 120,
+   "rank": 152,
    "since": "2026-11-30",
-   "usd_volume_24h": 131402.8
+   "usd_volume_24h": 61079.15
   },
   "DEEP": {
    "altname": "DEEPUSD",
    "joined_at": 1795597672,
    "kraken": "DEEPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 300,
+   "rank": 216,
    "since": "2026-11-25",
-   "usd_volume_24h": 17631.97
+   "usd_volume_24h": 26027.23
   },
   "DEGEN": {
    "altname": "DEGENUSD",
    "joined_at": 1794120080,
    "kraken": "DEGENUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 466,
+   "rank": 526,
    "since": "2026-11-08",
-   "usd_volume_24h": 2981.74
+   "usd_volume_24h": 596.5
   },
   "DGAI": {
    "altname": "DGAIUSD",
    "joined_at": 1795421531,
    "kraken": "DGAIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 25,
+   "rank": 19,
    "since": "2026-11-23",
-   "usd_volume_24h": 2159109.88
+   "usd_volume_24h": 2128283.04
   },
   "DNA": {
    "altname": "DNAUSD",
    "joined_at": 1792559885,
    "kraken": "DNAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 436,
+   "rank": 400,
    "since": "2026-10-21",
-   "usd_volume_24h": 4364.44
+   "usd_volume_24h": 5025.63
   },
   "DOG": {
    "altname": "DOGUSD",
    "joined_at": 1793255211,
    "kraken": "DOGUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 171,
+   "rank": 135,
    "since": "2026-10-29",
-   "usd_volume_24h": 58639.51
+   "usd_volume_24h": 74683.12
   },
   "DOGE": {
    "altname": "XDGUSD",
    "joined_at": 1791378076,
    "kraken": "XDGUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 10,
+   "rank": 22,
    "since": "2026-10-07",
-   "usd_volume_24h": 5031442.04
+   "usd_volume_24h": 1825229.49
   },
   "DOS": {
    "altname": "DOSUSD",
    "joined_at": 1791853490,
    "kraken": "DOSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 176,
+   "rank": 269,
    "since": "2026-10-13",
-   "usd_volume_24h": 54693.44
+   "usd_volume_24h": 16669.44
   },
   "DOT": {
    "altname": "DOTUSD",
    "joined_at": 1791378076,
    "kraken": "DOTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 26,
+   "rank": 38,
    "since": "2026-10-07",
-   "usd_volume_24h": 2152799.73
+   "usd_volume_24h": 965421.52
   },
   "DRV": {
    "altname": "DRVUSD",
    "joined_at": 1791378076,
    "kraken": "DRVUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 61,
+   "rank": 70,
    "since": "2026-10-07",
-   "usd_volume_24h": 488569.81
+   "usd_volume_24h": 316928.05
   },
   "EIGEN": {
    "altname": "EIGENUSD",
    "joined_at": 1791378076,
    "kraken": "EIGENUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 179,
+   "rank": 180,
    "since": "2026-10-07",
-   "usd_volume_24h": 53806.08
+   "usd_volume_24h": 38844.46
   },
   "ELIZAOS": {
    "altname": "ELIZAOSUSD",
    "joined_at": 1791378076,
    "kraken": "ELIZAOSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 444,
+   "rank": 553,
    "since": "2026-10-07",
-   "usd_volume_24h": 3850.37
+   "usd_volume_24h": 201.07
   },
   "ENA": {
    "altname": "ENAUSD",
    "joined_at": 1791378076,
    "kraken": "ENAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 12,
+   "rank": 24,
    "since": "2026-10-07",
-   "usd_volume_24h": 4450187.35
+   "usd_volume_24h": 1717905.25
   },
   "ESP": {
    "altname": "ESPUSD",
    "joined_at": 1796697257,
    "kraken": "ESPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 266,
+   "rank": 270,
    "since": "2026-12-08",
-   "usd_volume_24h": 23878.19
+   "usd_volume_24h": 16584.42
   },
   "ESPORTS": {
    "altname": "ESPORTSUSD",
    "joined_at": 1793515806,
    "kraken": "ESPORTSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 128,
+   "rank": 222,
    "since": "2026-11-01",
-   "usd_volume_24h": 110192.25
+   "usd_volume_24h": 24343.37
   },
   "ETC": {
    "altname": "ETCUSD",
    "joined_at": 1795597672,
    "kraken": "XETCZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 64,
+   "rank": 169,
    "since": "2026-11-25",
-   "usd_volume_24h": 449370.07
+   "usd_volume_24h": 45989.16
   },
   "ETH": {
    "altname": "ETHUSD",
    "joined_at": 1791378076,
    "kraken": "XETHZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
    "rank": 2,
    "since": "2026-10-07",
-   "usd_volume_24h": 85871331.17
+   "usd_volume_24h": 63808353.43
   },
   "ETHFI": {
    "altname": "ETHFIUSD",
    "joined_at": 1791507774,
    "kraken": "ETHFIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 117,
+   "rank": 198,
    "since": "2026-10-09",
-   "usd_volume_24h": 137691.11
+   "usd_volume_24h": 31489.97
   },
   "EUL": {
    "altname": "EULUSD",
    "joined_at": 1796029148,
    "kraken": "EULUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 110,
+   "rank": 182,
    "since": "2026-11-30",
-   "usd_volume_24h": 154646.84
+   "usd_volume_24h": 38286.22
   },
   "EURCV": {
    "altname": "EURCVUSD",
    "joined_at": 1796311073,
    "kraken": "EURCVUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 109,
+   "rank": 284,
    "since": "2026-12-03",
-   "usd_volume_24h": 158122.26
+   "usd_volume_24h": 14411.77
   },
   "EUROP": {
    "altname": "EUROPUSD",
    "joined_at": 1793602097,
    "kraken": "EUROPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 595,
+   "rank": 586,
    "since": "2026-11-02",
-   "usd_volume_24h": 5.91
+   "usd_volume_24h": 29.58
   },
   "EVAA": {
    "altname": "EVAAUSD",
    "joined_at": 1793168195,
    "kraken": "EVAAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 121,
+   "rank": 102,
    "since": "2026-10-28",
-   "usd_volume_24h": 125562.53
+   "usd_volume_24h": 138079.19
   },
   "FARTCOIN": {
    "altname": "FARTCOINUSD",
    "joined_at": 1791378076,
    "kraken": "FARTCOINUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 58,
+   "rank": 82,
    "since": "2026-10-07",
-   "usd_volume_24h": 513246.69
+   "usd_volume_24h": 244553.1
   },
   "FET": {
    "altname": "FETUSD",
    "joined_at": 1791378076,
    "kraken": "FETUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 23,
+   "rank": 25,
    "since": "2026-10-07",
-   "usd_volume_24h": 2391374.77
+   "usd_volume_24h": 1634157.58
   },
   "FHE": {
    "altname": "FHEUSD",
    "joined_at": 1796697257,
    "kraken": "FHEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 104,
+   "rank": 146,
    "since": "2026-12-08",
-   "usd_volume_24h": 185955.36
+   "usd_volume_24h": 66568.37
   },
   "FIGHT": {
    "altname": "FIGHTUSD",
    "joined_at": 1796029148,
    "kraken": "FIGHTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 49,
+   "rank": 65,
    "since": "2026-11-30",
-   "usd_volume_24h": 817016.83
+   "usd_volume_24h": 335265.31
   },
   "FIL": {
    "altname": "FILUSD",
    "joined_at": 1791378076,
    "kraken": "FILUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 60,
+   "rank": 81,
    "since": "2026-10-07",
-   "usd_volume_24h": 490644.58
+   "usd_volume_24h": 245435.94
   },
   "FLOKI": {
    "altname": "FLOKIUSD",
    "joined_at": 1793427378,
    "kraken": "FLOKIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 301,
+   "rank": 316,
    "since": "2026-10-31",
-   "usd_volume_24h": 17429.54
+   "usd_volume_24h": 10614.08
   },
   "FLR": {
    "altname": "FLRUSD",
    "joined_at": 1791594078,
    "kraken": "FLRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 102,
+   "rank": 116,
    "since": "2026-10-10",
-   "usd_volume_24h": 194568.99
+   "usd_volume_24h": 107975.74
   },
   "FOLD": {
    "altname": "FOLDUSD",
    "joined_at": 1792818075,
    "kraken": "FOLDUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 265,
+   "rank": 413,
    "since": "2026-10-24",
-   "usd_volume_24h": 24022.51
+   "usd_volume_24h": 4562.73
   },
   "FORTH": {
    "altname": "FORTHUSD",
    "joined_at": 1793863374,
    "kraken": "FORTHUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 492,
+   "rank": 533,
    "since": "2026-11-05",
-   "usd_volume_24h": 1754.97
+   "usd_volume_24h": 515.81
   },
   "FUN": {
    "altname": "FUNUSD",
    "joined_at": 1795939000,
    "kraken": "FUNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 105,
+   "rank": 148,
    "since": "2026-11-29",
-   "usd_volume_24h": 179110.36
+   "usd_volume_24h": 64330.01
   },
   "G": {
    "altname": "GUSD",
    "joined_at": 1793515806,
    "kraken": "GUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 372,
+   "rank": 221,
    "since": "2026-11-01",
-   "usd_volume_24h": 9174.54
+   "usd_volume_24h": 24383.06
   },
   "GALA": {
    "altname": "GALAUSD",
    "joined_at": 1791421266,
    "kraken": "GALAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 174,
+   "rank": 186,
    "since": "2026-10-08",
-   "usd_volume_24h": 56176.48
+   "usd_volume_24h": 36067.52
   },
   "GFI": {
    "altname": "GFIUSD",
    "joined_at": 1796633739,
    "kraken": "GFIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 172,
+   "rank": 309,
    "since": "2026-12-07",
-   "usd_volume_24h": 57315.57
+   "usd_volume_24h": 11531.31
   },
   "GLMR": {
    "altname": "GLMRUSD",
    "joined_at": 1794813311,
    "kraken": "GLMRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 146,
+   "rank": 224,
    "since": "2026-11-16",
-   "usd_volume_24h": 81029.48
+   "usd_volume_24h": 23699.39
   },
   "GMT": {
    "altname": "GMTUSD",
    "joined_at": 1791594078,
    "kraken": "GMTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 385,
+   "rank": 337,
    "since": "2026-10-10",
-   "usd_volume_24h": 7723.03
+   "usd_volume_24h": 8968.3
   },
   "GNOT": {
    "altname": "GNOTUSD",
    "joined_at": 1791507774,
    "kraken": "GNOTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 526,
+   "rank": 421,
    "since": "2026-10-09",
-   "usd_volume_24h": 850.47
+   "usd_volume_24h": 4262.82
   },
   "GRASS": {
    "altname": "GRASSUSD",
    "joined_at": 1791378076,
    "kraken": "GRASSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 55,
+   "rank": 35,
    "since": "2026-10-07",
-   "usd_volume_24h": 526171.22
+   "usd_volume_24h": 1078102.2
   },
   "GRT": {
    "altname": "GRTUSD",
    "joined_at": 1791767043,
    "kraken": "GRTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 137,
+   "rank": 150,
    "since": "2026-10-12",
-   "usd_volume_24h": 94446.04
+   "usd_volume_24h": 62844.34
   },
   "GTC": {
    "altname": "GTCUSD",
    "joined_at": 1791421266,
    "kraken": "GTCUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 362,
+   "rank": 433,
    "since": "2026-10-08",
-   "usd_volume_24h": 9671.92
+   "usd_volume_24h": 3319.16
   },
   "GWEI": {
    "altname": "GWEIUSD",
    "joined_at": 1792387109,
    "kraken": "GWEIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 251,
+   "rank": 121,
    "since": "2026-10-19",
-   "usd_volume_24h": 28551.87
+   "usd_volume_24h": 91688.04
   },
   "HBAR": {
    "altname": "HBARUSD",
    "joined_at": 1791378076,
    "kraken": "HBARUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 35,
+   "rank": 44,
    "since": "2026-10-07",
-   "usd_volume_24h": 1474136.81
+   "usd_volume_24h": 666626.25
   },
   "HNT": {
    "altname": "HNTUSD",
    "joined_at": 1791421266,
    "kraken": "HNTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 276,
+   "rank": 246,
    "since": "2026-10-08",
-   "usd_volume_24h": 20968.18
+   "usd_volume_24h": 19731.29
   },
   "HONEY": {
    "altname": "HONEYUSD",
    "joined_at": 1791594078,
    "kraken": "HONEYUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 198,
+   "rank": 226,
    "since": "2026-10-10",
-   "usd_volume_24h": 42997.62
+   "usd_volume_24h": 23186.43
   },
   "HYPE": {
    "altname": "HYPEUSD",
    "joined_at": 1791378076,
    "kraken": "HYPEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
    "rank": 6,
    "since": "2026-10-07",
-   "usd_volume_24h": 16427487.08
+   "usd_volume_24h": 10762633.9
   },
   "ICNT": {
    "altname": "ICNTUSD",
    "joined_at": 1792113157,
    "kraken": "ICNTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 95,
+   "rank": 105,
    "since": "2026-10-16",
-   "usd_volume_24h": 210703.31
+   "usd_volume_24h": 127499.16
   },
   "ICP": {
    "altname": "ICPUSD",
    "joined_at": 1791378076,
    "kraken": "ICPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 44,
+   "rank": 46,
    "since": "2026-10-07",
-   "usd_volume_24h": 956049.27
+   "usd_volume_24h": 648395.15
   },
   "IMX": {
    "altname": "IMXUSD",
    "joined_at": 1794554170,
    "kraken": "IMXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 254,
+   "rank": 235,
    "since": "2026-11-13",
-   "usd_volume_24h": 27355.58
+   "usd_volume_24h": 21943.74
   },
   "IN": {
    "altname": "INUSD",
    "joined_at": 1792905418,
    "kraken": "INUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 400,
+   "rank": 375,
    "since": "2026-10-25",
-   "usd_volume_24h": 6810.51
+   "usd_volume_24h": 6749.13
   },
   "INFI": {
    "altname": "INFIUSD",
    "joined_at": 1794988527,
    "kraken": "INFIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 390,
+   "rank": 353,
    "since": "2026-11-18",
-   "usd_volume_24h": 7481.87
+   "usd_volume_24h": 8014.82
   },
   "INIT": {
    "altname": "INITUSD",
    "joined_at": 1792818075,
    "kraken": "INITUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 189,
+   "rank": 59,
    "since": "2026-10-24",
-   "usd_volume_24h": 47314.8
+   "usd_volume_24h": 365234.33
   },
   "INJ": {
    "altname": "INJUSD",
    "joined_at": 1791378076,
    "kraken": "INJUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 36,
+   "rank": 41,
    "since": "2026-10-07",
-   "usd_volume_24h": 1359185.63
+   "usd_volume_24h": 794922.32
   },
   "IP": {
    "altname": "IPUSD",
    "joined_at": 1791853490,
    "kraken": "IPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 314,
+   "rank": 441,
    "since": "2026-10-13",
-   "usd_volume_24h": 16022.97
+   "usd_volume_24h": 2966.42
   },
   "JASMY": {
    "altname": "JASMYUSD",
    "joined_at": 1792213106,
    "kraken": "JASMYUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 148,
+   "rank": 167,
    "since": "2026-10-17",
-   "usd_volume_24h": 80683.8
+   "usd_volume_24h": 46814.87
   },
   "JTO": {
    "altname": "JTOUSD",
    "joined_at": 1791421266,
    "kraken": "JTOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 187,
+   "rank": 103,
    "since": "2026-10-08",
-   "usd_volume_24h": 47870.73
+   "usd_volume_24h": 133819.27
   },
   "JUP": {
    "altname": "JUPUSD",
    "joined_at": 1791378076,
    "kraken": "JUPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 88,
+   "rank": 63,
    "since": "2026-10-07",
-   "usd_volume_24h": 250920.05
+   "usd_volume_24h": 343875.36
   },
   "KAS": {
    "altname": "KASUSD",
    "joined_at": 1791378076,
    "kraken": "KASUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 57,
+   "rank": 50,
    "since": "2026-10-07",
-   "usd_volume_24h": 514813.84
+   "usd_volume_24h": 480017.49
   },
   "KAT": {
    "altname": "KATUSD",
    "joined_at": 1792905418,
    "kraken": "KATUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 67,
+   "rank": 321,
    "since": "2026-10-25",
-   "usd_volume_24h": 419337.82
+   "usd_volume_24h": 10208.34
   },
   "KAVA": {
    "altname": "KAVAUSD",
    "joined_at": 1794726597,
    "kraken": "KAVAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 173,
+   "rank": 143,
    "since": "2026-11-15",
-   "usd_volume_24h": 57107.56
+   "usd_volume_24h": 67789.6
   },
   "KMNO": {
    "altname": "KMNOUSD",
    "joined_at": 1794120080,
    "kraken": "KMNOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 369,
+   "rank": 297,
    "since": "2026-11-08",
-   "usd_volume_24h": 9310.34
+   "usd_volume_24h": 12923.88
   },
   "KNTQ": {
    "altname": "KNTQUSD",
    "joined_at": 1792473335,
    "kraken": "KNTQUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 206,
+   "rank": 74,
    "since": "2026-10-20",
-   "usd_volume_24h": 37976.99
+   "usd_volume_24h": 286752.56
   },
   "KOR": {
    "altname": "KORUSD",
    "joined_at": 1793863374,
    "kraken": "KORUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 355,
+   "rank": 371,
    "since": "2026-11-05",
-   "usd_volume_24h": 10289.2
+   "usd_volume_24h": 6950.4
   },
   "KSM": {
    "altname": "KSMUSD",
    "joined_at": 1791378076,
    "kraken": "KSMUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 193,
+   "rank": 131,
    "since": "2026-10-07",
-   "usd_volume_24h": 45522.9
+   "usd_volume_24h": 80284.99
   },
   "KTA": {
    "altname": "KTAUSD",
    "joined_at": 1791680427,
    "kraken": "KTAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 157,
+   "rank": 174,
    "since": "2026-10-11",
-   "usd_volume_24h": 68546.3
+   "usd_volume_24h": 41228.72
   },
   "LCX": {
    "altname": "LCXUSD",
    "joined_at": 1791378076,
    "kraken": "LCXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 217,
+   "rank": 73,
    "since": "2026-10-07",
-   "usd_volume_24h": 35204.74
+   "usd_volume_24h": 289289.92
   },
   "LDO": {
    "altname": "LDOUSD",
    "joined_at": 1791378076,
    "kraken": "LDOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 175,
+   "rank": 264,
    "since": "2026-10-07",
-   "usd_volume_24h": 55712.89
+   "usd_volume_24h": 17246.57
   },
   "LIGHTER": {
    "altname": "LIGHTERUSD",
    "joined_at": 1791378076,
    "kraken": "LIGHTERUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 62,
+   "rank": 52,
    "since": "2026-10-07",
-   "usd_volume_24h": 477356.61
+   "usd_volume_24h": 469064.17
   },
   "LINEA": {
    "altname": "LINEAUSD",
    "joined_at": 1795074918,
    "kraken": "LINEAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 166,
+   "rank": 194,
    "since": "2026-11-19",
-   "usd_volume_24h": 60304.27
+   "usd_volume_24h": 32142.32
   },
   "LINK": {
    "altname": "LINKUSD",
    "joined_at": 1791378076,
    "kraken": "LINKUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
    "rank": 11,
    "since": "2026-10-07",
-   "usd_volume_24h": 4904263.04
+   "usd_volume_24h": 3436338.33
   },
   "LSK": {
    "altname": "LSKUSD",
    "joined_at": 1792300016,
    "kraken": "LSKUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 370,
+   "rank": 330,
    "since": "2026-10-18",
-   "usd_volume_24h": 9203.52
+   "usd_volume_24h": 9742.79
   },
   "LTC": {
    "altname": "LTCUSD",
    "joined_at": 1791378076,
    "kraken": "XLTCZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 14,
+   "rank": 8,
    "since": "2026-10-07",
-   "usd_volume_24h": 4035399.22
+   "usd_volume_24h": 4871055.27
   },
   "LUNA": {
    "altname": "LUNAUSD",
    "joined_at": 1791594078,
    "kraken": "LUNAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 103,
+   "rank": 120,
    "since": "2026-10-10",
-   "usd_volume_24h": 186851.93
+   "usd_volume_24h": 91738.48
   },
   "MANA": {
    "altname": "MANAUSD",
    "joined_at": 1791378076,
    "kraken": "MANAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 140,
+   "rank": 151,
    "since": "2026-10-07",
-   "usd_volume_24h": 87920.39
+   "usd_volume_24h": 61536.99
   },
   "MANTRA": {
    "altname": "MANTRAUSD",
    "joined_at": 1795683171,
    "kraken": "MANTRAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 219,
+   "rank": 231,
    "since": "2026-11-26",
-   "usd_volume_24h": 34604.85
+   "usd_volume_24h": 22445.62
   },
   "MASK": {
    "altname": "MASKUSD",
    "joined_at": 1792732825,
    "kraken": "MASKUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 281,
+   "rank": 248,
    "since": "2026-10-23",
-   "usd_volume_24h": 19838.46
+   "usd_volume_24h": 19648.66
   },
   "ME": {
    "altname": "MEUSD",
    "joined_at": 1795074918,
    "kraken": "MEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 197,
+   "rank": 203,
    "since": "2026-11-19",
-   "usd_volume_24h": 43253.52
+   "usd_volume_24h": 29146.38
   },
   "MEGA": {
    "altname": "MEGAUSD",
    "joined_at": 1791767043,
    "kraken": "MEGAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 136,
+   "rank": 128,
    "since": "2026-10-12",
-   "usd_volume_24h": 95598.87
+   "usd_volume_24h": 84826.62
   },
   "MELANIA": {
    "altname": "MELANIAUSD",
    "joined_at": 1793602097,
    "kraken": "MELANIAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 145,
+   "rank": 212,
    "since": "2026-11-02",
-   "usd_volume_24h": 81289.61
+   "usd_volume_24h": 26911.32
   },
   "MEME": {
    "altname": "MEMEUSD",
    "joined_at": 1796311073,
    "kraken": "MEMEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 236,
+   "rank": 351,
    "since": "2026-12-03",
-   "usd_volume_24h": 31975.37
+   "usd_volume_24h": 8282.31
   },
   "MET": {
    "altname": "METUSD",
    "joined_at": 1791421266,
    "kraken": "METUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 412,
+   "rank": 338,
    "since": "2026-10-08",
-   "usd_volume_24h": 5985.1
+   "usd_volume_24h": 8861.87
   },
   "MEW": {
    "altname": "MEWUSD",
    "joined_at": 1792559885,
    "kraken": "MEWUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 311,
+   "rank": 354,
    "since": "2026-10-21",
-   "usd_volume_24h": 16116.94
+   "usd_volume_24h": 7777.57
   },
   "MEZO": {
    "altname": "MEZOUSD",
    "joined_at": 1792991790,
    "kraken": "MEZOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 523,
+   "rank": 508,
    "since": "2026-10-26",
-   "usd_volume_24h": 1016.77
+   "usd_volume_24h": 942.82
   },
   "MINA": {
    "altname": "MINAUSD",
    "joined_at": 1791378076,
    "kraken": "MINAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 244,
+   "rank": 197,
    "since": "2026-10-07",
-   "usd_volume_24h": 30628.11
+   "usd_volume_24h": 31656.19
   },
   "MNT": {
    "altname": "MNTUSD",
    "joined_at": 1791378076,
    "kraken": "MNTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 208,
+   "rank": 154,
    "since": "2026-10-07",
-   "usd_volume_24h": 37371.8
+   "usd_volume_24h": 59376.94
   },
   "MON": {
    "altname": "MONUSD",
    "joined_at": 1791378076,
    "kraken": "MONUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 41,
+   "rank": 40,
    "since": "2026-10-07",
-   "usd_volume_24h": 985402.11
+   "usd_volume_24h": 815908.22
   },
   "MOODENG": {
    "altname": "MOODENGUSD",
    "joined_at": 1795683171,
    "kraken": "MOODENGUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 243,
+   "rank": 158,
    "since": "2026-11-26",
-   "usd_volume_24h": 30795.21
+   "usd_volume_24h": 56166.24
   },
   "MORPHO": {
    "altname": "MORPHOUSD",
    "joined_at": 1791378076,
    "kraken": "MORPHOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 86,
+   "rank": 91,
    "since": "2026-10-07",
-   "usd_volume_24h": 253223.48
+   "usd_volume_24h": 189295.96
   },
   "MOVR": {
    "altname": "MOVRUSD",
    "joined_at": 1796817513,
    "kraken": "MOVRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 116,
+   "rank": 124,
    "since": "2026-12-09",
-   "usd_volume_24h": 141696.41
+   "usd_volume_24h": 90283.05
   },
   "MYX": {
    "altname": "MYXUSD",
    "joined_at": 1796210309,
    "kraken": "MYXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 316,
+   "rank": 238,
    "since": "2026-12-02",
-   "usd_volume_24h": 15625.3
+   "usd_volume_24h": 21311.11
   },
   "NEAR": {
    "altname": "NEARUSD",
    "joined_at": 1791378076,
    "kraken": "NEARUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
    "rank": 7,
    "since": "2026-10-07",
-   "usd_volume_24h": 11132399.5
+   "usd_volume_24h": 7234473.48
   },
   "NES": {
    "altname": "NESUSD",
    "joined_at": 1795421531,
    "kraken": "NESUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 304,
+   "rank": 155,
    "since": "2026-11-23",
-   "usd_volume_24h": 17136.55
+   "usd_volume_24h": 58778.74
   },
   "NIGHT": {
    "altname": "NIGHTUSD",
    "joined_at": 1791378076,
    "kraken": "NIGHTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 21,
+   "rank": 16,
    "since": "2026-10-07",
-   "usd_volume_24h": 2633421.24
+   "usd_volume_24h": 2907051.37
   },
   "NIL": {
    "altname": "NILUSD",
    "joined_at": 1791378076,
    "kraken": "NILUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 80,
+   "rank": 84,
    "since": "2026-10-07",
-   "usd_volume_24h": 272123.15
+   "usd_volume_24h": 230506.17
   },
   "NMR": {
    "altname": "NMRUSD",
    "joined_at": 1796817513,
    "kraken": "NMRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 125,
+   "rank": 129,
    "since": "2026-12-09",
-   "usd_volume_24h": 118326.65
+   "usd_volume_24h": 82482.65
   },
   "NPC": {
    "altname": "NPCUSD",
    "joined_at": 1791378076,
    "kraken": "NPCUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 133,
+   "rank": 177,
    "since": "2026-10-07",
-   "usd_volume_24h": 101987.56
+   "usd_volume_24h": 40901.02
   },
   "OCEAN": {
    "altname": "OCEANUSD",
    "joined_at": 1793427378,
    "kraken": "OCEANUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 315,
+   "rank": 359,
    "since": "2026-10-31",
-   "usd_volume_24h": 15673.11
+   "usd_volume_24h": 7583.11
   },
   "OGN": {
    "altname": "OGNUSD",
    "joined_at": 1791507774,
    "kraken": "OGNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 442,
+   "rank": 552,
    "since": "2026-10-09",
-   "usd_volume_24h": 3960.11
+   "usd_volume_24h": 202.38
   },
   "ONDO": {
    "altname": "ONDOUSD",
    "joined_at": 1791378076,
    "kraken": "ONDOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 39,
+   "rank": 61,
    "since": "2026-10-07",
-   "usd_volume_24h": 1280222.53
+   "usd_volume_24h": 351654.79
   },
   "OOB": {
    "altname": "OOBUSD",
    "joined_at": 1792473335,
    "kraken": "OOBUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 222,
+   "rank": 262,
    "since": "2026-10-20",
-   "usd_volume_24h": 34359.85
+   "usd_volume_24h": 17368.71
   },
   "OP": {
    "altname": "OPUSD",
    "joined_at": 1791378076,
    "kraken": "OPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 89,
+   "rank": 94,
    "since": "2026-10-07",
-   "usd_volume_24h": 250373.62
+   "usd_volume_24h": 183713.53
   },
   "ORCA": {
    "altname": "ORCAUSD",
    "joined_at": 1791378076,
    "kraken": "ORCAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 115,
+   "rank": 168,
    "since": "2026-10-07",
-   "usd_volume_24h": 144570.22
+   "usd_volume_24h": 46476.71
   },
   "ORDER": {
    "altname": "ORDERUSD",
    "joined_at": 1792905418,
    "kraken": "ORDERUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 499,
+   "rank": 564,
    "since": "2026-10-25",
-   "usd_volume_24h": 1607.98
+   "usd_volume_24h": 121.54
   },
   "OSMO": {
    "altname": "OSMOUSD",
    "joined_at": 1791853490,
    "kraken": "OSMOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 334,
+   "rank": 287,
    "since": "2026-10-13",
-   "usd_volume_24h": 13008.13
+   "usd_volume_24h": 14113.05
   },
   "PACT": {
    "altname": "PACTUSD",
    "joined_at": 1796029148,
    "kraken": "PACTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 205,
+   "rank": 325,
    "since": "2026-11-30",
-   "usd_volume_24h": 37983.92
+   "usd_volume_24h": 10023.96
   },
   "PARTI": {
    "altname": "PARTIUSD",
    "joined_at": 1793341532,
    "kraken": "PARTIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 416,
+   "rank": 435,
    "since": "2026-10-30",
-   "usd_volume_24h": 5805.73
+   "usd_volume_24h": 3237.49
   },
   "PEAQ": {
    "altname": "PEAQUSD",
    "joined_at": 1793690049,
    "kraken": "PEAQUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 207,
+   "rank": 171,
    "since": "2026-11-03",
-   "usd_volume_24h": 37947.42
+   "usd_volume_24h": 45521.28
   },
   "PEARL": {
    "altname": "PEARLUSD",
    "joined_at": 1794639592,
    "kraken": "PEARLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 71,
+   "rank": 55,
    "since": "2026-11-14",
-   "usd_volume_24h": 366503.19
+   "usd_volume_24h": 424337.23
   },
   "PENDLE": {
    "altname": "PENDLEUSD",
    "joined_at": 1791378076,
    "kraken": "PENDLEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 131,
+   "rank": 159,
    "since": "2026-10-07",
-   "usd_volume_24h": 103388.93
+   "usd_volume_24h": 56095.88
   },
   "PENGU": {
    "altname": "PENGUUSD",
    "joined_at": 1791378076,
    "kraken": "PENGUUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 69,
+   "rank": 66,
    "since": "2026-10-07",
-   "usd_volume_24h": 390466.3
+   "usd_volume_24h": 323382.16
   },
   "PEPE": {
    "altname": "PEPEUSD",
    "joined_at": 1791378076,
    "kraken": "PEPEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 31,
+   "rank": 30,
    "since": "2026-10-07",
-   "usd_volume_24h": 1741939.6
+   "usd_volume_24h": 1395511.23
   },
   "PHA": {
    "altname": "PHAUSD",
    "joined_at": 1792473335,
    "kraken": "PHAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 253,
+   "rank": 318,
    "since": "2026-10-20",
-   "usd_volume_24h": 27370.76
+   "usd_volume_24h": 10554.61
   },
   "PIEVERSE": {
    "altname": "PIEVERSEUSD",
    "joined_at": 1794296619,
    "kraken": "PIEVERSEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 73,
+   "rank": 51,
    "since": "2026-11-10",
-   "usd_volume_24h": 343358.45
+   "usd_volume_24h": 479575.52
   },
   "PLAY": {
    "altname": "PLAYUSD",
    "joined_at": 1794296619,
    "kraken": "PLAYUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 214,
+   "rank": 265,
    "since": "2026-11-10",
-   "usd_volume_24h": 35958.3
+   "usd_volume_24h": 16915.21
   },
   "PLUME": {
    "altname": "PLUMEUSD",
    "joined_at": 1791767043,
    "kraken": "PLUMEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 132,
+   "rank": 147,
    "since": "2026-10-12",
-   "usd_volume_24h": 102864.64
+   "usd_volume_24h": 66028.4
   },
   "PNT": {
    "altname": "PNTUSD",
    "joined_at": 1791378076,
    "kraken": "PNTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 546,
+   "rank": 486,
    "since": "2026-10-07",
-   "usd_volume_24h": 485.16
+   "usd_volume_24h": 1426.31
   },
   "POL": {
    "altname": "POLUSD",
    "joined_at": 1791378076,
    "kraken": "POLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 63,
+   "rank": 62,
    "since": "2026-10-07",
-   "usd_volume_24h": 460666.55
+   "usd_volume_24h": 346839.58
   },
   "POND": {
    "altname": "PONDUSD",
    "joined_at": 1792113157,
    "kraken": "PONDUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 271,
+   "rank": 278,
    "since": "2026-10-16",
-   "usd_volume_24h": 22637.92
+   "usd_volume_24h": 14849.06
   },
   "PONKE": {
    "altname": "PONKEUSD",
    "joined_at": 1795160641,
    "kraken": "PONKEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 463,
+   "rank": 336,
    "since": "2026-11-20",
-   "usd_volume_24h": 3152.34
+   "usd_volume_24h": 9031.85
   },
   "PONS": {
    "altname": "PONSUSD",
    "joined_at": 1791507774,
    "kraken": "PONSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 70,
+   "rank": 78,
    "since": "2026-10-09",
-   "usd_volume_24h": 373539.49
+   "usd_volume_24h": 263557.12
   },
   "POPCAT": {
    "altname": "POPCATUSD",
    "joined_at": 1794380768,
    "kraken": "POPCATUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 141,
+   "rank": 133,
    "since": "2026-11-11",
-   "usd_volume_24h": 85746.9
+   "usd_volume_24h": 76478.63
   },
   "PORTAL": {
    "altname": "PORTALUSD",
    "joined_at": 1795854340,
    "kraken": "PORTALUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 99,
+   "rank": 92,
    "since": "2026-11-28",
-   "usd_volume_24h": 197770.82
+   "usd_volume_24h": 188460.44
   },
   "POWR": {
    "altname": "POWRUSD",
    "joined_at": 1793515806,
    "kraken": "POWRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 408,
+   "rank": 279,
    "since": "2026-11-01",
-   "usd_volume_24h": 6142.92
+   "usd_volume_24h": 14813.76
   },
   "PRIME": {
    "altname": "PRIMEUSD",
    "joined_at": 1796094582,
    "kraken": "PRIMEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 455,
+   "rank": 293,
    "since": "2026-12-01",
-   "usd_volume_24h": 3347.39
+   "usd_volume_24h": 13292.02
   },
   "PRO": {
    "altname": "PROUSD",
    "joined_at": 1796210309,
    "kraken": "PROUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 270,
+   "rank": 363,
    "since": "2026-12-02",
-   "usd_volume_24h": 22675.17
+   "usd_volume_24h": 7422.89
   },
   "PROMPT": {
    "altname": "PROMPTUSD",
    "joined_at": 1794033298,
    "kraken": "PROMPTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 118,
+   "rank": 328,
    "since": "2026-11-07",
-   "usd_volume_24h": 136806.71
+   "usd_volume_24h": 9865.05
   },
   "PROS": {
    "altname": "PROSUSD",
    "joined_at": 1791378076,
    "kraken": "PROSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 167,
+   "rank": 239,
    "since": "2026-10-07",
-   "usd_volume_24h": 59653.99
+   "usd_volume_24h": 21084.5
   },
   "PTB": {
    "altname": "PTBUSD",
    "joined_at": 1792646441,
    "kraken": "PTBUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 393,
+   "rank": 443,
    "since": "2026-10-22",
-   "usd_volume_24h": 7322.88
+   "usd_volume_24h": 2821.52
   },
   "PUMP": {
    "altname": "PUMPUSD",
    "joined_at": 1791378076,
    "kraken": "PUMPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 45,
+   "rank": 37,
    "since": "2026-10-07",
-   "usd_volume_24h": 910099.48
+   "usd_volume_24h": 975198.59
   },
   "PYTH": {
    "altname": "PYTHUSD",
    "joined_at": 1791378076,
    "kraken": "PYTHUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 134,
+   "rank": 99,
    "since": "2026-10-07",
-   "usd_volume_24h": 99420.81
+   "usd_volume_24h": 152701.61
   },
   "Q": {
    "altname": "QUSD",
    "joined_at": 1791680427,
    "kraken": "QUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 169,
+   "rank": 286,
    "since": "2026-10-11",
-   "usd_volume_24h": 59519.5
+   "usd_volume_24h": 14213.23
   },
   "QCAD": {
    "altname": "QCADUSD",
    "joined_at": 1793341532,
    "kraken": "QCADUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 337,
+   "rank": 57,
    "since": "2026-10-30",
-   "usd_volume_24h": 12025.78
+   "usd_volume_24h": 402615.58
   },
   "QNT": {
    "altname": "QNTUSD",
    "joined_at": 1791378076,
    "kraken": "QNTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 32,
+   "rank": 21,
    "since": "2026-10-07",
-   "usd_volume_24h": 1715723.21
+   "usd_volume_24h": 1838828.88
   },
   "RARE": {
    "altname": "RAREUSD",
    "joined_at": 1794813311,
    "kraken": "RAREUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 331,
+   "rank": 348,
    "since": "2026-11-16",
-   "usd_volume_24h": 13345.23
+   "usd_volume_24h": 8346.51
   },
   "RAY": {
    "altname": "RAYUSD",
    "joined_at": 1791378076,
    "kraken": "RAYUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 150,
+   "rank": 145,
    "since": "2026-10-07",
-   "usd_volume_24h": 77030.07
+   "usd_volume_24h": 67524.65
   },
   "RE": {
    "altname": "REUSD",
    "joined_at": 1793515806,
    "kraken": "REUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 252,
+   "rank": 220,
    "since": "2026-11-01",
-   "usd_volume_24h": 27929.42
+   "usd_volume_24h": 24534.93
   },
   "RED": {
    "altname": "REDUSD",
    "joined_at": 1791853490,
    "kraken": "REDUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 424,
+   "rank": 379,
    "since": "2026-10-13",
-   "usd_volume_24h": 5390.85
+   "usd_volume_24h": 6541.0
   },
   "REKT": {
    "altname": "REKTUSD",
    "joined_at": 1795074918,
    "kraken": "REKTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 447,
+   "rank": 410,
    "since": "2026-11-19",
-   "usd_volume_24h": 3683.38
+   "usd_volume_24h": 4606.02
   },
   "RENDER": {
    "altname": "RENDERUSD",
    "joined_at": 1791378076,
    "kraken": "RENDERUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 42,
+   "rank": 53,
    "since": "2026-10-07",
-   "usd_volume_24h": 984056.01
+   "usd_volume_24h": 437697.2
   },
   "REQ": {
    "altname": "REQUSD",
    "joined_at": 1794726597,
    "kraken": "REQUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 438,
+   "rank": 95,
    "since": "2026-11-15",
-   "usd_volume_24h": 4232.9
+   "usd_volume_24h": 162891.07
   },
   "RIVER": {
    "altname": "RIVERUSD",
    "joined_at": 1796094582,
    "kraken": "RIVERUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 139,
+   "rank": 111,
    "since": "2026-12-01",
-   "usd_volume_24h": 90203.25
+   "usd_volume_24h": 117513.46
   },
   "RLC": {
    "altname": "RLCUSD",
    "joined_at": 1791378076,
    "kraken": "RLCUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 309,
+   "rank": 170,
    "since": "2026-10-07",
-   "usd_volume_24h": 16324.76
+   "usd_volume_24h": 45914.9
   },
   "RLS": {
    "altname": "RLSUSD",
    "joined_at": 1792991790,
    "kraken": "RLSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 161,
+   "rank": 291,
    "since": "2026-10-26",
-   "usd_volume_24h": 63597.97
+   "usd_volume_24h": 13454.35
   },
   "ROBO": {
    "altname": "ROBOUSD",
    "joined_at": 1796029148,
    "kraken": "ROBOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 275,
+   "rank": 303,
    "since": "2026-11-30",
-   "usd_volume_24h": 21122.67
+   "usd_volume_24h": 12435.51
   },
   "RSR": {
    "altname": "RSRUSD",
    "joined_at": 1791853490,
    "kraken": "RSRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 249,
+   "rank": 266,
    "since": "2026-10-13",
-   "usd_volume_24h": 29421.69
+   "usd_volume_24h": 16788.35
   },
   "RUNE": {
    "altname": "RUNEUSD",
    "joined_at": 1792732825,
    "kraken": "RUNEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 75,
+   "rank": 112,
    "since": "2026-10-23",
-   "usd_volume_24h": 317383.96
+   "usd_volume_24h": 114999.16
   },
   "S": {
    "altname": "SUSD",
    "joined_at": 1791594078,
    "kraken": "SUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 170,
+   "rank": 190,
    "since": "2026-10-10",
-   "usd_volume_24h": 59216.85
+   "usd_volume_24h": 33626.48
   },
   "SAND": {
    "altname": "SANDUSD",
    "joined_at": 1791378076,
    "kraken": "SANDUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 226,
+   "rank": 215,
    "since": "2026-10-07",
-   "usd_volume_24h": 33672.14
+   "usd_volume_24h": 26054.8
   },
   "SAPIEN": {
    "altname": "SAPIENUSD",
    "joined_at": 1796697257,
    "kraken": "SAPIENUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 364,
+   "rank": 104,
    "since": "2026-12-08",
-   "usd_volume_24h": 9550.65
+   "usd_volume_24h": 131936.07
   },
   "SEI": {
    "altname": "SEIUSD",
    "joined_at": 1791378076,
    "kraken": "SEIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 79,
+   "rank": 86,
    "since": "2026-10-07",
-   "usd_volume_24h": 285890.83
+   "usd_volume_24h": 227367.67
   },
   "SENT": {
    "altname": "SENTUSD",
    "joined_at": 1791594078,
    "kraken": "SENTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 123,
+   "rank": 106,
    "since": "2026-10-10",
-   "usd_volume_24h": 123064.17
+   "usd_volume_24h": 127018.18
   },
   "SHIB": {
    "altname": "SHIBUSD",
    "joined_at": 1791378076,
    "kraken": "SHIBUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 81,
+   "rank": 87,
    "since": "2026-10-07",
-   "usd_volume_24h": 271009.44
+   "usd_volume_24h": 224813.97
   },
   "SHX": {
    "altname": "SHXUSD",
    "joined_at": 1791378076,
    "kraken": "SHXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 144,
+   "rank": 162,
    "since": "2026-10-07",
-   "usd_volume_24h": 81944.23
+   "usd_volume_24h": 52951.32
   },
   "SKR": {
    "altname": "SKRUSD",
    "joined_at": 1792213106,
    "kraken": "SKRUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 143,
+   "rank": 211,
    "since": "2026-10-17",
-   "usd_volume_24h": 84603.6
+   "usd_volume_24h": 26935.9
   },
   "SKY": {
    "altname": "SKYUSD",
    "joined_at": 1791378076,
    "kraken": "SKYUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 108,
+   "rank": 98,
    "since": "2026-10-07",
-   "usd_volume_24h": 163140.06
+   "usd_volume_24h": 154834.75
   },
   "SN75": {
    "altname": "SN75USD",
    "joined_at": 1792387109,
    "kraken": "SN75USD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 445,
+   "rank": 430,
    "since": "2026-10-19",
-   "usd_volume_24h": 3790.0
+   "usd_volume_24h": 3453.51
   },
   "SNX": {
    "altname": "SNXUSD",
    "joined_at": 1794988527,
    "kraken": "SNXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 371,
+   "rank": 382,
    "since": "2026-11-18",
-   "usd_volume_24h": 9188.2
+   "usd_volume_24h": 6359.7
   },
   "SOFID": {
    "altname": "SOFIDUSD",
    "joined_at": 1793427378,
    "kraken": "SOFIDUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 22,
+   "rank": 20,
    "since": "2026-10-31",
-   "usd_volume_24h": 2544424.53
+   "usd_volume_24h": 2031389.16
   },
   "SOL": {
    "altname": "SOLUSD",
    "joined_at": 1791378076,
    "kraken": "SOLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
    "rank": 3,
    "since": "2026-10-07",
-   "usd_volume_24h": 42414347.44
+   "usd_volume_24h": 25840131.22
   },
   "SOMI": {
    "altname": "SOMIUSD",
    "joined_at": 1796817513,
    "kraken": "SOMIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 127,
+   "rank": 188,
    "since": "2026-12-09",
-   "usd_volume_24h": 114516.47
+   "usd_volume_24h": 34718.48
   },
   "SPACE": {
    "altname": "SPACEUSD",
    "joined_at": 1794904102,
    "kraken": "SPACEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 257,
+   "rank": 165,
    "since": "2026-11-17",
-   "usd_volume_24h": 26993.7
+   "usd_volume_24h": 48082.87
   },
   "SPX": {
    "altname": "SPXUSD",
    "joined_at": 1791378076,
    "kraken": "SPXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 59,
+   "rank": 77,
    "since": "2026-10-07",
-   "usd_volume_24h": 503211.15
+   "usd_volume_24h": 263646.4
   },
   "SSV": {
    "altname": "SSVUSD",
    "joined_at": 1795770231,
    "kraken": "SSVUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 336,
+   "rank": 452,
    "since": "2026-11-27",
-   "usd_volume_24h": 12152.4
+   "usd_volume_24h": 2509.55
   },
   "STABLE": {
    "altname": "STABLEUSD",
    "joined_at": 1796390953,
    "kraken": "STABLEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 305,
+   "rank": 295,
    "since": "2026-12-04",
-   "usd_volume_24h": 17125.81
+   "usd_volume_24h": 13173.85
   },
   "STBL": {
    "altname": "STBLUSD",
    "joined_at": 1792113157,
    "kraken": "STBLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 182,
+   "rank": 157,
    "since": "2026-10-16",
-   "usd_volume_24h": 51716.68
+   "usd_volume_24h": 57567.05
   },
   "STG": {
    "altname": "STGUSD",
    "joined_at": 1796817513,
    "kraken": "STGUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 180,
+   "rank": 331,
    "since": "2026-12-09",
-   "usd_volume_24h": 53435.09
+   "usd_volume_24h": 9366.42
   },
   "STORJ": {
    "altname": "STORJUSD",
    "joined_at": 1793690049,
    "kraken": "STORJUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 250,
+   "rank": 384,
    "since": "2026-11-03",
-   "usd_volume_24h": 28568.11
+   "usd_volume_24h": 6169.53
   },
   "STRK": {
    "altname": "STRKUSD",
    "joined_at": 1791378076,
    "kraken": "STRKUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 19,
+   "rank": 23,
    "since": "2026-10-07",
-   "usd_volume_24h": 2756716.58
+   "usd_volume_24h": 1819027.93
   },
   "STRN": {
    "altname": "STRNUSD",
    "joined_at": 1796873845,
    "kraken": "STRNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 20,
+   "rank": 14,
    "since": "2026-12-10",
-   "usd_volume_24h": 2653720.84
+   "usd_volume_24h": 2934250.69
   },
   "STX": {
    "altname": "STXUSD",
    "joined_at": 1791378076,
    "kraken": "STXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 93,
+   "rank": 113,
    "since": "2026-10-07",
-   "usd_volume_24h": 229317.1
+   "usd_volume_24h": 114088.52
   },
   "SUI": {
    "altname": "SUIUSD",
    "joined_at": 1791378076,
    "kraken": "SUIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 9,
+   "rank": 15,
    "since": "2026-10-07",
-   "usd_volume_24h": 5084983.87
+   "usd_volume_24h": 2909194.85
+  },
+  "SUSHI": {
+   "altname": "SUSHIUSD",
+   "joined_at": 1796969355,
+   "kraken": "SUSHIUSD",
+   "last_seen": "2026-12-11",
+   "listed": true,
+   "rank": 71,
+   "since": "2026-12-11",
+   "usd_volume_24h": 303373.33
   },
   "SYN": {
    "altname": "SYNUSD",
    "joined_at": 1791421266,
    "kraken": "SYNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 168,
+   "rank": 48,
    "since": "2026-10-08",
-   "usd_volume_24h": 59586.39
+   "usd_volume_24h": 619518.73
   },
   "SYRUP": {
    "altname": "SYRUPUSD",
    "joined_at": 1791378076,
    "kraken": "SYRUPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 91,
+   "rank": 110,
    "since": "2026-10-07",
-   "usd_volume_24h": 247960.72
+   "usd_volume_24h": 118401.65
   },
   "T": {
    "altname": "TUSD",
    "joined_at": 1792991790,
    "kraken": "TUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 398,
+   "rank": 160,
    "since": "2026-10-26",
-   "usd_volume_24h": 6879.28
+   "usd_volume_24h": 55996.84
   },
   "TAC": {
    "altname": "TACUSD",
    "joined_at": 1796094582,
    "kraken": "TACUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 241,
+   "rank": 134,
    "since": "2026-12-01",
-   "usd_volume_24h": 30896.45
+   "usd_volume_24h": 75504.83
   },
   "TAO": {
    "altname": "TAOUSD",
    "joined_at": 1791378076,
    "kraken": "TAOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 8,
+   "rank": 17,
    "since": "2026-10-07",
-   "usd_volume_24h": 5255998.5
+   "usd_volume_24h": 2339572.93
   },
   "TEL": {
    "altname": "TELUSD",
    "joined_at": 1795683171,
    "kraken": "TELUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 106,
+   "rank": 34,
    "since": "2026-11-26",
-   "usd_volume_24h": 173584.67
+   "usd_volume_24h": 1228708.48
   },
   "TIA": {
    "altname": "TIAUSD",
    "joined_at": 1791378076,
    "kraken": "TIAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 98,
+   "rank": 109,
    "since": "2026-10-07",
-   "usd_volume_24h": 205066.78
+   "usd_volume_24h": 120185.01
   },
   "TON": {
    "altname": "TONUSD",
    "joined_at": 1791378076,
    "kraken": "TONUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 68,
+   "rank": 56,
    "since": "2026-10-07",
-   "usd_volume_24h": 405267.08
+   "usd_volume_24h": 412461.57
   },
   "TRAC": {
    "altname": "TRACUSD",
    "joined_at": 1791940519,
    "kraken": "TRACUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 158,
+   "rank": 191,
    "since": "2026-10-14",
-   "usd_volume_24h": 67832.51
+   "usd_volume_24h": 33228.13
   },
   "TREAD": {
    "altname": "TREADUSD",
    "joined_at": 1791680427,
    "kraken": "TREADUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 192,
+   "rank": 123,
    "since": "2026-10-11",
-   "usd_volume_24h": 46105.59
+   "usd_volume_24h": 90320.04
   },
   "TREE": {
    "altname": "TREEUSD",
    "joined_at": 1792905418,
    "kraken": "TREEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 225,
+   "rank": 323,
    "since": "2026-10-25",
-   "usd_volume_24h": 33677.2
+   "usd_volume_24h": 10165.06
   },
   "TRU": {
    "altname": "TRUUSD",
    "joined_at": 1795939000,
    "kraken": "TRUUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
    "rank": 555,
    "since": "2026-11-29",
@@ -2565,492 +2575,502 @@
    "altname": "TRUMPUSD",
    "joined_at": 1791378076,
    "kraken": "TRUMPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 53,
+   "rank": 60,
    "since": "2026-10-07",
-   "usd_volume_24h": 595533.17
+   "usd_volume_24h": 361369.49
   },
   "TRUST": {
    "altname": "TRUSTUSD",
    "joined_at": 1793602097,
    "kraken": "TRUSTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 29,
+   "rank": 47,
    "since": "2026-11-02",
-   "usd_volume_24h": 1868816.44
+   "usd_volume_24h": 621487.27
   },
   "TRX": {
    "altname": "TRXUSD",
    "joined_at": 1791378076,
    "kraken": "TRXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 37,
+   "rank": 29,
    "since": "2026-10-07",
-   "usd_volume_24h": 1332968.86
+   "usd_volume_24h": 1542096.66
   },
   "UAI": {
    "altname": "UAIUSD",
    "joined_at": 1791507774,
    "kraken": "UAIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 330,
+   "rank": 415,
    "since": "2026-10-09",
-   "usd_volume_24h": 13420.97
+   "usd_volume_24h": 4525.22
+  },
+  "UMA": {
+   "altname": "UMAUSD",
+   "joined_at": 1796969355,
+   "kraken": "UMAUSD",
+   "last_seen": "2026-12-11",
+   "listed": true,
+   "rank": 88,
+   "since": "2026-12-11",
+   "usd_volume_24h": 221330.16
   },
   "UMXM": {
    "altname": "UMXMUSD",
    "joined_at": 1794904102,
    "kraken": "UMXMUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 418,
+   "rank": 461,
    "since": "2026-11-17",
-   "usd_volume_24h": 5747.88
+   "usd_volume_24h": 2315.55
   },
   "UNI": {
    "altname": "UNIUSD",
    "joined_at": 1791378076,
    "kraken": "UNIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 33,
+   "rank": 36,
    "since": "2026-10-07",
-   "usd_volume_24h": 1538371.57
+   "usd_volume_24h": 1011128.11
   },
   "UP": {
    "altname": "UPUSD",
    "joined_at": 1792818075,
    "kraken": "UPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 209,
+   "rank": 463,
    "since": "2026-10-24",
-   "usd_volume_24h": 37367.48
+   "usd_volume_24h": 2287.43
   },
   "US": {
    "altname": "USUSD",
    "joined_at": 1791378076,
    "kraken": "USUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 201,
+   "rank": 373,
    "since": "2026-10-07",
-   "usd_volume_24h": 41528.22
+   "usd_volume_24h": 6864.13
   },
   "USELESS": {
    "altname": "USELESSUSD",
    "joined_at": 1791378076,
    "kraken": "USELESSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 48,
+   "rank": 75,
    "since": "2026-10-07",
-   "usd_volume_24h": 841599.94
+   "usd_volume_24h": 285530.66
   },
   "VELO": {
    "altname": "VELOUSD",
    "joined_at": 1793079300,
    "kraken": "VELOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 122,
+   "rank": 127,
    "since": "2026-10-27",
-   "usd_volume_24h": 123208.2
+   "usd_volume_24h": 85136.06
   },
   "VET": {
    "altname": "VETUSD",
    "joined_at": 1791507774,
    "kraken": "VETUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 154,
+   "rank": 138,
    "since": "2026-10-09",
-   "usd_volume_24h": 75118.81
+   "usd_volume_24h": 70991.49
   },
   "VINE": {
    "altname": "VINEUSD",
    "joined_at": 1794813311,
    "kraken": "VINEUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 258,
+   "rank": 437,
    "since": "2026-11-16",
-   "usd_volume_24h": 25800.59
+   "usd_volume_24h": 3163.35
   },
   "VIRTUAL": {
    "altname": "VIRTUALUSD",
    "joined_at": 1791378076,
    "kraken": "VIRTUALUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 107,
+   "rank": 132,
    "since": "2026-10-07",
-   "usd_volume_24h": 169956.8
+   "usd_volume_24h": 76500.46
   },
   "VSN": {
    "altname": "VSNUSD",
    "joined_at": 1792387109,
    "kraken": "VSNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 373,
+   "rank": 193,
    "since": "2026-10-19",
-   "usd_volume_24h": 9072.18
+   "usd_volume_24h": 32265.29
   },
   "VVV": {
    "altname": "VVVUSD",
    "joined_at": 1791378076,
    "kraken": "VVVUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 18,
+   "rank": 10,
    "since": "2026-10-07",
-   "usd_volume_24h": 2815777.71
+   "usd_volume_24h": 4376231.74
   },
   "W": {
    "altname": "WUSD",
    "joined_at": 1791421266,
    "kraken": "WUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 113,
+   "rank": 122,
    "since": "2026-10-08",
-   "usd_volume_24h": 145448.55
+   "usd_volume_24h": 91004.52
   },
   "WAL": {
    "altname": "WALUSD",
    "joined_at": 1792026833,
    "kraken": "WALUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 248,
+   "rank": 310,
    "since": "2026-10-15",
-   "usd_volume_24h": 29632.05
+   "usd_volume_24h": 11215.05
   },
   "WBT": {
    "altname": "WBTUSD",
    "joined_at": 1796697257,
    "kraken": "WBTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 135,
+   "rank": 142,
    "since": "2026-12-08",
-   "usd_volume_24h": 96624.42
+   "usd_volume_24h": 68099.21
   },
   "WCT": {
    "altname": "WCTUSD",
    "joined_at": 1795332362,
    "kraken": "WCTUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 203,
+   "rank": 392,
    "since": "2026-11-22",
-   "usd_volume_24h": 38707.51
+   "usd_volume_24h": 5643.27
   },
   "WELL": {
    "altname": "WELLUSD",
    "joined_at": 1796633739,
    "kraken": "WELLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 238,
+   "rank": 334,
    "since": "2026-12-07",
-   "usd_volume_24h": 31400.4
+   "usd_volume_24h": 9211.87
   },
   "WIF": {
    "altname": "WIFUSD",
    "joined_at": 1791507774,
    "kraken": "WIFUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 114,
+   "rank": 118,
    "since": "2026-10-09",
-   "usd_volume_24h": 145169.56
+   "usd_volume_24h": 106701.06
   },
   "WIN": {
    "altname": "WINUSD",
    "joined_at": 1796817513,
    "kraken": "WINUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 101,
+   "rank": 436,
    "since": "2026-12-09",
-   "usd_volume_24h": 195597.75
+   "usd_volume_24h": 3233.31
   },
   "WINGS": {
    "altname": "WINGSUSD",
    "joined_at": 1792213106,
    "kraken": "WINGSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 347,
+   "rank": 301,
    "since": "2026-10-17",
-   "usd_volume_24h": 11217.68
+   "usd_volume_24h": 12509.1
   },
   "WLD": {
    "altname": "WLDUSD",
    "joined_at": 1791378076,
    "kraken": "WLDUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 65,
+   "rank": 69,
    "since": "2026-10-07",
-   "usd_volume_24h": 432221.48
+   "usd_volume_24h": 318617.77
   },
   "WLFI": {
    "altname": "WLFIUSD",
    "joined_at": 1792473335,
    "kraken": "WLFIUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 90,
+   "rank": 72,
    "since": "2026-10-20",
-   "usd_volume_24h": 249693.07
+   "usd_volume_24h": 303320.68
   },
   "WMTX": {
    "altname": "WMTXUSD",
    "joined_at": 1794813311,
    "kraken": "WMTXUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 449,
+   "rank": 507,
    "since": "2026-11-16",
-   "usd_volume_24h": 3599.81
+   "usd_volume_24h": 949.94
   },
   "WOO": {
    "altname": "WOOUSD",
    "joined_at": 1796633739,
    "kraken": "WOOUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 269,
+   "rank": 79,
    "since": "2026-12-07",
-   "usd_volume_24h": 23159.58
+   "usd_volume_24h": 254243.11
   },
   "XAN": {
    "altname": "XANUSD",
    "joined_at": 1793168195,
    "kraken": "XANUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 363,
+   "rank": 368,
    "since": "2026-10-28",
-   "usd_volume_24h": 9568.6
+   "usd_volume_24h": 7110.71
   },
   "XCN": {
    "altname": "XCNUSD",
    "joined_at": 1791378076,
    "kraken": "XCNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 92,
+   "rank": 89,
    "since": "2026-10-07",
-   "usd_volume_24h": 240361.64
+   "usd_volume_24h": 213318.78
   },
   "XDC": {
    "altname": "XDCUSD",
    "joined_at": 1791378076,
    "kraken": "XDCUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 74,
+   "rank": 64,
    "since": "2026-10-07",
-   "usd_volume_24h": 334301.1
+   "usd_volume_24h": 337522.26
   },
   "XDP": {
    "altname": "XDPUSD",
    "joined_at": 1791594078,
    "kraken": "XDPUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 213,
+   "rank": 274,
    "since": "2026-10-10",
-   "usd_volume_24h": 36157.67
+   "usd_volume_24h": 15548.89
   },
   "XLM": {
    "altname": "XLMUSD",
    "joined_at": 1791378076,
    "kraken": "XXLMZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 27,
+   "rank": 12,
    "since": "2026-10-07",
-   "usd_volume_24h": 2143659.99
+   "usd_volume_24h": 3353050.39
   },
   "XMN": {
    "altname": "XMNUSD",
    "joined_at": 1793255211,
    "kraken": "XMNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 247,
+   "rank": 319,
    "since": "2026-10-29",
-   "usd_volume_24h": 30084.02
+   "usd_volume_24h": 10550.64
   },
   "XMR": {
    "altname": "XMRUSD",
    "joined_at": 1791378076,
    "kraken": "XXMRZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 15,
+   "rank": 13,
    "since": "2026-10-07",
-   "usd_volume_24h": 3777269.77
+   "usd_volume_24h": 3141189.95
   },
   "XPL": {
    "altname": "XPLUSD",
    "joined_at": 1791378076,
    "kraken": "XPLUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 47,
+   "rank": 39,
    "since": "2026-10-07",
-   "usd_volume_24h": 875555.4
+   "usd_volume_24h": 827361.11
   },
   "XRP": {
    "altname": "XRPUSD",
    "joined_at": 1791378076,
    "kraken": "XXRPZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 4,
+   "rank": 5,
    "since": "2026-10-07",
-   "usd_volume_24h": 34333313.35
+   "usd_volume_24h": 18986865.46
   },
   "XTEN": {
    "altname": "XTENUSD",
    "joined_at": 1796094582,
    "kraken": "XTENUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 77,
+   "rank": 68,
    "since": "2026-12-01",
-   "usd_volume_24h": 305028.61
+   "usd_volume_24h": 319515.52
   },
   "XTZ": {
    "altname": "XTZUSD",
    "joined_at": 1791767043,
    "kraken": "XTZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 111,
+   "rank": 130,
    "since": "2026-10-12",
-   "usd_volume_24h": 150172.26
+   "usd_volume_24h": 81201.26
   },
   "YB": {
    "altname": "YBUSD",
    "joined_at": 1795160641,
    "kraken": "YBUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 261,
+   "rank": 273,
    "since": "2026-11-20",
-   "usd_volume_24h": 24809.57
+   "usd_volume_24h": 15770.5
   },
   "ZAMA": {
    "altname": "ZAMAUSD",
    "joined_at": 1791378076,
    "kraken": "ZAMAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 129,
+   "rank": 139,
    "since": "2026-10-07",
-   "usd_volume_24h": 108831.1
+   "usd_volume_24h": 69816.86
   },
   "ZBCN": {
    "altname": "ZBCNUSD",
    "joined_at": 1791421266,
    "kraken": "ZBCNUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 94,
+   "rank": 93,
    "since": "2026-10-08",
-   "usd_volume_24h": 220608.61
+   "usd_volume_24h": 186955.45
   },
   "ZCHF": {
    "altname": "ZCHFUSD",
    "joined_at": 1791767043,
    "kraken": "ZCHFUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 320,
+   "rank": 97,
    "since": "2026-10-12",
-   "usd_volume_24h": 15164.74
+   "usd_volume_24h": 158600.57
   },
   "ZEC": {
    "altname": "ZECUSD",
    "joined_at": 1791378076,
    "kraken": "XZECZUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 5,
+   "rank": 4,
    "since": "2026-10-07",
-   "usd_volume_24h": 27894245.05
+   "usd_volume_24h": 19570423.44
   },
   "ZEREBRO": {
    "altname": "ZEREBROUSD",
    "joined_at": 1792026833,
    "kraken": "ZEREBROUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 183,
+   "rank": 163,
    "since": "2026-10-15",
-   "usd_volume_24h": 51317.45
+   "usd_volume_24h": 52945.39
   },
   "ZETA": {
    "altname": "ZETAUSD",
    "joined_at": 1796697257,
    "kraken": "ZETAUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 56,
+   "rank": 101,
    "since": "2026-12-08",
-   "usd_volume_24h": 522962.89
+   "usd_volume_24h": 143900.41
   },
   "ZEUS": {
    "altname": "ZEUSUSD",
    "joined_at": 1791378076,
    "kraken": "ZEUSUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 211,
+   "rank": 240,
    "since": "2026-10-07",
-   "usd_volume_24h": 37279.39
+   "usd_volume_24h": 21074.26
   },
   "ZIG": {
    "altname": "ZIGUSD",
    "joined_at": 1792905418,
    "kraken": "ZIGUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 302,
+   "rank": 442,
    "since": "2026-10-25",
-   "usd_volume_24h": 17262.17
+   "usd_volume_24h": 2946.28
   },
   "ZK": {
    "altname": "ZKUSD",
    "joined_at": 1791680427,
    "kraken": "ZKUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 130,
+   "rank": 272,
    "since": "2026-10-11",
-   "usd_volume_24h": 105208.25
+   "usd_volume_24h": 16111.43
   },
   "ZRO": {
    "altname": "ZROUSD",
    "joined_at": 1791378076,
    "kraken": "ZROUSD",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "listed": true,
-   "rank": 30,
+   "rank": 43,
    "since": "2026-10-07",
-   "usd_volume_24h": 1820848.5
+   "usd_volume_24h": 717514.77
   }
  },
- "updated": 1796873845
+ "updated": 1796969355
 }
