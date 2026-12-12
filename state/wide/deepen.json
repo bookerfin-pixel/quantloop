@@ -784,6 +784,11 @@
   "result": "not listed",
   "want_from": 1633824000
  },
+ "MOG": {
+  "at": 1797055713,
+  "result": "added 17 days; closes differ by 0.33% at the median and 0.56% at the ninth decile over 31 days",
+  "want_from": 1639353600
+ },
  "MON": {
   "at": 1791378076,
   "result": "added 0 days; closes differ by 0.11% at the median and 0.25% at the ninth decile over 31 days",
@@ -938,6 +943,11 @@
   "at": 1792113157,
   "result": "not listed",
   "want_from": 1634428800
+ },
+ "PNUT": {
+  "at": 1797055713,
+  "result": "not used: only 8 days in common",
+  "want_from": 1639353600
  },
  "POL": {
   "at": 1791378076,

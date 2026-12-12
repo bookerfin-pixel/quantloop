@@ -1,10 +1,12 @@
 {
  "coinbase": {
-  "coins": 2,
-  "days_added": 2210,
+  "coins": 1,
+  "days_added": 17,
   "failed": [],
-  "mismatch": [],
-  "not_listed": 4
+  "mismatch": [
+   "PNUT: only 8 days in common"
+  ],
+  "not_listed": 0
  },
  "funding": {
   "days_added": 89,
@@ -12,15 +14,15 @@
   "symbols": 89
  },
  "kraken": {
-  "days_added": 1744,
+  "days_added": 1746,
   "failed": [],
   "joined_today": [
-   "SUSHI",
-   "UMA"
+   "MOG",
+   "PNUT"
   ],
-  "listed": 306,
-  "on_the_list": 307,
-  "pairs_read": 306,
+  "listed": 308,
+  "on_the_list": 309,
+  "pairs_read": 308,
   "pegged_skipped": [
    "AUSD",
    "CASH",
@@ -28,16 +30,17 @@
    "FRNT",
    "OUSD",
    "SOFID",
-   "USAT",
+   "USDGO",
    "USDPT",
    "USDSM",
    "USDSUI",
-   "USTABLES"
+   "USTABLES",
+   "XLA"
   ],
-  "qualified_today": 161,
-  "quoted": 635,
+  "qualified_today": 175,
+  "quoted": 636,
   "quotes_failed": "",
-  "quotes_written": 305,
+  "quotes_written": 307,
   "unquoted": [
    "TRU"
   ],
@@ -56,7 +59,7 @@
    "ok": true
   }
  },
- "ran": 1796969355,
- "ran_utc": "2026-12-11 06:09Z",
+ "ran": 1797055713,
+ "ran_utc": "2026-12-12 06:08Z",
  "settings_not_used": []
 }
