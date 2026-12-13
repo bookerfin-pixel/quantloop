@@ -534,6 +534,11 @@
   "result": "added 1071 days; closes differ by 0.22% at the median and 0.92% at the ninth decile over 31 days",
   "want_from": 1638921600
  },
+ "GIGA": {
+  "at": 1797137640,
+  "result": "added 12 days; closes differ by 0.27% at the median and 0.71% at the ninth decile over 31 days",
+  "want_from": 1639440000
+ },
  "GLMR": {
   "at": 1794904102,
   "result": "not listed",
@@ -778,6 +783,11 @@
   "at": 1791378076,
   "result": "added 925 days; closes differ by 0.17% at the median and 0.38% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "MLN": {
+  "at": 1797137640,
+  "result": "added 1105 days; closes differ by 0.27% at the median and 0.47% at the ninth decile over 31 days",
+  "want_from": 1639440000
  },
  "MNT": {
   "at": 1791507774,
@@ -1258,6 +1268,16 @@
   "at": 1791378076,
   "result": "added 351 days; closes differ by 0.08% at the median and 0.19% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "TMX": {
+  "at": 1797137640,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639440000
+ },
+ "TNSR": {
+  "at": 1797137640,
+  "result": "added 259 days; closes differ by 0.34% at the median and 1.38% at the ninth decile over 31 days",
+  "want_from": 1639440000
  },
  "TON": {
   "at": 1791507774,
