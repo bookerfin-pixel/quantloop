@@ -14629,3 +14629,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1797174644,challenger4,DOGE,0.048036,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.69 not below -2.0,0.125
 1797174644,challenger4,DOT,0.55405,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.04 not below -2.0,2.707
 1797174644,challenger4,LTC,39.68,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.44 not below -2.0,2.52
+1797178242,challenger4,BTC,47782.15,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.01
+1797178242,challenger4,ETH,1475.915,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.56 not below -2.0,0.034
+1797178242,challenger4,SOL,57.575,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.14 not below -2.0,0.868
+1797178242,challenger4,ADA,0.123527,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.60 not below -2.0,2.186
+1797178242,challenger4,AVAX,5.7785,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.47 not below -2.0,2.596
+1797178242,challenger4,LINK,7.211105,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.07 not below -2.0,1.671
+1797178242,challenger4,XRP,0.78168,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.91 not below -2.0,0.384
+1797178242,challenger4,DOGE,0.047943,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.79 not below -2.0,0.355
+1797178242,challenger4,DOT,0.54825,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.98 not below -2.0,0.912
+1797178242,challenger4,LTC,39.77,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.50 not below -2.0,2.514
