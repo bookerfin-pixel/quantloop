@@ -163,3 +163,13 @@ come from Fin's first bot (2025, real money, Binance spot, seven pairs).
 - Confidence: 11% that this is a real edge (every idea starts at 10%; the daily skill t is +0.51 over 60 days). Read it with care: +1.16% of its +0.17% skill comes from holding 0.01 of the market on average against its usual 0.03 while the basket moved -51.22%: one bet, not one a day
 - Two look rule (measured, not applied to this test): the two look rule would also have ended it here, for the same reason
 - Against cash (measured, not applied to this test): by its one look rule, on today's numbers it would be killed, the same as against the champion
+
+### First look H6: passed
+- Slot: challenger4
+- Window: 2026-10-15 to 2026-12-14 (60.0 days, prospective)
+- Market: BTC -44.97%, equal weight basket of 10 pairs -45.36%, basket max drawdown -50%, basket realised vol 69% annualised
+- Rules: ruleset 8 so far
+- Judged against: cash: makes nothing and holds nothing; its drawdown guard is set against the equal weight basket's worst fall over the window, -50.04%
+- Challenger: return -23.10%, max DD -28.22%, 75 fills (28 finished trades, 19 of them closed by the daily loss halt or a strategy error), costs 174.90 (3.75 of that on fills in the hour the test began, which the return and gross pnl here do not include: both run from the equity after them), gross pnl -2138.15, realised gross bps per round trip -376 (ledger expected 100), finished trades made -23.14% of starting equity after costs (6 won, 22 lost), average exposure 0.63, skill +0.85% against the basket at its usual exposure 0.53, daily skill t +0.38 over 60 days, daily edge t over cash +0.38 over 60 days
+- Rule: first look passed: challenger skill +0.85% (net -23.10%, benchmark exposure 0.53) beat cash, which makes nothing (skill +0.00%) with max drawdown 28.22% against the equal weight basket's 50.04%; daily edge t +0.38 over 60 days. Not a promotion: 60 more days in the same slot, then a verdict on all 120 days
+- Confidence: 10% that this is a real edge (every idea starts at 10%; the daily skill t is +0.38 over 60 days)

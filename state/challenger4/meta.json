@@ -1,5 +1,11 @@
 {
   "against": "cash",
+  "first_look": {
+    "at": 1797289864,
+    "on": "rule",
+    "reason": "challenger skill +0.85% (net -23.10%, benchmark exposure 0.53) beat cash, which makes nothing (skill +0.00%) with max drawdown 28.22% against the equal weight basket's 50.04%; daily edge t +0.38 over 60 days",
+    "start": 1792105844
+  },
   "hypothesis": "H6",
   "ruleset": 8,
   "start_equity": {
