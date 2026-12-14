@@ -324,6 +324,11 @@
   "result": "not listed",
   "want_from": 1637884800
  },
+ "CRO": {
+  "at": 1797220744,
+  "result": "added 1141 days; closes differ by 0.64% at the median and 1.50% at the ninth decile over 31 days",
+  "want_from": 1639526400
+ },
  "CRV": {
   "at": 1791378076,
   "result": "added 1105 days; closes differ by 0.20% at the median and 0.38% at the ninth decile over 31 days",
@@ -1270,9 +1275,9 @@
   "want_from": 1633651200
  },
  "TMX": {
-  "at": 1797137640,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639440000
+  "at": 1797220744,
+  "result": "not listed",
+  "want_from": 1639526400
  },
  "TNSR": {
   "at": 1797137640,

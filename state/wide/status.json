@@ -1,28 +1,25 @@
 {
  "coinbase": {
-  "coins": 3,
-  "days_added": 1376,
+  "coins": 1,
+  "days_added": 1141,
   "failed": [],
   "mismatch": [],
   "not_listed": 1
  },
  "funding": {
-  "days_added": 168,
+  "days_added": 828,
   "failed": [],
-  "symbols": 90
+  "symbols": 92
  },
  "kraken": {
-  "days_added": 2578,
+  "days_added": 996,
   "failed": [],
   "joined_today": [
-   "TNSR",
-   "GIGA",
-   "TMX",
-   "MLN"
+   "CRO"
   ],
-  "listed": 312,
-  "on_the_list": 313,
-  "pairs_read": 312,
+  "listed": 313,
+  "on_the_list": 314,
+  "pairs_read": 313,
   "pegged_skipped": [
    "AUSD",
    "CASH",
@@ -38,10 +35,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 138,
+  "qualified_today": 141,
   "quoted": 636,
   "quotes_failed": "",
-  "quotes_written": 311,
+  "quotes_written": 312,
   "unquoted": [
    "TRU"
   ],
@@ -60,7 +57,7 @@
    "ok": true
   }
  },
- "ran": 1797137640,
- "ran_utc": "2026-12-13 04:54Z",
+ "ran": 1797220744,
+ "ran_utc": "2026-12-14 03:59Z",
  "settings_not_used": []
 }
