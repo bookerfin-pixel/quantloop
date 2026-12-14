@@ -14919,3 +14919,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1797279050,challenger4,DOGE,0.046825,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.71 not below -2.0,0.481
 1797279050,challenger4,DOT,0.5401,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.23 not below -2.0,1.852
 1797279050,challenger4,LTC,40.215,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.77 not below -2.0,1.243
+1797282647,challenger4,BTC,46387.75,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.011
+1797282647,challenger4,ETH,1422.635,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.30 not below -2.0,0.035
+1797282647,challenger4,SOL,56.405,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.24 not below -2.0,0.886
+1797282647,challenger4,ADA,0.119196,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.39 not below -2.0,2.601
+1797282647,challenger4,AVAX,5.612,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.33 not below -2.0,1.782
+1797282647,challenger4,LINK,6.986565,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.01 not below -2.0,2.283
+1797282647,challenger4,XRP,0.75658,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.78 not below -2.0,0.132
+1797282647,challenger4,DOGE,0.046466,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.67 not below -2.0,0.011
+1797282647,challenger4,DOT,0.53495,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.99 not below -2.0,2.804
+1797282647,challenger4,LTC,40.015,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.66 not below -2.0,1.25
