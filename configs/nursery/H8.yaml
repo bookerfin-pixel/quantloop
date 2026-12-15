@@ -1,0 +1,7 @@
+# H8 in the nursery: on paper from the day it was first seen (bot/nursery.py). A control, not an idea to promote:
+# H7's book without its trend gate. Its line in hypotheses/backlog.md says what it is for.
+hypothesis: H8
+strategy: constant_mix
+params:
+  pairs: [BTC, ETH]
+  weight: 0.25

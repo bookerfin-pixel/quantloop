@@ -400,3 +400,28 @@ def daily_trend(candles: dict[str, pd.DataFrame], params: dict,
         else:
             out[pair] = Target(0.0, f"flat: close at {hour:02d}:00 UTC is {ret:+.2%} over {days} days, not above zero")
     return out
+
+
+@register("constant_mix")
+def constant_mix(candles: dict[str, pd.DataFrame], params: dict,
+                 current_weights: dict[str, float]) -> dict[str, Target]:
+    """Constant mix: each coin in `pairs` is held at `weight`, always, and every
+    other pair is flat. It takes no view of the market. The engine's own band
+    (risk.yaml, rebalance_threshold) sets a holding back to its weight once it
+    has drifted that far, which sells a little of what rose and buys a little
+    of what fell. A control for the rules that time the market: what the same
+    coins at the same weights do without the timing. A coin with less than
+    `min_candles` of history (a day) is left alone until it has them, as every
+    strategy here is flat on a history too short to trust."""
+    pairs = list(params.get("pairs", ["BTC", "ETH"]))
+    weight = float(params.get("weight", 0.25))
+    need = int(params.get("min_candles", 24))
+    out: dict[str, Target] = {}
+    for pair, df in candles.items():
+        if pair not in pairs:
+            out[pair] = Target(0.0, "flat: not one of the coins this rule holds")
+        elif len(df) < need:
+            out[pair] = Target(0.0, f"flat: only {len(df)} candles, need {need}")
+        else:
+            out[pair] = Target(weight, f"hold: constant mix keeps {pair} at {weight:.2f} whatever the price does")
+    return out

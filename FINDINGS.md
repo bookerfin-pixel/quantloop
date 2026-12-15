@@ -214,6 +214,21 @@ hypotheses.
   drawdown cutter with a known cost (it is late to a recovery), and stablecoin growth on its own is a slow idea of
   its own. Neither can run as a strategy yet, since no strategy may read state/brain; both wait for the brain's
   forward record.
+- The rebalancing family: grid trading, constant mix and value averaging (2026-12-15, Fin's maintainer session; the ten pairs
+  hourly from November 2021 and BTC and ETH daily from 2018, each coin in its own account at 15 bps a side; in sample,
+  about 35 variants; scripts and output in the maintainer's quantloop_research/grid_family_study). All three sell rises
+  and buy falls, so they earn from swings and lose to trends. As written, over the five years, on BTC and on the ten pairs
+  as one account: constant mix (half the account, 5 point band) +2% and -28%; a grid with lines 2% apart -3% and -56%;
+  value averaging +19% and -11%; holding -27% and -68%; the 30 day trend rule +74% and +26%. Each beat holding on all ten
+  coins and none beat the trend rule on BTC, on ETH or on the ten together. The grid paid 3.7% a year in fees on BTC and
+  8.2% on the ten. Run only while the 30 day trend was up, their worst falls on BTC went from 49% to 61% down to 20% to
+  28%, but they were then the trend rule at a smaller size, and no better than it on BTC or ETH. The grid's one good year
+  was 2025 (BTC -6%, the grid +8%, the trend rule -3%), and with the gate on it lost 2%: the fix for the falling knife
+  takes away the range the grid is for. A quiet month did not foretell another (after a 30 day move under 5% the next 30
+  days moved 14% on average, against 10% after the biggest), and running the grid after quiet months and the trend rule
+  otherwise made 6% on BTC against the trend rule's 74%. What to take from it: none of the three is an idea for a slot.
+  H7 is already constant mix with the trend gate; H8 in the nursery is the same book without it, as the control. One
+  lead, weak: starting small in a trend (backlog).
 
 ## Overturned
 
