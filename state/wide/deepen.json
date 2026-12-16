@@ -189,6 +189,11 @@
   "result": "not listed",
   "want_from": 1634083200
  },
+ "BASED": {
+  "at": 1797401206,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639699200
+ },
  "BAT": {
   "at": 1791507774,
   "result": "added 1105 days; closes differ by 0.08% at the median and 0.40% at the ninth decile over 31 days",
@@ -523,6 +528,11 @@
   "at": 1796029148,
   "result": "not listed",
   "want_from": 1638316800
+ },
+ "FXS": {
+  "at": 1797401206,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639699200
  },
  "G": {
   "at": 1793515806,
@@ -1558,5 +1568,10 @@
   "at": 1791378076,
   "result": "added 119 days; closes differ by 0.21% at the median and 0.57% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "ZRX": {
+  "at": 1797401206,
+  "result": "added 1105 days; closes differ by 0.18% at the median and 0.62% at the ninth decile over 31 days",
+  "want_from": 1639699200
  }
 }
