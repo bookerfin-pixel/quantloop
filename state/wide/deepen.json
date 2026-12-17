@@ -190,9 +190,9 @@
   "want_from": 1634083200
  },
  "BASED": {
-  "at": 1797401206,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639699200
+  "at": 1797489320,
+  "result": "not listed",
+  "want_from": 1639785600
  },
  "BAT": {
   "at": 1791507774,
@@ -530,9 +530,9 @@
   "want_from": 1638316800
  },
  "FXS": {
-  "at": 1797401206,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639699200
+  "at": 1797489320,
+  "result": "not listed",
+  "want_from": 1639785600
  },
  "G": {
   "at": 1793515806,
@@ -863,6 +863,11 @@
   "at": 1796817513,
   "result": "added 1105 days; closes differ by 0.36% at the median and 1.15% at the ninth decile over 31 days",
   "want_from": 1639094400
+ },
+ "NOT": {
+  "at": 1797489320,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639785600
  },
  "NPC": {
   "at": 1791507774,
