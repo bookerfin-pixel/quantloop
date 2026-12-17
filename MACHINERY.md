@@ -826,3 +826,18 @@ the machinery, not edge.
   just closed fails). Lesson: test what a new path does when its inputs fail,
   not only when they arrive, and have someone who did not write it try to
   break it. Fifth bug in the measuring code in three weeks.
+
+- Calibration of the loop itself, 2026-12-17: the agent's guard took a day
+  that came early for a duplicate. The guard let the agent work once in any
+  20 hours, which holds when something outside starts it on time each day.
+  Nothing outside does: every run from 13 to 16 December was GitHub's own
+  schedule, begun between 11 hours 20 minutes and 17 hours 50 minutes after
+  22:00 UTC. So the gap between two days' runs is 24 hours less however much
+  the lateness shrank overnight. On 2026-12-16 the run began 11 hours 39
+  minutes late, 17 hours 49 minutes after the one before it, and the guard
+  stopped it in nine seconds, green: no note, no calls and no review that
+  day, and nothing said so. The guard now counts the runs since the
+  schedule's last tick (the most recent 22:00 UTC), which cannot lose a day
+  to lateness and still stops a second run for the same tick
+  (tests/gate/test_agent_guard.py). Lesson: a guard that exits green when it
+  stops a run hides the stop; only the missing commit showed it.

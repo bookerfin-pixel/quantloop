@@ -6,7 +6,14 @@ name: agent
 #
 # Two triggers on purpose: GitHub's own schedule skipped the run of 2026-10-03,
 # so an outside scheduler also starts this once a day through workflow_dispatch.
-# The guard job lets the agent work once in any 20 hours unless `force` is set.
+# The guard job lets the agent work once for each tick of the schedule (from
+# one 22:00 UTC to the next) unless `force` is set. Until 2026-12-17 it was once
+# in any 20 hours, and that lost the run of 2026-12-16: GitHub starts a
+# scheduled run hours late, by a different amount each day, and that day's
+# began 11 hours 39 minutes late, which was only 17 hours 49 minutes after the
+# one before it, itself 17 hours 50 minutes late. A rule that asks how long ago
+# the last run was cannot tell a duplicate from a day that came early; a rule
+# that asks which tick a run belongs to can.
 # It counts only runs in which the agent itself ran (the propose job started),
 # whatever came of them: success, failure, timeout, or cancelled part way. A
 # run the guard stopped does not count, or a late duplicate would block the
@@ -18,7 +25,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even if the agent already ran in the last 20 hours"
+        description: "Run even if the agent already ran since the last 22:00 UTC"
         type: boolean
         default: false
 
@@ -44,7 +51,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           FORCE: ${{ inputs.force }}
         run: |
-          cutoff=$(( $(date +%s) - 72000 ))
+          # The last tick of the schedule: the most recent 22:00 UTC (79200 seconds into the day; keep it
+          # in step with the cron line above). tests/gate/test_agent_guard.py runs the next two lines.
+          now=$(date +%s)
+          cutoff=$(( (now - 79200) / 86400 * 86400 + 79200 ))
           ids=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow agent.yml --limit 20 \
                   --json databaseId,createdAt \
                   --jq ".[] | select(.databaseId != $GITHUB_RUN_ID) | select((.createdAt | fromdateiso8601) > $cutoff) | .databaseId" \
@@ -60,7 +70,7 @@ jobs:
             echo "go=true" >> "$GITHUB_OUTPUT"
           else
             echo "go=false" >> "$GITHUB_OUTPUT"
-            echo "The agent already worked in the last 20 hours ($worked run). Nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "The agent already worked since the schedule's last tick, 22:00 UTC ($worked run). Nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
           fi
 
   propose:
