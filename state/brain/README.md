@@ -1,24 +1,35 @@
 # The brain's sensors
 
-Read on 2026-12-16T21:09Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-17T05:59Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
-Markers for 2026-12-15 (written 2026-12-16T08:39Z): 3 of 5 measured point lower, 0 to a turn.
+Markers for 2026-12-16 (written 2026-12-17T05:59Z): 3 of 5 measured point lower, 0 to a turn.
 
 | marker | measured as | reading | points |
 |---|---|---|---|
 | 1. BTC against its 52 week low | last weekly close against the lowest of the 52 weeks before | $47,570 (week to 2026-12-13) against $46,386 | neither |
 | 2. BTC against its 200 week average | weekly close against the average of the last 200 | $47,570 against $68,594 | lower |
-| 3. BTC's own trend | close against the close 30 days before | -32.3% (BTC $44,239) | lower |
-| 4. Stablecoin supply | change in the total over 30 days | -2.2% ($282.5 billion) | lower |
+| 3. BTC's own trend | close against the close 30 days before | -32.1% (BTC $43,981) | lower |
+| 4. Stablecoin supply | change in the total over 30 days | -2.3% ($282.3 billion) | lower |
 | 5. US spot BTC ETF flows | not collected: no free feed yet | not collected | n/a |
 | 6. The Fed and the dollar | not collected: needs a FRED key | not collected | n/a |
 | 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | not enough record yet (30 days of readings) | n/a |
-| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 5; BTC funding over 7 days -0.1%; BTC over 7 days -6.4% | neither |
+| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 6; BTC funding over 7 days -0.1%; BTC over 7 days -12.8% | neither |
 
-## Headlines first seen in the last 24 hours (77)
+## Headlines first seen in the last 24 hours (88)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-17 05:19 coindesk: Major privacy coin debuts quantum defenses on its mainnet
+- 2026-12-17 05:14 cointelegraph: Justin Drake urges Tornado Cash users to exit ‘over the coming days’
+- 2026-12-17 05:09 theblock: Nebraska sues Crypto.com and Underdog prediction markets over sports contracts
+- 2026-12-17 04:35 theblock: BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more
+- 2026-12-17 00:44 cointelegraph: SEC staff says certain DeFi lending activities don’t require registration
+- 2026-12-16 23:54 cointelegraph: Robinhood joins crypto firms seeking US national bank charters
+- 2026-12-16 22:35 theblock: SEC clarifies certain lending pools fall outside securities registration requirements
+- 2026-12-16 22:15 decrypt: From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy
+- 2026-12-16 21:44 cointelegraph: Bitcoin mining could make a comeback as AI economics shift: Schwab strategist
+- 2026-12-16 21:19 cointelegraph: Commodity markets split on 24/7 trading as crypto platforms gain ground
+- 2026-12-16 21:13 coindesk: Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off
 - 2026-12-16 20:36 decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?
 - 2026-12-16 20:20 cointelegraph: Drift Foundation says recovery efforts will continue despite Velocity closure
 - 2026-12-16 19:46 decrypt: Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence
@@ -88,11 +99,4 @@ Other people's words, kept as data with their links in state/brain/headlines/: n
 - 2026-12-15 17:35 coindesk: U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty
 - 2026-12-15 17:29 decrypt: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt
 - 2026-12-15 17:15 decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?
-- 2026-12-15 17:03 coindesk: Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product
-- 2026-12-15 16:39 theblock: Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’
-- 2026-12-15 16:05 theblock: Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October
-- 2026-12-15 16:00 theblock: Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla
-- 2026-12-15 15:54 decrypt: Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps
-- 2026-12-15 15:10 theblock: Bank of England keeps £40 billion cap in final UK stablecoin framework
-- 2026-12-15 14:55 coindesk: Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'
-- 2026-12-15 14:01 decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK
+- and 8 more in the file
