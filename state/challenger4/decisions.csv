@@ -15729,3 +15729,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1797570647,challenger4,DOGE,0.045487,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.91 not below -2.0,0.308
 1797570647,challenger4,DOT,0.57305,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.22 not below -2.0,0.873
 1797570647,challenger4,LTC,40.37,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.08 not below -2.0,2.477
+1797574253,challenger4,BTC,44790.85,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.011
+1797574253,challenger4,ETH,1429.585,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.71 not below -2.0,0.035
+1797574253,challenger4,SOL,55.575,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.59 not below -2.0,0.9
+1797574253,challenger4,ADA,0.126848,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.90 not below -2.0,2.207
+1797574253,challenger4,AVAX,5.9005,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.35 not below -2.0,2.542
+1797574253,challenger4,LINK,7.55441,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.25 not below -2.0,2.978
+1797574253,challenger4,XRP,0.76063,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.71 not below -2.0,1.052
+1797574253,challenger4,DOGE,0.045616,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.85 not below -2.0,2.083
+1797574253,challenger4,DOT,0.57385,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +3.09 not below -2.0,0.871
+1797574253,challenger4,LTC,40.565,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +2.09 not below -2.0,1.233
