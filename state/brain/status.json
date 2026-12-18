@@ -1,17 +1,17 @@
 {
  "failed": [],
  "fng": {
-  "added": 1,
+  "added": 0,
   "holes_left": 0,
   "last": "2026-12-18",
   "revised": 0
  },
  "headlines": {
-  "coindesk": 4,
-  "cointelegraph": 4,
-  "decrypt": 2,
+  "coindesk": 2,
+  "cointelegraph": 7,
+  "decrypt": 7,
   "fed": 0,
-  "theblock": 5
+  "theblock": 6
  },
  "markers": {
   "newest_close": "2026-12-17",
@@ -21,8 +21,8 @@
  "perps": {
   "read": 9
  },
- "ran": 1797598471,
- "ran_utc": "2026-12-18T12:54Z",
+ "ran": 1797631540,
+ "ran_utc": "2026-12-18T22:05Z",
  "red": false,
  "score": {
   "brier": null,
