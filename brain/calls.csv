@@ -4,3 +4,4 @@ C2,2026-12-15,BTC,above,40000,2027-01-15,0.75,Last 52w low is 46.4k and trend is
 C3,2026-12-15,m3,lower,,2027-01-15,0.6,m3 is BTC against its close 30 days before (-28.7% now); the comparison month rolls into mid-Dec lows so a lower reading needs BTC under its mid-Dec level
 C4,2026-12-17,BTC,above,43000,2026-12-24,0.45,BTC sank below 43k on 780M of ETF outflows and extreme fear; a week out it is close to a coin flip whether it is back above 43k given frequent 3-5% bounces from fear extremes
 C5,2026-12-17,m4,lower,,2027-01-15,0.7,m4 is stablecoin supply change over 30 days (-2.2% now) and supply is at its lowest since 2025; the shrinking has persisted for weeks but could stall
+C6,2026-12-18,BTC,below,59490,2027-03-31,0.8,BTC is near 45k and in a downtrend; a close under the June low of 59490 at end of March needs only a failure to recover roughly 30 percent over three months
