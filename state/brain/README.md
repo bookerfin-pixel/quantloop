@@ -1,24 +1,31 @@
 # The brain's sensors
 
-Read on 2026-12-17T22:10Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-18T05:30Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
-Markers for 2026-12-16 (written 2026-12-17T05:59Z): 3 of 5 measured point lower, 0 to a turn.
+Markers for 2026-12-17 (written 2026-12-18T05:30Z): 3 of 5 measured point lower, 0 to a turn.
 
 | marker | measured as | reading | points |
 |---|---|---|---|
 | 1. BTC against its 52 week low | last weekly close against the lowest of the 52 weeks before | $47,570 (week to 2026-12-13) against $46,386 | neither |
 | 2. BTC against its 200 week average | weekly close against the average of the last 200 | $47,570 against $68,594 | lower |
-| 3. BTC's own trend | close against the close 30 days before | -32.1% (BTC $43,981) | lower |
-| 4. Stablecoin supply | change in the total over 30 days | -2.3% ($282.3 billion) | lower |
+| 3. BTC's own trend | close against the close 30 days before | -31.0% (BTC $44,775) | lower |
+| 4. Stablecoin supply | change in the total over 30 days | -2.1% ($282.2 billion) | lower |
 | 5. US spot BTC ETF flows | not collected: no free feed yet | not collected | n/a |
 | 6. The Fed and the dollar | not collected: needs a FRED key | not collected | n/a |
 | 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | not enough record yet (30 days of readings) | n/a |
-| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 6; BTC funding over 7 days -0.1%; BTC over 7 days -12.8% | neither |
+| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 8; BTC funding over 7 days -0.1%; BTC over 7 days -4.5% | neither |
 
-## Headlines first seen in the last 24 hours (60)
+## Headlines first seen in the last 24 hours (67)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-18 04:44 theblock: Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback
+- 2026-12-18 04:43 cointelegraph: Crypto firms make case for flexibility in Ethereum’s quantum upgrade
+- 2026-12-18 02:36 theblock: ‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus
+- 2026-12-18 01:45 cointelegraph: Coinbase joins OKX in offering retail perpetual futures in Australia
+- 2026-12-18 00:18 cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures
+- 2026-12-17 22:59 decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor
+- 2026-12-17 22:41 decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures
 - 2026-12-17 22:02 cointelegraph: North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest
 - 2026-12-17 21:47 coindesk: Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations
 - 2026-12-17 21:44 cointelegraph: Base forms quantum security group with Coinbase, Ledger and Uniswap
