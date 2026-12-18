@@ -104,6 +104,11 @@
   "result": "not listed",
   "want_from": 1634774400
  },
+ "ANTS": {
+  "at": 1797573231,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639872000
+ },
  "APE": {
   "at": 1792213106,
   "result": "added 955 days; closes differ by 0.12% at the median and 0.30% at the ninth decile over 31 days",
@@ -418,6 +423,11 @@
   "at": 1791507774,
   "result": "no candles",
   "want_from": 1633824000
+ },
+ "EGLD": {
+  "at": 1797573231,
+  "result": "added 752 days; closes differ by 0.10% at the median and 0.47% at the ninth decile over 31 days",
+  "want_from": 1639872000
  },
  "EIGEN": {
   "at": 1791378076,
@@ -865,9 +875,9 @@
   "want_from": 1639094400
  },
  "NOT": {
-  "at": 1797489320,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639785600
+  "at": 1797573231,
+  "result": "not listed",
+  "want_from": 1639872000
  },
  "NPC": {
   "at": 1791507774,
