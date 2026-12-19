@@ -1,41 +1,45 @@
 {
  "coinbase": {
-  "coins": 1,
-  "days_added": 752,
+  "coins": 0,
+  "days_added": 0,
   "failed": [],
   "mismatch": [],
-  "not_listed": 2
+  "not_listed": 4
  },
  "funding": {
-  "days_added": 93,
+  "days_added": 180,
   "failed": [],
-  "symbols": 93
+  "symbols": 94
  },
  "kraken": {
-  "days_added": 1038,
+  "days_added": 940,
   "failed": [],
   "joined_today": [
-   "EGLD"
+   "GENIUS",
+   "DAG"
   ],
-  "listed": 319,
-  "on_the_list": 320,
-  "pairs_read": 319,
+  "listed": 321,
+  "on_the_list": 322,
+  "pairs_read": 321,
   "pegged_skipped": [
    "AUSD",
+   "CASH",
    "FIDD",
+   "FRNT",
    "OUSD",
    "SOFID",
    "USAT",
    "USDGO",
+   "USDPT",
    "USDSM",
    "USDSUI",
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 182,
+  "qualified_today": 177,
   "quoted": 638,
   "quotes_failed": "",
-  "quotes_written": 318,
+  "quotes_written": 320,
   "unquoted": [
    "TRU"
   ],
@@ -54,7 +58,7 @@
    "ok": true
   }
  },
- "ran": 1797573231,
- "ran_utc": "2026-12-18 05:53Z",
+ "ran": 1797658981,
+ "ran_utc": "2026-12-19 05:43Z",
  "settings_not_used": []
 }

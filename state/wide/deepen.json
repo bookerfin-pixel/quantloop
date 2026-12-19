@@ -105,9 +105,9 @@
   "want_from": 1634774400
  },
  "ANTS": {
-  "at": 1797573231,
-  "result": "not listed, to be asked once more",
-  "want_from": 1639872000
+  "at": 1797658981,
+  "result": "not listed",
+  "want_from": 1639958400
  },
  "APE": {
   "at": 1792213106,
@@ -364,6 +364,11 @@
   "result": "not listed",
   "want_from": 1636416000
  },
+ "DAG": {
+  "at": 1797658981,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639958400
+ },
  "DASH": {
   "at": 1791378076,
   "result": "added 1105 days; closes differ by 0.16% at the median and 0.39% at the ninth decile over 31 days",
@@ -553,6 +558,11 @@
   "at": 1791421266,
   "result": "not used: only 0 days in common",
   "want_from": 1633737600
+ },
+ "GENIUS": {
+  "at": 1797658981,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639958400
  },
  "GFI": {
   "at": 1796633739,
@@ -1248,6 +1258,11 @@
   "at": 1791378076,
   "result": "added 239 days; closes differ by 0.30% at the median and 0.79% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "STRN": {
+  "at": 1797658981,
+  "result": "not listed, to be asked once more",
+  "want_from": 1639958400
  },
  "STX": {
   "at": 1791378076,
