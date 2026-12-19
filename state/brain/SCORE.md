@@ -1,6 +1,6 @@
 # The brain's score
 
-Read on 2026-12-19T12:21Z. The agent's calls in brain/calls.csv, each graded on its day by the bot's own closes or the markers row (bot/brain.py says how). 8 on file: 0 graded, 8 waiting for their day, 0 that could not be graded (a marker not measured on its day).
+Read on 2026-12-19T17:12Z. The agent's calls in brain/calls.csv, each graded on its day by the bot's own closes or the markers row (bot/brain.py says how). 8 on file: 0 graded, 8 waiting for their day, 0 that could not be graded (a marker not measured on its day).
 
 No call has reached its day yet.
 
