@@ -38,6 +38,16 @@ concurrency:
   group: agent
   cancel-in-progress: false
 
+# The version of Claude Code the agent runs on, pinned. Until 2026-12-20 each run installed whatever was
+# newest that day, and the newest changed the agent's shell under it: from the run of 2026-12-15, the first
+# on 2.1.347 (which its changelog marks as a breaking change to which shell commands need an allow rule),
+# every note said shell commands had been refused, and no test, gate check or bench reading was run for six
+# days. 2.1.346 is the last version the agent ran on with no refusal (12 to 14 December). Change it on
+# purpose, in a commit of its own, and read the next days' pull requests: each ends with a line that says
+# which version ran and how many tool calls were refused (MACHINERY, 2026-12-20).
+env:
+  CLAUDE_CODE_VERSION: "2.1.346"
+
 jobs:
   guard:
     runs-on: ubuntu-latest
@@ -103,7 +113,7 @@ jobs:
           node-version: "22"
 
       - name: Install Claude Code
-        run: npm install -g @anthropic-ai/claude-code
+        run: npm install -g "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}"
 
       - name: Check credentials
         env:
@@ -150,7 +160,7 @@ jobs:
             --permission-mode dontAsk \
             --output-format json \
             "${extra_args[@]}" \
-            --allowedTools "Read,Edit,Write,Glob,Grep,Bash(python *),Bash(python3 *),Bash(pytest *),Bash(git add *),Bash(git commit *),Bash(git diff *),Bash(git log *),Bash(git status *),Bash(git checkout origin/main -- *),Bash(git show *),Bash(gh pr list *),Bash(gh pr view *),Bash(gh pr diff *),Bash(cat *),Bash(ls *),Bash(head *),Bash(tail *),Bash(wc *),Bash(date *)" \
+            --allowedTools "Read,Edit,Write,Glob,Grep,Bash(python *),Bash(python3 *),Bash(pytest *),Bash(git add *),Bash(git commit *),Bash(git diff *),Bash(git log *),Bash(git status *),Bash(git checkout origin/main -- *),Bash(git show *),Bash(gh pr list *),Bash(gh pr view *),Bash(gh pr diff *),Bash(cat *),Bash(ls *),Bash(head *),Bash(tail *),Bash(wc *),Bash(date *),Bash(echo *),Bash(grep *),Bash(diff *),Bash(sort *),Bash(uniq *),Bash(cut *),Bash(sed -n *),Bash(stat *),Bash(du *),Bash(which *),Bash(pwd),Bash(cd *),Bash(git rev-parse *),Bash(git ls-files *),Bash(git blame *),Bash(git merge-base *)" \
             > agent_output.json
           status=$?
           set -e
@@ -163,6 +173,16 @@ jobs:
           else
             echo "::warning::agent produced no output"
           fi
+          # One line about the run for the pull request, where it can be read without the log: the version
+          # that ran, the turns, the seconds and how many tool calls were refused, with the first word of each
+          # refused shell command. Nothing the agent wrote goes in it but those first words, and only when a
+          # word is letters alone, so the line cannot carry anything out of the run.
+          # The script is read from main, not from the tree the agent has just been working in.
+          version="$(claude --version 2>/dev/null | grep -oE '^[0-9]+\.[0-9]+\.[0-9]+' | head -n 1 || true)"
+          git show "origin/main:.github/run_line.sh" > "$RUNNER_TEMP/run_line.sh" 2>/dev/null || true
+          bash "$RUNNER_TEMP/run_line.sh" "${version:-unknown}" agent_output.json > .agent_line 2>/dev/null || true
+          if [ ! -s .agent_line ]; then echo "Run: Claude Code ${version:-unknown}; no more could be read." > .agent_line; fi
+          cat .agent_line | tee -a "$GITHUB_STEP_SUMMARY"
           rm -f agent_output.json
 
       - name: Push and open pull request
@@ -171,6 +191,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           branch="$(cat .agent_branch)"; rm -f .agent_branch
+          line="$(cat .agent_line 2>/dev/null || true)"; rm -f .agent_line
           git status --short
           if [ -n "$(git status --porcelain)" ]; then
             echo "::warning::agent left uncommitted changes; committing them so nothing is lost"
@@ -185,6 +206,7 @@ jobs:
           git push -q -u origin "$branch"
           title="$(git log -1 --pretty=%s)"
           body="$(git log origin/main..HEAD --pretty='%s%n%n%b')"
+          if [ -n "$line" ]; then body="$body"$'\n\n'"$line"; fi
           url="$(gh pr create --base main --head "$branch" --title "$title" --body "$body")"
           number="${url##*/}"
           echo "opened PR #$number: $title"

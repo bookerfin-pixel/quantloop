@@ -722,3 +722,19 @@ If a slot is free:
 
 You have file editing and the read only git and gh commands. You cannot push;
 the workflow does that after you finish.
+
+Your shell runs only the commands on a short list: the ones above, `git add`,
+`git commit` and the read only git and gh commands, and plain reading
+commands such as cat, ls, head, tail, wc, grep and date. Send one plain
+command a call, and change files with the file tools, not with the shell. A
+command that is refused is refused alone: the shell is still there, so write
+the command more simply and carry on. Never skip the tests, the gate's checks
+or a bench reading because another command was refused. Every run from
+2026-12-15 to 2026-12-20 did, and for six days nothing could be read on the
+bench or put in a slot (MACHINERY, 2026-12-20). If a command this file tells
+you to run is itself refused, a line at the top of the note that begins
+`SHELL REFUSED, for Fin:` gives the command as you sent it and the refusal's
+own words. The workflow ends each pull request with a line about its run (the
+version of Claude Code, the turns, and how many tool calls were refused, with
+the first word of each refused command): `gh pr view <n>` on your last one
+shows it.

@@ -841,3 +841,30 @@ the machinery, not edge.
   to lateness and still stops a second run for the same tick
   (tests/gate/test_agent_guard.py). Lesson: a guard that exits green when it
   stops a run hides the stop; only the missing commit showed it.
+
+- Calibration of the loop itself, 2026-12-20: for six days the agent's shell
+  refused commands and nobody could see which. Every note from 2026-12-15 to
+  2026-12-20 said so in passing ("the shell denied the gate's check commands",
+  "no bench reading could be taken this session, so no idea went into a
+  slot"), and on none of those days were the tests, the gate's checks or the
+  bench run. Two things changed between the last clean run (14 December,
+  09:44 UTC) and the first that said it (15 December, 15:50 UTC), and the
+  record cannot tell them apart. The workflow installed whatever Claude Code
+  was newest at each run, and 2.1.347 came out on 14 December at 17:01 UTC;
+  its changelog marks as breaking that read only shell commands with shell
+  syntax now need an allow rule in GitHub Actions, and that allow rules no
+  longer cover a command run through xargs. And the brain's calls, pushed on
+  15 December, gave the agent two files to add lines to and a third check to
+  run. Either way the agent then took one refusal for the loss of the whole
+  shell. The run's log needs a sign in, so the refused command was never
+  read. What was done: the version of Claude Code is pinned (2.1.346, the
+  last with a clean run); the plain reading commands are on the shell's list
+  by name; the run sheet says a refusal is for one command, and that a
+  refused command the sheet itself asks for goes at the top of the note for
+  Fin; and each pull request ends with a line the workflow writes about its
+  run (version, turns, seconds, tool calls refused and the first word of each
+  refused shell command), which the next run and anyone else can read without
+  the log (tests/gate/test_agent_shell.py). Lesson: the agent's tools are
+  part of the machinery, and a part fetched new every day changes with no
+  commit to show for it; and a failure the agent can only mention in passing
+  needs a line that a machine writes.
