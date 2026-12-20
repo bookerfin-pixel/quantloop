@@ -7,20 +7,19 @@
   "not_listed": 4
  },
  "funding": {
-  "days_added": 180,
+  "days_added": 462,
   "failed": [],
-  "symbols": 94
+  "symbols": 95
  },
  "kraken": {
-  "days_added": 940,
+  "days_added": 485,
   "failed": [],
   "joined_today": [
-   "GENIUS",
-   "DAG"
+   "USDPT"
   ],
-  "listed": 321,
-  "on_the_list": 322,
-  "pairs_read": 321,
+  "listed": 322,
+  "on_the_list": 323,
+  "pairs_read": 322,
   "pegged_skipped": [
    "AUSD",
    "CASH",
@@ -30,16 +29,15 @@
    "SOFID",
    "USAT",
    "USDGO",
-   "USDPT",
    "USDSM",
    "USDSUI",
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 177,
+  "qualified_today": 161,
   "quoted": 638,
   "quotes_failed": "",
-  "quotes_written": 320,
+  "quotes_written": 321,
   "unquoted": [
    "TRU"
   ],
@@ -58,7 +56,7 @@
    "ok": true
   }
  },
- "ran": 1797658981,
- "ran_utc": "2026-12-19 05:43Z",
+ "ran": 1797745103,
+ "ran_utc": "2026-12-20 05:38Z",
  "settings_not_used": []
 }
