@@ -16549,3 +16549,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1797865860,challenger4,DOGE,0.047666,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.37 not below -2.0,0.126
 1797865860,challenger4,DOT,0.552,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.31 not below -2.0,1.812
 1797865860,challenger4,LTC,41.78,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.73 not below -2.0,2.393
+1797869448,challenger4,BTC,45165.45,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.011
+1797869448,challenger4,ETH,1478.845,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.56 not below -2.0,0.034
+1797869448,challenger4,SOL,57.735,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.10 not below -2.0,0.866
+1797869448,challenger4,ADA,0.126248,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.19 not below -2.0,1.307
+1797869448,challenger4,AVAX,5.758,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.24 not below -2.0,1.737
+1797869448,challenger4,LINK,7.688335,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.84 not below -2.0,2.218
+1797869448,challenger4,XRP,0.750465,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.67 not below -2.0,0.067
+1797869448,challenger4,DOGE,0.047792,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.31 not below -2.0,0.22
+1797869448,challenger4,DOT,0.55095,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.13 not below -2.0,0.908
+1797869448,challenger4,LTC,41.535,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.64 not below -2.0,1.204
