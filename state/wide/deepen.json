@@ -114,6 +114,11 @@
   "result": "added 955 days; closes differ by 0.12% at the median and 0.30% at the ninth decile over 31 days",
   "want_from": 1634515200
  },
+ "APENFT": {
+  "at": 1797833874,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640131200
+ },
  "APR": {
   "at": 1791767043,
   "result": "added 0 days; closes differ by 0.46% at the median and 1.21% at the ninth decile over 31 days",
@@ -1395,9 +1400,9 @@
   "want_from": 1633824000
  },
  "USDPT": {
-  "at": 1797745103,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640044800
+  "at": 1797833874,
+  "result": "not listed",
+  "want_from": 1640131200
  },
  "USELESS": {
   "at": 1791378076,
