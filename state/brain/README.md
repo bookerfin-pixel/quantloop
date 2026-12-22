@@ -1,6 +1,6 @@
 # The brain's sensors
 
-Read on 2026-12-22T14:12Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-22T23:13Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
 Markers for 2026-12-21 (written 2026-12-22T00:43Z): 4 of 6 measured point lower, 1 to a turn.
 
@@ -15,10 +15,26 @@ Markers for 2026-12-21 (written 2026-12-22T00:43Z): 4 of 6 measured point lower,
 | 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | +10.1% ($144) | turn |
 | 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 14; BTC funding over 7 days +0.1%; BTC over 7 days -1.5% | lower |
 
-## Headlines first seen in the last 24 hours (73)
+## Headlines first seen in the last 24 hours (63)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-22 23:02 cointelegraph: Crypto exchange Paribu halts withdrawals after hot wallet incident
+- 2026-12-22 22:04 coindesk: Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades
+- 2026-12-22 21:25 theblock: Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes
+- 2026-12-22 20:29 cointelegraph: Gemini expands prediction market business as crypto trading slows
+- 2026-12-22 19:45 cointelegraph: Nomura’s crypto trading freeze sends staff to padel courts: Report
+- 2026-12-22 19:22 cointelegraph: CoinDesk sale talk surfaces 3 years after Bullish takeover
+- 2026-12-22 19:09 cointelegraph: VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout
+- 2026-12-22 19:01 decrypt: Five of the Best-Performing Crypto Stocks of 2026
+- 2026-12-22 17:15 cointelegraph: Bitcoin holds near $45K as chip stocks fall, investors await US inflation data
+- 2026-12-22 17:01 decrypt: Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI
+- 2026-12-22 16:39 coindesk: CFTC sues California over Kalshi legal action, adding to slate of states it's fighting
+- 2026-12-22 16:28 coindesk: Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal
+- 2026-12-22 16:23 theblock: CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’
+- 2026-12-22 16:01 decrypt: Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet
+- 2026-12-22 15:18 decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K
+- 2026-12-22 15:07 theblock: Circle backs Variational with $300 million as Omni moves to Arc
 - 2026-12-22 14:04 cointelegraph: USDC issuer Circle commits $300M to Arc derivatives deal with Variational
 - 2026-12-22 13:42 coindesk: Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform
 - 2026-12-22 13:32 cointelegraph: Stacks moves up post-quantum upgrade target to Q1 2027
@@ -66,29 +82,3 @@ Other people's words, kept as data with their links in state/brain/headlines/: n
 - 2026-12-21 16:45 coindesk: Tom Lee says Bitmine is done buying ether after amassing 5% of its supply
 - 2026-12-21 16:30 theblock: Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks
 - 2026-12-21 15:57 theblock: Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more
-- 2026-12-21 14:40 theblock: Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying
-- 2026-12-21 14:28 decrypt: Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
-- 2026-12-21 14:00 theblock: MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs
-- 2026-12-21 13:59 coindesk: Bitcoin developers propose new ways to protect BTC without retiring existing security
-- 2026-12-21 13:51 cointelegraph: Aptos community approves post-quantum signatures with 100% support
-- 2026-12-21 13:35 decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?
-- 2026-12-21 13:28 cointelegraph: Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
-- 2026-12-21 13:27 decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase
-- 2026-12-21 13:01 theblock: Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades
-- 2026-12-21 12:53 cointelegraph: Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards
-- 2026-12-21 12:49 coindesk: Ethereum plans to suspend security penalty over quantum attack concerns
-- 2026-12-21 12:48 decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote
-- 2026-12-21 12:14 cointelegraph: Coinbase, Kakao Pay partner on Korean won stablecoin business
-- 2026-12-21 12:02 coindesk: Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.
-- 2026-12-21 10:37 decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'
-- 2026-12-21 10:32 cointelegraph: US Senate confirms four new SEC, CFTC commissioners
-- 2026-12-21 10:22 cointelegraph: Late Ondo founder’s mother wins key ruling in battle for control: Report
-- 2026-12-21 10:08 cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows
-- 2026-12-21 10:02 coindesk: Live updates: Bitcoin is heading for its first-ever back-to-back annual loss
-- 2026-12-21 09:50 decrypt: OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass
-- 2026-12-21 09:18 coindesk: Bitcoin is again struggling to join the Wall Street recovery. Here's why
-- 2026-12-21 09:00 cointelegraph: Bitget secures MiCA license in Austria, eyes European expansion
-- 2026-12-21 08:45 coindesk: OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’
-- 2026-12-21 08:26 theblock: Ethereum OG moves $152 million in ETH after six years of dormancy
-- 2026-12-21 06:59 theblock: South Korea’s Kakao Pay partners with Coinbase on won stablecoin push
-- 2026-12-21 05:56 coindesk: Binance says Ukraine is a key market while hedging on 2027 local exchange plans
