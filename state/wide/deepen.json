@@ -115,9 +115,9 @@
   "want_from": 1634515200
  },
  "APENFT": {
-  "at": 1797833874,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640131200
+  "at": 1797922879,
+  "result": "not listed",
+  "want_from": 1640217600
  },
  "APR": {
   "at": 1791767043,
@@ -429,6 +429,11 @@
   "result": "added 1105 days; closes differ by 0.05% at the median and 0.09% at the ninth decile over 31 days",
   "want_from": 1633651200
  },
+ "DRIFT": {
+  "at": 1797922879,
+  "result": "added 229 days; closes differ by 0.24% at the median and 0.79% at the ninth decile over 31 days",
+  "want_from": 1640217600
+ },
  "DRV": {
   "at": 1791507774,
   "result": "no candles",
@@ -453,6 +458,11 @@
   "at": 1791507774,
   "result": "no candles",
   "want_from": 1633824000
+ },
+ "ENSO": {
+  "at": 1797922879,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640217600
  },
  "ESP": {
   "at": 1796697257,
@@ -1093,6 +1103,11 @@
   "at": 1794813311,
   "result": "added 847 days; closes differ by 0.15% at the median and 0.27% at the ninth decile over 31 days",
   "want_from": 1637107200
+ },
+ "RARI": {
+  "at": 1797922879,
+  "result": "added 1105 days; closes differ by 0.53% at the median and 1.40% at the ninth decile over 31 days",
+  "want_from": 1640217600
  },
  "RAY": {
   "at": 1791507774,
