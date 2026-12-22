@@ -1,18 +1,18 @@
 {
   "cash": 10000.0,
   "created_at": 1793892317,
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "day_open_equity": 10000.0,
-  "equity_rows": 1113,
+  "equity_rows": 1114,
   "fees_paid": 0.0,
   "fills_day": {
     "counts": {},
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   },
   "halted_day": null,
   "initial_cash": 10000.0,
-  "last_bar": 1797890400,
-  "last_run_ts": 1797894649,
+  "last_bar": 1797894000,
+  "last_run_ts": 1797898250,
   "marks": {},
   "n_trades": 0,
   "name": "challenger2",
