@@ -11,3 +11,5 @@ C9,2026-12-20,BTC,above,47000,2026-12-27,0.4,BTC jumped 6% to about 47k on 313M 
 C10,2026-12-20,m3,lower,,2027-02-15,0.6,m3 is BTC against its close 30 days before (-27% now); by mid February the comparison base is the January level so the marker only stays lower if BTC keeps falling
 C11,2026-12-21,ETH,below,1500,2027-01-04,0.5,ETH is near 1600 to 1650 in a fear-extreme downtrend and moves harder than BTC; two weeks out is close to a coin flip on a close under 1500
 C12,2026-12-21,BTC,below,59490,2027-02-28,0.85,BTC is near 47k and 20 percent under the June low of 59490; getting back above it inside ten weeks needs a rise of over a quarter in a downtrend
+C13,2026-12-22,BTC,below,44000,2027-01-05,0.4,BTC is near 45k after slipping on ETF outflows and Iran news; two weeks out a close under 44k needs a further 2 percent fall in a fear-extreme downtrend but a bounce is as likely
+C14,2026-12-22,m7,turn,,2027-01-22,0.45,m7 is Nvidia's perpetual against 30 days before and reads +10 percent which is a turn; a month out it can fall back below the turn band or hold so it is near a coin flip
