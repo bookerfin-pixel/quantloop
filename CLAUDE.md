@@ -310,6 +310,33 @@ gone). Before 2026-11-20 that comment held only a link you cannot open.
   whether any marker or kind of news led the price: no account reads it,
   and a strategy must not either, by any road (the same watch in the gate).
   `python -m bot.brain` prints the README and only reads.
+- From Tuesday to Saturday the funds lane (`bot/funds.py`, protected) puts
+  ideas on paper on daily bars of sixteen exchange traded funds: stocks,
+  bonds, gold, commodities (configs/funds.yaml). It is a nursery for other
+  markets and is apart from everything above: its ideas are the files under
+  `configs/funds/`, its rules are in `bot/funds_strategy.py`, nothing in it
+  can take a slot, and no strategy may read `state/funds`, by any road (the
+  same watch in the gate). Its job asks a data source for the prices at
+  every run and keeps none of them, so there is no fund price in this repo
+  and you cannot replay a fund idea yourself; the job does it, the day after
+  an idea's file lands. `state/funds/README.md` is its page: each idea's days
+  on paper since it was first seen (out of sample), its history before that
+  (in sample, and so never evidence), and what was read. `python -m
+  bot.funds` prints it and only reads. If the page has a `Not read` section,
+  copy each of its lines to the top of the day's note behind the words
+  `FUNDS, for Fin:` (one fund failing on one day is a hiccup, and you may
+  say so). Until that page exists the lane is waiting for a data key that
+  only Fin can add, and it needs no line from you. You may put an idea of
+  your own there on any run: `configs/funds/F<n>.yaml` (the next F number;
+  `idea`, `title`, `strategy` and `params`, the file named after its idea;
+  no weight under the band of 0.05), a backlog line saying what it tests and
+  why, and any new rule in `bot/funds_strategy.py` with its tests in
+  `tests/test_funds_strategy.py`, one idea a pull request, in a commit whose
+  first line is `F<n>: funds: <title>`. Not a parameter nudge of an idea
+  already there. A round trip in a fund is charged about a third of one in a
+  coin, and the rules that are documented across these markets are slow
+  ones: say in the backlog line why the idea should hold on funds, not only
+  that it read well on coins.
 - state/history/ holds about five years of hourly candles per pair where the
   venue has them (Coinbase backfill, written once; a pair starts where the
   venue's candles start, and XRP starts only in July 2023 because Coinbase

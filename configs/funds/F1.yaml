@@ -1,0 +1,12 @@
+# F1 in the funds lane: on paper from the day the lane first saw it (bot/funds.py). The rule the nursery runs
+# on BTC and ETH as H7, on the markets where it is best documented: each fund held only while its price is
+# above its price a year before. A year, 252 trading days, is the lookback the published work leans on
+# (Moskowitz, Ooi and Pedersen, 2012: 58 futures markets, more than 25 years); it was fixed here before any
+# history of these funds was read.
+idea: F1
+title: "slow trend on each of the sixteen funds"
+strategy: fund_trend
+params:
+  funds: [SPY, QQQ, IWM, EFA, EEM, VNQ, TLT, IEF, LQD, HYG, TIP, GLD, SLV, DBC, USO, UUP]
+  weight: 0.0625
+  lookback_days: 252

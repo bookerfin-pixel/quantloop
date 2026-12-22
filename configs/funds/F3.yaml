@@ -1,0 +1,9 @@
+# F3 in the funds lane: F2's mix with F1's gate. Each third is held only while that fund's price is above its
+# price a year before, and sits in cash otherwise. F3 less F2 is what the gate is worth on a mix, as H7 less
+# H8 is on BTC and ETH.
+idea: F3
+title: "the same mix, each third held only while its trend is up"
+strategy: fund_trend
+params:
+  weights: {SPY: 0.3333, IEF: 0.3333, GLD: 0.3333}
+  lookback_days: 252

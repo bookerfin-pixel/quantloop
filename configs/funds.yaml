@@ -1,0 +1,42 @@
+# PROTECTED. The funds lane (bot/funds.py): which funds it reads, what a paper fill costs, and where the
+# prices come from. Nothing here touches the hourly loop.
+
+# Where the daily bars come from. The job asks at every run and keeps no price: the source's terms allow
+# personal use and forbid passing its data on, and this repo is public. Its key is the repository secret
+# TIINGO_API_KEY, which Fin makes and stores; no key is ever written in this repo.
+source: tiingo
+
+# The first day asked for: the first full month of the cash fund, so that idle cash earns a real rate from
+# the first day of every replay. A fund that began later starts where its own history starts.
+history_start: "2007-06-01"
+
+# What a paper fill costs, each side, in hundredths of a percent of what is traded. A working figure for
+# the most liquid US funds until Fin names the broker and the market he would really use: the spread, the
+# broker's fee and the cost of changing Australian dollars would all go in here.
+cost_bps_per_side: 5
+
+# A holding is set back to its target only once it is this far from it, as in the crypto engine
+# (configs/risk.yaml, rebalance_threshold). An idea cannot give a fund a weight smaller than this.
+rebalance_threshold: 0.05
+
+# What idle cash earns: this fund's daily return. A fund of Treasury bills of one to three months.
+cash: BIL
+
+# The funds an idea may hold: liquid, long lived, one for each large thing a futures trend follower trades.
+funds:
+  SPY: {name: "US large companies (S&P 500)", kind: stocks}
+  QQQ: {name: "US technology heavy (Nasdaq 100)", kind: stocks}
+  IWM: {name: "US small companies (Russell 2000)", kind: stocks}
+  EFA: {name: "Developed markets outside North America", kind: stocks}
+  EEM: {name: "Emerging markets", kind: stocks}
+  VNQ: {name: "US listed property", kind: property}
+  TLT: {name: "US Treasuries, 20 years and longer", kind: bonds}
+  IEF: {name: "US Treasuries, 7 to 10 years", kind: bonds}
+  LQD: {name: "US company bonds, investment grade", kind: bonds}
+  HYG: {name: "US company bonds, high yield", kind: bonds}
+  TIP: {name: "US Treasuries linked to inflation", kind: bonds}
+  GLD: {name: "Gold", kind: metals}
+  SLV: {name: "Silver", kind: metals}
+  DBC: {name: "A basket of commodities", kind: commodities}
+  USO: {name: "Crude oil", kind: commodities}
+  UUP: {name: "The US dollar against other currencies", kind: currency}

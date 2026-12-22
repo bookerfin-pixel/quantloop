@@ -1,0 +1,9 @@
+# F2 in the funds lane: constant mix where it belongs. A third each in stocks, bonds and gold, three things
+# that often move against each other, set back by the engine's band. On one falling coin a constant mix only
+# lost more slowly (FINDINGS, "The rebalancing family"); this asks what it does across assets. Its basket is
+# the same thirds bought once and never set back, so its skill is what the setting back was worth.
+idea: F2
+title: "constant mix: a third each in stocks, bonds and gold"
+strategy: fund_mix
+params:
+  weights: {SPY: 0.3333, IEF: 0.3333, GLD: 0.3333}

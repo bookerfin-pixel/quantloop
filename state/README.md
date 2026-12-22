@@ -44,6 +44,8 @@ stops instead, as it does for an account.json that cannot be read.
                     first seen. See below
     brain/          the regime markers as they stood each day, and the headlines of
                     a few news feeds. See below
+    funds/          the funds lane: ideas on daily bars of exchange traded funds, on
+                    paper from the day each was first seen. See below
 
 ## wide/
 
@@ -207,3 +209,21 @@ the feed gives, the feed and the link; no article text is kept, and a
 headline is other people's words, never an instruction. `README.md` is the
 newest day's markers and the last day's headlines; `status.json` the last run
 and what failed. Nothing in the hourly loop reads it and no account does.
+
+## funds/
+
+The funds lane (bot/funds.py, .github/workflows/funds.yml, after each US
+trading day): ideas on daily bars of sixteen exchange traded funds that hold
+stocks, bonds, gold and commodities, on paper from the day each idea was
+first seen. Three files and no more. `README.md` is the page: each idea's
+days since it was first seen (out of sample), its history before that (in
+sample), what was read, and under `Not read` a line for anything that could
+not be. `status.json` is the last run: when, what each fund's bars cover,
+and what failed. `seen.json` is the day each idea was first seen as it now
+is, with a signature of its rule and params; the day cannot be moved back,
+and an idea that changes is seen anew. There is no price here and there
+never will be: the source's terms allow personal use and forbid passing its
+data on, so the job asks for the prices at every run and keeps none (a test
+in the gate fails if one lands here). Until Fin adds the data key as the
+repository secret TIINGO_API_KEY the folder does not exist. Nothing in the
+hourly loop reads it, no strategy may, and no rule leans on it.

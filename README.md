@@ -118,6 +118,7 @@ With Python 3.12 or newer (the version every workflow runs; requirements.txt pin
     python -m bot.binance                            # what the Binance history job last did (it only reads)
     python -m bot.widebench --spec strongest,5,30,7,0,50    # a book choosing among many coins, with and without the dead
     python -m bot.nursery                            # every idea on paper from the day it was first seen (five minutes or more)
+    python -m bot.funds                              # the funds lane's page: ideas on daily bars of funds (it only reads)
     python -m bot.bench --all --quick                # the champion and every slot on five years of history (a quarter of an hour or more)
     python -m bot.bench --config configs/challenger1.yaml   # one config's whole reading (a dozen replays: half an hour or more)
 
@@ -127,6 +128,12 @@ With Python 3.12 or newer (the version every workflow runs; requirements.txt pin
   or `ANTHROPIC_API_KEY`. Without one the agent job fails at its first step.
 - Optional repo variables: `AGENT_MODEL` (model alias for the agent),
   `AGENT_MAX_BUDGET_USD` (per run cap; only meaningful with an API key).
+- For the funds lane (`bot/funds.py`), repo secret `TIINGO_API_KEY`: a free
+  key from tiingo.com, made by you and pasted into Settings, Secrets and
+  variables, Actions, New repository secret. It is never written in this
+  repo; the funds job reads it from its environment and keeps no price,
+  because the free plan's terms forbid passing the data on. Without it the
+  job says so and does nothing.
 - Actions must be enabled. `bot.yml` and `agent.yml` can also be run by hand
   from the Actions tab.
 
