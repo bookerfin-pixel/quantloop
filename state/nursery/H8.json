@@ -1,9 +1,20 @@
 {
- "days": 0,
+ "basket": 0.03599949953827175,
+ "confidence": null,
+ "costs": 0.0,
+ "days": 1,
+ "early_kill_day": null,
+ "exposure": 0.5066126325598871,
+ "fills": 0,
  "idea": "H8",
+ "max_drawdown": -0.014530715202273115,
+ "net": 0.026470408293686853,
  "seen": "2026-12-22",
+ "skill": 0.007896631542438751,
+ "skill_t": null,
  "slot": null,
  "strategy": "constant_mix",
+ "usual": 0.5159454156161801,
  "verdict": null,
  "version": 1
 }
