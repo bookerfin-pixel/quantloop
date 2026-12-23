@@ -1,5 +1,7 @@
 {
- "failed": [],
+ "failed": [
+  "FAILED: headlines from fed (https://www.federalreserve.gov/feeds/press_all.xml): http 404"
+ ],
  "fng": {
   "added": 0,
   "holes_left": 0,
@@ -7,22 +9,21 @@
   "revised": 0
  },
  "headlines": {
-  "coindesk": 4,
-  "cointelegraph": 7,
-  "decrypt": 4,
-  "fed": 0,
-  "theblock": 1
+  "coindesk": 0,
+  "cointelegraph": 4,
+  "decrypt": 3,
+  "theblock": 4
  },
  "markers": {
   "newest_close": "2026-12-22",
   "written": []
  },
- "ok": true,
+ "ok": false,
  "perps": {
   "read": 9
  },
- "ran": 1798034186,
- "ran_utc": "2026-12-23T13:56Z",
+ "ran": 1798067129,
+ "ran_utc": "2026-12-23T23:05Z",
  "red": false,
  "score": {
   "brier": 0.36,
