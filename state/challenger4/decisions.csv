@@ -16929,3 +16929,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1798002647,challenger4,DOGE,0.049347,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.04 not below -2.0,0.689
 1798002647,challenger4,DOT,0.53975,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.08 not below -2.0,0.926
 1798002647,challenger4,LTC,41.34,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.04 not below -2.0,2.419
+1798006246,challenger4,BTC,47051.95,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.011
+1798006246,challenger4,ETH,1518.855,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.16 not below -2.0,0.033
+1798006246,challenger4,SOL,58.325,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.14 not below -2.0,0.857
+1798006246,challenger4,ADA,0.125808,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.37 not below -2.0,1.391
+1798006246,challenger4,AVAX,5.6825,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.32 not below -2.0,2.64
+1798006246,challenger4,LINK,7.64697,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.75 not below -2.0,0.51
+1798006246,challenger4,XRP,0.76414,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.12 not below -2.0,0.262
+1798006246,challenger4,DOGE,0.049237,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.00 not below -2.0,0.518
+1798006246,challenger4,DOT,0.53995,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.01 not below -2.0,0.926
+1798006246,challenger4,LTC,41.545,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.08 not below -2.0,1.204
