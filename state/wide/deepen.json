@@ -319,6 +319,11 @@
   "result": "added 1 days; closes differ by 0.25% at the median and 0.73% at the ninth decile over 31 days",
   "want_from": 1633651200
  },
+ "CHZ": {
+  "at": 1798007527,
+  "result": "added 1105 days; closes differ by 0.22% at the median and 0.46% at the ninth decile over 31 days",
+  "want_from": 1640304000
+ },
  "CLANKER": {
   "at": 1793863374,
   "result": "not used: closes differ by 2.41% at the median and 9.12% at the ninth decile over 31 days",
@@ -460,9 +465,9 @@
   "want_from": 1633824000
  },
  "ENSO": {
-  "at": 1797922879,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640217600
+  "at": 1798007527,
+  "result": "not listed",
+  "want_from": 1640304000
  },
  "ESP": {
   "at": 1796697257,
