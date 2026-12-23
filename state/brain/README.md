@@ -1,6 +1,6 @@
 # The brain's sensors
 
-Read on 2026-12-23T06:08Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-23T13:56Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
 Markers for 2026-12-22 (written 2026-12-23T06:08Z): 3 of 6 measured point lower, 1 to a turn.
 
@@ -15,10 +15,26 @@ Markers for 2026-12-22 (written 2026-12-23T06:08Z): 3 of 6 measured point lower,
 | 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | +3.1% ($137) | turn |
 | 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 12; BTC funding over 7 days +0.1%; BTC over 7 days +8.4% | neither |
 
-## Headlines first seen in the last 24 hours (47)
+## Headlines first seen in the last 24 hours (63)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-23 13:16 decrypt: Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'
+- 2026-12-23 12:56 coindesk: Live updates: Bitcoin trading near $47,000 as fresh inflation data will keep Fed on hawkish path
+- 2026-12-23 12:54 cointelegraph: UAE investor exits 49% WLFI stake ahead of US probes: Report
+- 2026-12-23 12:40 decrypt: Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+- 2026-12-23 12:30 cointelegraph: Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+- 2026-12-23 12:09 coindesk: XRP falls 19% in a month as sellers keep the upper hand on Binance
+- 2026-12-23 11:46 cointelegraph: Paribu puts hot wallet theft at $13.6M as withdrawals resume
+- 2026-12-23 11:38 decrypt: Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial
+- 2026-12-23 11:05 coindesk: Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears
+- 2026-12-23 11:00 cointelegraph: How to survive a merry little crypto interrogation this Christmas
+- 2026-12-23 10:44 cointelegraph: French working group wants Paris to become a tokenized stock hub by 2030
+- 2026-12-23 10:43 decrypt: Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
+- 2026-12-23 09:38 cointelegraph: Bitcoin pares gains after rallying to $49K on Anthropic quantum review
+- 2026-12-23 09:00 cointelegraph: China takes another swing at Bitcoin mining, this time targets rig production
+- 2026-12-23 07:31 theblock: ‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness
+- 2026-12-23 06:43 coindesk: Inside Claude's review of bitcoin's quantum defenses and the gaps it found
 - 2026-12-23 06:02 coindesk: Ethereum's plan to survive quantum computers favors its biggest ETH stakers
 - 2026-12-23 06:00 theblock: Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more
 - 2026-12-23 05:21 coindesk: Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.
