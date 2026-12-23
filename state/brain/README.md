@@ -1,24 +1,29 @@
 # The brain's sensors
 
-Read on 2026-12-22T23:13Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-23T06:08Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
-Markers for 2026-12-21 (written 2026-12-22T00:43Z): 4 of 6 measured point lower, 1 to a turn.
+Markers for 2026-12-22 (written 2026-12-23T06:08Z): 3 of 6 measured point lower, 1 to a turn.
 
 | marker | measured as | reading | points |
 |---|---|---|---|
 | 1. BTC against its 52 week low | last weekly close against the lowest of the 52 weeks before | $46,405 (week to 2026-12-20) against $46,386 | neither |
 | 2. BTC against its 200 week average | weekly close against the average of the last 200 | $46,405 against $68,704 | lower |
-| 3. BTC's own trend | close against the close 30 days before | -25.1% (BTC $44,996) | lower |
-| 4. Stablecoin supply | change in the total over 30 days | -1.0% ($281.5 billion) | lower |
+| 3. BTC's own trend | close against the close 30 days before | -21.6% (BTC $47,966) | lower |
+| 4. Stablecoin supply | change in the total over 30 days | -1.0% ($281.3 billion) | lower |
 | 5. US spot BTC ETF flows | not collected: no free feed yet | not collected | n/a |
 | 6. The Fed and the dollar | not collected: needs a FRED key | not collected | n/a |
-| 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | +10.1% ($144) | turn |
-| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 14; BTC funding over 7 days +0.1%; BTC over 7 days -1.5% | lower |
+| 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | +3.1% ($137) | turn |
+| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 12; BTC funding over 7 days +0.1%; BTC over 7 days +8.4% | neither |
 
-## Headlines first seen in the last 24 hours (63)
+## Headlines first seen in the last 24 hours (47)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-23 06:02 coindesk: Ethereum's plan to survive quantum computers favors its biggest ETH stakers
+- 2026-12-23 06:00 theblock: Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more
+- 2026-12-23 05:21 coindesk: Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.
+- 2026-12-23 04:07 cointelegraph: Governments take services offline as AI hackers threaten Christmas
+- 2026-12-23 00:55 cointelegraph: US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’
 - 2026-12-22 23:02 cointelegraph: Crypto exchange Paribu halts withdrawals after hot wallet incident
 - 2026-12-22 22:04 coindesk: Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades
 - 2026-12-22 21:25 theblock: Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes
@@ -61,24 +66,5 @@ Other people's words, kept as data with their links in state/brain/headlines/: n
 - 2026-12-22 05:21 coindesk: Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs
 - 2026-12-22 04:45 theblock: Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more
 - 2026-12-22 03:36 cointelegraph: BitGo wins $100M ruling against Galaxy Digital over failed merger
-- 2026-12-22 00:25 cointelegraph: Bitcoin wallet provider Casa warns of phishing after customer data breach
-- 2026-12-21 23:56 cointelegraph: Bangladesh banks begin restoring online services after cyberattack fears
-- 2026-12-21 23:08 cointelegraph: Bank cyber incidents double in Europe as ECB flags AI, crypto risks
-- 2026-12-21 21:46 theblock: DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme
-- 2026-12-21 21:40 cointelegraph: US Congress passes bill to ban prediction market bets on war, death
-- 2026-12-21 21:00 cointelegraph: AI models cast doubt on agentic payments gaining traction in 2027
-- 2026-12-21 21:00 fed: Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect
-- 2026-12-21 20:52 coindesk: Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban
-- 2026-12-21 20:38 cointelegraph: JPMorgan extends blockchain deposit services to Japanese lenders: Report
-- 2026-12-21 20:34 coindesk: SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets
-- 2026-12-21 20:33 theblock: House passes bill banning prediction market bets on war and death, sending it to Trump’s desk
-- 2026-12-21 19:25 cointelegraph: BlackRock, VanEck funds rank highest in Solana token risk assessment
-- 2026-12-21 19:01 decrypt: Top 10 Best-Performing Crypto Assets of 2026
-- 2026-12-21 18:26 cointelegraph: Bitmine reaches 5% of Ether supply despite $11B in paper losses
-- 2026-12-21 17:42 cointelegraph: Bitcoin falls toward $45K as Iran vows to break US naval blockade
-- 2026-12-21 17:05 theblock: Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million
-- 2026-12-21 17:01 decrypt: Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose
-- 2026-12-21 16:48 cointelegraph: TAC bridge suffers 3rd security breach of 2026 as token plunges 88%
-- 2026-12-21 16:45 coindesk: Tom Lee says Bitmine is done buying ether after amassing 5% of its supply
-- 2026-12-21 16:30 theblock: Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks
-- 2026-12-21 15:57 theblock: Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more
+
+Score: 1 graded calls, Brier 0.360 against a coin's 0.250 and "nothing changes" 0.562 (state/brain/SCORE.md).
