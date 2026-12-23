@@ -1,0 +1,11 @@
+# F4 in the funds lane: a yardstick, not an idea. The S&P 500 fund bought once and held, which is the plainest
+# thing anyone could have done with the same money on the same days. A fund idea is worth its place when, on
+# its days on paper, it does better than this for the risk it took, and not only better than its own basket.
+# It waits 253 days before it buys, as F1 and F3 must before they can decide, so that all of them begin on
+# the same day and their histories cover the same days.
+idea: F4
+title: "yardstick: the S&P 500 fund, bought once and held"
+strategy: fund_mix
+params:
+  weights: {SPY: 1.0}
+  min_candles: 253

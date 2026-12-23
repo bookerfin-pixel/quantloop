@@ -1,0 +1,9 @@
+# F5 in the funds lane: the second yardstick. Sixty parts stocks and forty parts Treasuries, the mix most
+# savers are told to hold, set back by the engine's band. Like F4 it is here to be beaten, and it begins on
+# the same day as F1, F3 and F4 (it waits the same 253 days).
+idea: F5
+title: "yardstick: 60% stocks and 40% Treasuries, set back by the band"
+strategy: fund_mix
+params:
+  weights: {SPY: 0.6, IEF: 0.4}
+  min_candles: 253

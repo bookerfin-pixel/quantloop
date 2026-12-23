@@ -229,6 +229,13 @@ hypotheses.
   otherwise made 6% on BTC against the trend rule's 74%. What to take from it: none of the three is an idea for a slot.
   H7 is already constant mix with the trend gate; H8 in the nursery is the same book without it, as the control. One
   lead, weak: starting small in a trend (backlog).
+- The funds lane's first reading (2026-12-23, Fin's maintainer session; state/funds/README.md; 16 US funds, daily from
+  June 2007, 5 bps a side; in sample). F2, a third each in SPY, IEF and GLD: +8.2% a year, Sharpe 0.74, worst fall 20%;
+  the same thirds never set back made +8.1%, so the setting back was worth nothing. The trend gate did what it did on
+  coins. F3 (F2 gated): +6.3%, worst fall 11%, against its basket's +8.2% and 19%, and the same Sharpe (0.70, 0.69).
+  F1 (16 funds gated): +5.4% and 13% against +6.7% and 31%. It sat out the falls (2022: -1% against -19%) and missed
+  the rebounds (2009: +3% against +16%; 2023: +4% against +20%). Costs took 0.3% a year at most, and lookbacks from 126
+  to 378 days read alike. No edge in the three: a mixed book's pay for being held. Yardsticks F4 and F5 came after.
 
 ## Overturned
 

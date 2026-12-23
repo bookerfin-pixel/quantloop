@@ -401,7 +401,9 @@ def test_the_settings_and_the_ideas_on_file_can_be_taken():
     assert conf["cash"] == "BIL" and conf["cash"] not in conf["funds"] and len(conf["funds"]) == 16
     assert conf["cost_bps_per_side"] == 5 and conf["rebalance_threshold"] == 0.05 and conf["history_start"] == "2007-06-01"
     found, problems = funds.ideas()
-    assert problems == [] and [name for name, _ in found] == ["F1", "F2", "F3"]
+    # The first three are pinned below; more may stand beside them. Until 2026-12-24 this line said "exactly
+    # these three", which would have failed any pull request that added a fund idea as CLAUDE.md invites.
+    assert problems == [] and {"F1", "F2", "F3"} <= {name for name, _ in found}
     for name, idea in found:
         weights = funds.idea_weights(idea)
         assert set(weights) <= set(conf["funds"]), name
@@ -410,6 +412,21 @@ def test_the_settings_and_the_ideas_on_file_can_be_taken():
     by = dict(found)
     assert funds.idea_weights(by["F2"]) == funds.idea_weights(by["F3"]) and by["F2"]["strategy"] == "fund_mix"
     assert by["F1"]["params"]["lookback_days"] == by["F3"]["params"]["lookback_days"] == 252
+
+
+def test_an_idea_added_beside_the_first_three_fails_nothing(tmp_path, monkeypatch):
+    """What CLAUDE.md invites the agent to do: one more file under configs/funds/. The test above has to hold
+    with it there. As first written it did not, and the gate would have closed the pull request."""
+    there = tmp_path / "funds"
+    there.mkdir()
+    for path in funds.ideas_dir().glob("*.yaml"):
+        (there / path.name).write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
+    (there / "F99.yaml").write_text("idea: F99\ntitle: one more\nstrategy: fund_mix\nparams: {weights: {SPY: 0.5, TLT: 0.5}}\n",
+                                    encoding="utf-8")
+    monkeypatch.setattr(funds, "ideas_dir", lambda: there)
+    found, problems = funds.ideas()
+    assert problems == [] and "F99" in [name for name, _ in found]
+    test_the_settings_and_the_ideas_on_file_can_be_taken()
 
 
 def test_an_ideas_signature_changes_with_its_params_and_its_rule():

@@ -868,3 +868,23 @@ the machinery, not edge.
   part of the machinery, and a part fetched new every day changes with no
   commit to show for it; and a failure the agent can only mention in passing
   needs a line that a machine writes.
+
+- Calibration of the loop itself, 2026-12-24: the funds lane read its source
+  at the first try, and its own test would have shut the agent out of it. The
+  lane (2026-12-23) was written and tested on made up prices, because the
+  maintainer has no key to ask the source with. Its first run, started by
+  hand once Fin had stored the key, read all 17 funds, 4,923 days each from
+  2007-06-01, in under a minute, with nothing under Not read; its figures
+  hold together (F1's costs of 0.28% a year are its 92 fills a year, each
+  about a sixteenth of the account, at 5 bps). The fault was elsewhere. The test of
+  the ideas on file said they were exactly F1, F2 and F3, while CLAUDE.md
+  invited the agent to add the next one, and the gate runs every test: the
+  agent's first fund idea would have been closed by a test it may not change.
+  It was found within the hour of the push, while two yardsticks were being
+  added (F4, the S&P 500 fund bought and held; F5, 60% of it with 40%
+  Treasuries), before the agent had tried. The test now pins the first three
+  and lets others stand beside them, and a second test adds a file to the
+  ideas on file and runs the first (tests/gate/test_funds.py). The daily
+  reading list now names the lane's page, which it had left out. Lesson:
+  when the run sheet invites the agent to do a thing, do that thing once
+  through the gate's own checks before the sheet ships.
