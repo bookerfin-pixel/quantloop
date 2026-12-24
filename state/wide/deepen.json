@@ -1139,6 +1139,11 @@
   "result": "added 245 days; closes differ by 0.07% at the median and 0.23% at the ninth decile over 31 days",
   "want_from": 1633651200
  },
+ "REPPO": {
+  "at": 1798094527,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640390400
+ },
  "REQ": {
   "at": 1794726597,
   "result": "added 1105 days; closes differ by 0.61% at the median and 1.49% at the ninth decile over 31 days",
@@ -1353,6 +1358,11 @@
   "at": 1791507774,
   "result": "no candles",
   "want_from": 1633824000
+ },
+ "TOSHI": {
+  "at": 1798094527,
+  "result": "added 29 days; closes differ by 0.39% at the median and 1.30% at the ninth decile over 31 days",
+  "want_from": 1640390400
  },
  "TRAC": {
   "at": 1791940519,
