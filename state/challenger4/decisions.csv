@@ -17199,3 +17199,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1798099850,challenger4,DOGE,0.050267,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.98 not below -2.0,0.448
 1798099850,challenger4,DOT,0.56405,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.35 not below -2.0,0.886
 1798099850,challenger4,LTC,42.475,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.04 not below -2.0,1.177
+1798103451,challenger4,BTC,48062.65,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.01
+1798103451,challenger4,ETH,1566.735,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.22 not below -2.0,0.734
+1798103451,challenger4,SOL,60.39,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.37 not below -2.0,1.656
+1798103451,challenger4,ADA,0.130982,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.60 not below -2.0,3.283
+1798103451,challenger4,AVAX,5.9295,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.59 not below -2.0,2.53
+1798103451,challenger4,LINK,7.860715,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.77 not below -2.0,2.856
+1798103451,challenger4,XRP,0.791285,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.29 not below -2.0,0.063
+1798103451,challenger4,DOGE,0.050442,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.98 not below -2.0,0.01
+1798103451,challenger4,DOT,0.56685,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.47 not below -2.0,2.646
+1798103451,challenger4,LTC,42.455,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.04 not below -2.0,1.178
