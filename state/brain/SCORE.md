@@ -1,6 +1,6 @@
 # The brain's score
 
-Read on 2026-12-24T06:15Z. The agent's calls in brain/calls.csv, each graded on its day by the bot's own closes or the markers row (bot/brain.py says how). 18 on file: 1 graded, 17 waiting for their day, 0 that could not be graded (a marker not measured on its day).
+Read on 2026-12-24T13:59Z. The agent's calls in brain/calls.csv, each graded on its day by the bot's own closes or the markers row (bot/brain.py says how). 18 on file: 1 graded, 17 waiting for their day, 0 that could not be graded (a marker not measured on its day).
 
 Brier score, lower is better: the calls 0.360; a coin (50% on everything) 0.250; "nothing changes" (what was true when the call was made stays true, at 75%) 0.562.
 
