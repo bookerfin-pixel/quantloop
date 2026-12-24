@@ -15,3 +15,5 @@ C13,2026-12-22,BTC,below,44000,2027-01-05,0.4,BTC is near 45k after slipping on 
 C14,2026-12-22,m7,turn,,2027-01-22,0.45,m7 is Nvidia's perpetual against 30 days before and reads +10 percent which is a turn; a month out it can fall back below the turn band or hold so it is near a coin flip
 C15,2026-12-23,BTC,above,48000,2026-12-30,0.3,BTC jumped toward 48k on Anthropic post-quantum news while ETF outflows and fear persist; a week on a close above 48k needs the spike to hold in a downtrend
 C16,2026-12-23,ETH,above,1500,2027-01-23,0.7,ETH is near 1600 to 1650 and Bitmine says it is done buying; a month out a close still above 1500 is likely but a downtrend could break it
+C17,2026-12-24,BTC,below,45000,2027-01-24,0.4,BTC is near 47k after the Anthropic quantum bounce faded; a month out a close under 45k needs a 4 percent fall in a fear-extreme downtrend with hedges stacked down to 35k so it is a bit under a coin flip
+C18,2026-12-24,m4,lower,,2027-01-22,0.6,m4 is stablecoin supply change over 30 days (-1.0% now); the shrinking is easing and a stall or a small rise in January would flip it to neither
