@@ -2,121 +2,121 @@
  "failed": [],
  "funds": {
   "BIL": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "cash: Treasury bills",
    "no_bar": 0
   },
   "DBC": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "A basket of commodities",
    "no_bar": 0
   },
   "EEM": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "Emerging markets",
    "no_bar": 0
   },
   "EFA": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "Developed markets outside North America",
    "no_bar": 0
   },
   "GLD": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "Gold",
    "no_bar": 0
   },
   "HYG": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US company bonds, high yield",
    "no_bar": 0
   },
   "IEF": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US Treasuries, 7 to 10 years",
    "no_bar": 0
   },
   "IWM": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US small companies (Russell 2000)",
    "no_bar": 0
   },
   "LQD": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US company bonds, investment grade",
    "no_bar": 0
   },
   "QQQ": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US technology heavy (Nasdaq 100)",
    "no_bar": 0
   },
   "SLV": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "Silver",
    "no_bar": 0
   },
   "SPY": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US large companies (S&P 500)",
    "no_bar": 0
   },
   "TIP": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US Treasuries linked to inflation",
    "no_bar": 0
   },
   "TLT": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US Treasuries, 20 years and longer",
    "no_bar": 0
   },
   "USO": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "Crude oil",
    "no_bar": 0
   },
   "UUP": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "The US dollar against other currencies",
    "no_bar": 0
   },
   "VNQ": {
-   "days": 4923,
+   "days": 4924,
    "first": "2007-06-01",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "name": "US listed property",
    "no_bar": 0
   }
@@ -128,10 +128,10 @@
   "F4",
   "F5"
  ],
- "newest_bar": "2026-12-23",
+ "newest_bar": "2026-12-24",
  "ok": true,
- "ran": 1798102786,
- "ran_utc": "2026-12-24T08:59Z",
+ "ran": 1798189940,
+ "ran_utc": "2026-12-25T09:12Z",
  "source": "tiingo",
  "version": 1
 }
