@@ -1,2 +1,3 @@
 id,made,by,subject,test,level,p,outcome,brier,stay_p,stay_brier
 C1,2026-12-15,2026-12-22,BTC,below,46000,0.6,0,0.36,0.75,0.5625
+C4,2026-12-17,2026-12-24,BTC,above,43000,0.45,1,0.3025,0.75,0.0625
