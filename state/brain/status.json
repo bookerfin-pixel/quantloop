@@ -7,11 +7,11 @@
   "revised": 0
  },
  "headlines": {
-  "coindesk": 5,
+  "coindesk": 3,
   "cointelegraph": 3,
-  "decrypt": 0,
+  "decrypt": 3,
   "fed": 0,
-  "theblock": 0
+  "theblock": 2
  },
  "markers": {
   "newest_close": "2026-12-24",
@@ -21,8 +21,8 @@
  "perps": {
   "read": 9
  },
- "ran": 1798207026,
- "ran_utc": "2026-12-25T13:57Z",
+ "ran": 1798239622,
+ "ran_utc": "2026-12-25T23:00Z",
  "red": false,
  "score": {
   "brier": 0.33125000000000004,
