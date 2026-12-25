@@ -1,10 +1,10 @@
 {
  "coinbase": {
-  "coins": 1,
-  "days_added": 29,
+  "coins": 0,
+  "days_added": 0,
   "failed": [],
   "mismatch": [],
-  "not_listed": 1
+  "not_listed": 2
  },
  "funding": {
   "days_added": 95,
@@ -12,16 +12,14 @@
   "symbols": 95
  },
  "kraken": {
-  "days_added": 1243,
+  "days_added": 329,
   "failed": [],
-  "joined_today": [
-   "REPPO",
-   "TOSHI"
-  ],
+  "joined_today": [],
   "listed": 329,
   "on_the_list": 330,
   "pairs_read": 329,
   "pegged_skipped": [
+   "APXUSD",
    "AUSD",
    "CASH",
    "FIDD",
@@ -36,7 +34,7 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 142,
+  "qualified_today": 173,
   "quoted": 639,
   "quotes_failed": "",
   "quotes_written": 328,
@@ -58,7 +56,7 @@
    "ok": true
   }
  },
- "ran": 1798094527,
- "ran_utc": "2026-12-24 06:42Z",
+ "ran": 1798181804,
+ "ran_utc": "2026-12-25 06:56Z",
  "settings_not_used": []
 }

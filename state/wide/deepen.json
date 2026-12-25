@@ -579,6 +579,11 @@
   "result": "not used: only 0 days in common",
   "want_from": 1633737600
  },
+ "GEN": {
+  "at": 1798181804,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640476800
+ },
  "GENIUS": {
   "at": 1797745103,
   "result": "not listed",
@@ -1140,9 +1145,9 @@
   "want_from": 1633651200
  },
  "REPPO": {
-  "at": 1798094527,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640390400
+  "at": 1798181804,
+  "result": "not listed",
+  "want_from": 1640476800
  },
  "REQ": {
   "at": 1794726597,
