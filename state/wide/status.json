@@ -1,23 +1,26 @@
 {
  "coinbase": {
-  "coins": 0,
-  "days_added": 0,
+  "coins": 1,
+  "days_added": 1105,
   "failed": [],
   "mismatch": [],
   "not_listed": 2
  },
  "funding": {
-  "days_added": 95,
+  "days_added": 469,
   "failed": [],
-  "symbols": 95
+  "symbols": 96
  },
  "kraken": {
-  "days_added": 329,
+  "days_added": 1157,
   "failed": [],
-  "joined_today": [],
-  "listed": 329,
-  "on_the_list": 330,
-  "pairs_read": 329,
+  "joined_today": [
+   "SUPER",
+   "LAPTOP"
+  ],
+  "listed": 331,
+  "on_the_list": 332,
+  "pairs_read": 331,
   "pegged_skipped": [
    "APXUSD",
    "AUSD",
@@ -34,10 +37,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 173,
+  "qualified_today": 151,
   "quoted": 639,
   "quotes_failed": "",
-  "quotes_written": 328,
+  "quotes_written": 330,
   "unquoted": [
    "TRU"
   ],
@@ -56,7 +59,7 @@
    "ok": true
   }
  },
- "ran": 1798181804,
- "ran_utc": "2026-12-25 06:56Z",
+ "ran": 1798267091,
+ "ran_utc": "2026-12-26 06:38Z",
  "settings_not_used": []
 }

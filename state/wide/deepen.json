@@ -580,9 +580,9 @@
   "want_from": 1633737600
  },
  "GEN": {
-  "at": 1798181804,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640476800
+  "at": 1798267091,
+  "result": "not listed",
+  "want_from": 1640563200
  },
  "GENIUS": {
   "at": 1797745103,
@@ -748,6 +748,11 @@
   "at": 1791767043,
   "result": "no candles",
   "want_from": 1634083200
+ },
+ "LAPTOP": {
+  "at": 1798267091,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640563200
  },
  "LCX": {
   "at": 1791378076,
@@ -1308,6 +1313,11 @@
   "at": 1791378076,
   "result": "added 518 days; closes differ by 0.06% at the median and 0.15% at the ninth decile over 31 days",
   "want_from": 1633651200
+ },
+ "SUPER": {
+  "at": 1798267091,
+  "result": "added 1105 days; closes differ by 0.14% at the median and 0.42% at the ninth decile over 31 days",
+  "want_from": 1640563200
  },
  "SUSHI": {
   "at": 1796969355,
