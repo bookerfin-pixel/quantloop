@@ -1,6 +1,6 @@
 # The brain's sensors
 
-Read on 2026-12-26T13:16Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-26T21:57Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
 Markers for 2026-12-25 (written 2026-12-26T06:01Z): 4 of 6 measured point lower, 0 to a turn.
 
@@ -15,10 +15,17 @@ Markers for 2026-12-25 (written 2026-12-26T06:01Z): 4 of 6 measured point lower,
 | 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | -6.3% ($140) | lower |
 | 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 15; BTC funding over 7 days +0.2%; BTC over 7 days +9.1% | neither |
 
-## Headlines first seen in the last 24 hours (22)
+## Headlines first seen in the last 24 hours (21)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-26 21:23 theblock: UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports
+- 2026-12-26 19:09 theblock: North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ
+- 2026-12-26 18:12 theblock: Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data
+- 2026-12-26 18:00 cointelegraph: US crypto regulation: The year in review and what’s at stake in 2027
+- 2026-12-26 17:30 coindesk: Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds
+- 2026-12-26 17:01 decrypt: The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+- 2026-12-26 15:01 decrypt: Every AI Tool You Need in 2027
 - 2026-12-26 12:30 coindesk: AI models built to catch bitcoin criminals look far better on paper than they are
 - 2026-12-26 12:00 cointelegraph: EU’s MiCA crypto register shows cracks 2 years after rollout
 - 2026-12-26 02:00 coindesk: Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.
@@ -33,13 +40,5 @@ Other people's words, kept as data with their links in state/brain/headlines/: n
 - 2026-12-25 15:00 coindesk: It’s time to update the store-of-value definition in the age of AI and hacking
 - 2026-12-25 14:24 coindesk: Coinbase exploited for more than $80 million through deposit-processing bug
 - 2026-12-25 14:01 decrypt: The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder
-- 2026-12-25 13:31 cointelegraph: Coinbase confirms exploit on Christmas, says user funds safe
-- 2026-12-25 13:00 coindesk: The SEC is breaking down the barriers between Wall Street and crypto
-- 2026-12-25 12:30 coindesk: Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients
-- 2026-12-25 11:30 coindesk: Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target
-- 2026-12-25 09:42 cointelegraph: Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
-- 2026-12-25 09:37 coindesk: Cardano asks ADA voters to update its constitution ahead of a major upgrade
-- 2026-12-25 08:44 cointelegraph: Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows
-- 2026-12-25 06:45 coindesk: China moves to ban building, selling and even storing bitcoin mining machines
 
 Score: 2 graded calls, Brier 0.331 against a coin's 0.250 and "nothing changes" 0.312 (state/brain/SCORE.md).
