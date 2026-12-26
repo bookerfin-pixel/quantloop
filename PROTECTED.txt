@@ -38,6 +38,7 @@ bot/wide.py
 bot/binance.py
 bot/widebench.py
 bot/nursery.py
+bot/regimes.py
 bot/brain.py
 bot/funds.py
 configs/funds.yaml

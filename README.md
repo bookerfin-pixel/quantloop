@@ -52,6 +52,10 @@ construction.
    cash) keeps running as a shadow for 60 days; if it beats the new
    champion the promotion is reverted. Four tests run at once, about 18
    verdicts a year.
+   The agent also runs small experiments
+   (`hypotheses/experiments.csv`): its guess is merged before the
+   result can be, and each family of ideas gets five looks before it
+   needs Fin to reopen it.
 5. **The synthesis**: `FINDINGS.md` is the distilled version of the ledger,
    kept by the agent: what is confirmed, what one verdict suggests, what was
    killed and why, how well the cost arithmetic predicted reality, what

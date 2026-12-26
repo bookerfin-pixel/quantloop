@@ -888,3 +888,24 @@ the machinery, not edge.
   reading list now names the lane's page, which it had left out. Lesson:
   when the run sheet invites the agent to do a thing, do that thing once
   through the gate's own checks before the sheet ships.
+
+- What kind of market each idea lives in, 2026-12-26 (bot/regimes.py, new). Every idea on file replayed over about
+  1,900 days, cut into every 60 day window and sorted by what the basket did in it: fell 10% or more, rose 10% or
+  more, or neither (19, 17 and 22 separate windows). Average skill in falling, flat and rising windows: H0 -6.0%,
+  -10.2%, -7.3%; H1 -7.9%, -2.1%, -8.4%; H6 -5.0%, -0.7%, -3.7%; H2 -0.4%, -2.8%, +7.4%; H4 +2.1%, -2.4%, +9.7%;
+  H5 +1.3%, -0.5%, +4.4%; H7 +2.7%, +1.1%, +1.1%. So H0, H1 and H6 were ahead in no kind of market and H2 in one
+  only: under the rule that begins today none of the four would have been given a slot. H4 and H5 would have, and
+  were killed all the same, so passing says little. What it can do is say no. In sample, all of it, and the history
+  includes the weeks those tests ran live. Skill here is the window's net return less the basket at the idea's
+  average exposure over the whole run, so it is not the figure promote.py rules on.
+  The rule was then tried on 300 twins of each book, their skill after costs set to a known figure spread evenly
+  over the hours held (so an edge that is only there in one market is not in this). Refused, for being ahead in one
+  kind of market or none: with no edge at all 49% of them, with a yearly skill Sharpe ratio of 0.5 16%,
+  of 1 2%, of 2 0%. So it seldom turns away a real edge of a useful size, and about half of luck walks
+  through it: a weak filter that is cheap to keep and must not be read as praise. Whether the skill of the whole
+  run is above nothing says nearly the same.
+- Why the experiments file, 2026-12-26. All four counted forecasts were too high and each finding said so, but
+  nothing made the next idea answer to the last failure, and from 1 to 25 December no note reports a bench reading
+  taken for a new idea. The plan merges at least one run before its result, which proves the guess was filed first and
+  not that nobody peeked; a family gets five plans, because each further look at one history is another chance to be fooled by it. The five and the list
+  of families are judgement and not measured: Fin can change both in gate/check_experiments.py.

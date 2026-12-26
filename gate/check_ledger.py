@@ -32,7 +32,7 @@ NURSERY_GLOB = "configs/nursery/*.yaml"
 IN_USE = ["configs/champion.yaml", CHALLENGER_GLOB]       # the configs whose strategies run in an account
 STRATEGY_PATH = "bot/strategy.py"
 REQUIRED_FIELDS = ["Date", "Hypothesis", "Change", "Why it should work",
-                   "Expected gross bps per round trip", "Kill criteria", "Backtest", "Bench", "Status"]
+                   "Expected gross bps per round trip", "Kill criteria", "Learned from", "Backtest", "Bench", "Regimes", "Status"]
 FIELDS = REQUIRED_FIELDS + ["Differs from running tests"]       # every field the format names (LEDGER_FORMAT.md)
 ENTRY_RE = re.compile(r"^## (H\d+)\b", re.M)
 FINDINGS = "FINDINGS.md"
@@ -81,6 +81,14 @@ def bench_line(text: str) -> bool:
     own = "twins" in text and "in sample" in text.lower()
     why_not = re.match(r"`?not taken\b:?`?\W*(.*)", text, re.I | re.S)
     return own or bool(why_not and len(why_not.group(1).strip()) >= 3)
+
+
+def regimes_line(text: str) -> bool:
+    """Is this the line bot/regimes.py printed, or `not taken:` and a reason?"""
+    text = " ".join(text.split())
+    why_not = re.match(r"`?not taken\b:?`?\W*(.*)", text, re.I | re.S)
+    return ("falling" in text and "rising" in text and "in sample" in text.lower()) or bool(
+        why_not and len(why_not.group(1).strip()) >= 3)
 
 
 def strategy_codes(text: str) -> dict[str, str]:
@@ -221,6 +229,15 @@ def main(argv: list[str] | None = None) -> int:
             problems.append(f"ledger entry {new_ids[0]}: the '- Bench:' line must carry the line the bench printed "
                             f"(the one that begins `Bench:` and ends `In sample.`), or begin `not taken:` and say in a "
                             f"few words why the reading could not be taken")
+        regimes = said(body, "Regimes")
+        if regimes is not None and len(regimes) >= 3 and not regimes_line(regimes):
+            problems.append(f"ledger entry {new_ids[0]}: the '- Regimes:' line must carry the line `python -m "
+                            f"bot.regimes` printed (it begins `Regimes:` and ends `In sample.`), or begin `not taken:` "
+                            f"and say why")
+        learned = said(body, "Learned from")
+        if learned is not None and len(learned) >= 3 and not re.search(r"\b(?:H|E|P)\d+\b|^`?new\b:?`?.{20}", learned, re.I | re.S):
+            problems.append(f"ledger entry {new_ids[0]}: the '- Learned from:' line must name the results it builds on "
+                            f"by id (H1, E4, P1) and say what this idea does differently, or begin `new:` and say what it rests on")
         st = re.search(r"^- Status:[ \t]*(\w+)", body, re.M)
         if st and st.group(1) != "testing":
             problems.append(f"new ledger entry must have 'Status: testing', found {st.group(1)!r}")

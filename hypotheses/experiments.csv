@@ -1,0 +1,2 @@
+id,kind,day,family,call,words,changes
+E1,plan,2026-12-26,regime,0.20,"H4 and H5 are ahead in falling and rising 60 day windows and behind in flat ones (basket move under 10%). Can a flat window be seen coming? Measure on state/history: of the 60 day windows that follow a flat one, end to end, the share that are flat too, on every start day. It holds if that share is 15 points or more above the share of all windows that are flat, and stays above it on each half of the years",

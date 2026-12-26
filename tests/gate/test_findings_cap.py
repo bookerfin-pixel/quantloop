@@ -75,7 +75,7 @@ def test_findings_over_the_cap_blocks_nothing_that_does_not_lengthen_it(tmp_path
 def test_a_proposal_that_lengthens_findings_past_the_cap_fails_with_its_other_problems(tmp_path):
     entry = ("## H2: a new one\n\n- Date: 2026-11-04\n- Hypothesis: something.\n- Change: configs/challenger1.yaml runs it.\n"
              "- Why it should work: a reason.\n- Expected gross bps per round trip: 120\n- Kill criteria: the rule.\n"
-             "- Backtest: the metrics.\n- Bench: not taken: no time\n- Status: testing\n\n")
+             "- Learned from: H1, which lost\n- Backtest: the metrics.\n- Bench: not taken: no time\n- Regimes: not taken: no time\n- Status: testing\n\n")
     files = {"LEDGER.md": "# Ledger\n\n" + entry + "## Results\n", "configs/challenger1.yaml": "hypothesis: H2\nstrategy: b\nparams: {}\n"}
     good = gate_on(tmp_path / "a", "x", "x" * 10, files)
     assert good.returncode == 0 and "ledger check passed: new entry H2" in good.stdout, good.stdout + good.stderr

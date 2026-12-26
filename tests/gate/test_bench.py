@@ -3092,12 +3092,13 @@ def test_nothing_else_in_bot_reads_the_bench():
     many coins, and bot/nursery.py, which replays every idea from the day it was first seen, are benches
     too and borrow the bench's replay and arithmetic (twins' worth, the chance, the t), so they may import
     it; they still may not spell out the folder the readings are saved in, and nothing the hourly loop
-    runs may import either (tests/gate/test_widebench.py, tests/gate/test_nursery.py)."""
+    runs may import either (tests/gate/test_widebench.py, tests/gate/test_nursery.py). A third from
+    2026-12-26, on the same terms: bot/regimes.py, which sorts a replay by market (tests/gate/test_learning.py)."""
     modules = sorted(p for p in (REPO / "bot").glob("*.py") if p.name != "bench.py")
     assert {"strategy.py", "run.py", "promote.py", "report.py", "slot.py", "backtest.py", "wide.py"} <= {p.name for p in modules}
     for path in modules:
         found = names_the_bench(path.read_text(encoding="utf-8"))
-        if path.name in ("widebench.py", "nursery.py"):
+        if path.name in ("widebench.py", "nursery.py", "regimes.py"):
             found = [f for f in found if not f.endswith("an import of bench")]
         assert found == [], path.name
     for leaning in ("from . import bench", "from .bench import saved", "import bot.bench as b", "from bot import config, bench",
@@ -3249,8 +3250,10 @@ ENTRY = f"""## H2: a new one
 - Why it should work: a reason, with the cost arithmetic.
 - Expected gross bps per round trip: 120, from the size of the move.
 - Kill criteria: the standard rule.
+- Learned from: H1, which paid too much in costs; this one trades less.
 - Backtest: total return and the rest.
 - Bench: {BENCH_LINE} Not much.
+- Regimes: not taken: no time
 - Status: testing
 
 """

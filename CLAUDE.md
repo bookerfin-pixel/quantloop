@@ -453,6 +453,23 @@ about that family, and the calibration line comparing the realised gross bps
 per round trip with the expected number). This is allowed in the same PR as
 anything else below.
 
+A verdict teaches more when its likely cause is looked for. In the FINDINGS
+line for a killed or unproven test, say which of these the record best
+supports, with the figure that shows it. "Cannot tell" is a proper answer,
+and on a few trades in one window it is usually the right one; a tidy story
+with no figure under it is worse than none.
+- signal: the entries were no better than random times (skill below nothing
+  with costs left out, or the bench's twins did as well);
+- costs: it made money before costs and lost it after;
+- market: it did what its Regimes line said it would do in the kind of
+  market the window was. Always give the Market line, but a fall that the
+  entry never said would hurt the idea is context and not an explanation;
+- exits: its entries gained and gave it back, read from its trades;
+- machinery: the halt, the cap, the sizing or a bug decided the result.
+End with a line beginning `So next:`, what a later idea or experiment should
+do differently, or `So next: nothing yet`, and what would settle it. Do not
+swing to the opposite of whatever just lost: one verdict is one data point.
+
 FINDINGS.md is read whole every day, so it is kept under 30,000 characters:
 the gate fails a pull request that leaves it longer than that and longer
 than it was (`wc -m FINDINGS.md` before you commit). When an addition would
@@ -480,7 +497,11 @@ fills by day 60, skill t at day 120, the backtest's drawdown) beside what
 its result, or the summary so far, shows, and say which way you were off
 and by how much. Write it all as `## Weekly review` in that day's note,
 below any lines for Fin at its top, a line an item; a week with nothing of
-yours to review says so in one line. A forecast that is off the same way week after week is a
+yours to review says so in one line. In the first weekly review after 2027-02-24, review the
+rules of 2026-12-26 as well (experiments, Learned from, Regimes, `So
+next:`): what each caught, what each stopped that you would have tried, how
+many questions came from a failure, and which rule you were writing for and
+not learning from. Say which to drop. A forecast that is off the same way week after week is a
 habit to fix in how you write entries, and goes in FINDINGS under
 Calibration. (An idea from phil, another agent's repo, whose agent grades
 its own past calls.)
@@ -528,6 +549,55 @@ If every slot is busy (a test running in each):
 - Otherwise write `notes/YYYY-MM-DD.md` (a few lines: what you looked at,
   what you saw, anything to add to the backlog) and update the backlog if
   you have a real idea. Commit. Keep this run short.
+
+Experiments (Fin, 2026-12-26), on any run, whatever the slots hold. From 1
+to 25 December nearly every note said that no idea was worth a slot, two
+then three slots stood empty and you read no idea on the bench (on six of
+those days your shell was refusing commands; on the others it was not). Not
+spending a slot on a poor idea is right. But a slot is for proving an idea,
+and an experiment is how you find one. `hypotheses/experiments.csv` is the
+record, a line at the end for each, never a line changed:
+`id,kind,day,family,call,words,changes` (quote any text with a comma in it).
+- An open plan is finished first. Run the oldest plan with no result (a
+  scratch script is fine; delete it before you commit) and add its `result`
+  line: the same id and family, `call` one of held, failed or unclear,
+  `words` with the numbers that came out, and `changes` with what you now
+  believe more or less, or that it changes nothing and why. A plan that
+  turns out not to be answerable is `unclear`, with the reason.
+- A `plan` line is a question: the next E number, a family from the list in
+  gate/check_experiments.py, `call` the chance you give it of holding, and
+  `words` with the question, how it will be measured and the number that
+  will decide it. `changes` stays empty. Good ones follow from a failure, a
+  `So next:` line or something odd in the record; a new thought with a
+  mechanism behind it is as welcome. Curiosity is the point.
+- There is no quota. Plan one when there is a question whose answer would
+  change what you do, and none when there is not: a question made up to fill
+  a day spends a look and teaches nothing. But if a slot is free and the
+  file has had no new line for 7 days, begin the note with `NO EXPERIMENT:`
+  and say what is in the way, because Fin wants to hear of a stall.
+- Write the guess before you look. The gate takes a result only for a plan
+  that was already on main, so guess and answer are at least a run apart. It
+  cannot see whether you peeked. If you did, say so in `words`; an honest
+  spoiled experiment is worth more than a clean looking one.
+- A family gets 5 plans. Each further look at the same history is one more
+  chance to be fooled by it: of 5 ideas with nothing in them, one or more
+  looks better than nine in ten of its twins 41% of the time, and of 25,
+  93%. Looking until something works is curve fitting with extra steps. The
+  gate prints what a family has left. When one runs out, say in the note
+  what its five taught and whether it deserves more; Fin can reopen it.
+  Trying many settings is a look at history too, on the bench or anywhere
+  else: it needs a plan that says beforehand how all of them will be read,
+  never only the best.
+- What an experiment shows is in sample. One that held earns the idea a
+  place in the backlog, then the nursery or a slot by the rules above. It is
+  never evidence in a ledger entry that the idea works.
+- A failed experiment is a good day's work and is written as plainly as one
+  that held. In the weekly review set the `call`s beside how many held: the
+  aim is chances that come true about as often as they say, not many held.
+- On a run that proposes a slot test, leave experiments for the next run:
+  the two do not fit in two hours. If the gate's sixth check refuses your
+  line and you cannot mend it, take the line out, so that the rest of the
+  pull request is not lost with it.
 
 An idea can go on paper in the nursery without a slot, on any run: add
 `configs/nursery/H<n>.yaml` (the next H number; `hypothesis`, `strategy` and
@@ -649,6 +719,31 @@ If a slot is free:
   of its twins). Put it in the backlog with its reading instead. Never run
   the bench with `--save`: that writes state/, and the gate refuses a pull
   request that changes state/.
+- Ask which markets the idea lives in, once its bench reading is good
+  enough for a slot: `python -m bot.regimes --config
+  configs/challenger<k>.yaml`, with the same `timeout` of 1800000. It sorts
+  every 60 day window of the five years by whether the basket fell 10% or
+  more, rose 10% or more, or did neither, and gives the idea's skill in
+  each. Paste its last line into the entry's Regimes line and say which kind
+  of market you expect to hurt the idea: its verdict will be read against
+  that. An idea whose line says `ONE MARKET ONLY`, or that it is ahead in no
+  kind, does not go in a slot, not even under the idle slot rule: Fin's
+  first bot worked in one kind of market, and that market never came. One
+  that lives in a single market is not worthless, it is a specialist. Put it
+  in the nursery, with its kind of market in the backlog line, because Fin
+  wants a layer one day that picks a strategy by the market, and that layer
+  will need specialists with a record. If the line could not be taken, or
+  says there are too few kinds of market to judge, that neither helps nor
+  bars the idea. Passing is no recommendation: about half of books with no
+  skill at all pass (MACHINERY, 2026-12-26). Do not shape an idea until it
+  passes; that is fitting it to three numbers instead of one.
+- Fill in Learned from before the rest of the entry: the results the idea
+  builds on by id, what went wrong in each and what is different here. If
+  nothing on file bears on it, begin the line `new:` and say what it rests
+  on instead; a truly new idea is welcome and needs no family tree. Beside
+  the expected gross bps, say what your last forecasts missed by (FINDINGS,
+  Calibration: every counted one so far was too high). Give the arithmetic's
+  own figure and do not shade it to look modest or to clear the 60.
 - When a proposal merges, the bench job takes its whole reading within a few
   hours. On any run on which `state/bench/README.md` holds the whole reading
   of a test in a slot and FINDINGS has no line yet on that test's whole
@@ -755,6 +850,8 @@ If a slot is free:
     python gate/check_ledger.py --base origin/main --head HEAD
     python gate/check_protected.py --base origin/main --head HEAD
     python gate/check_calls.py --base origin/main --head HEAD
+    python gate/check_experiments.py --base origin/main --head HEAD
+    python -m bot.regimes --config configs/challenger<k>.yaml
 
 You have file editing and the read only git and gh commands. You cannot push;
 the workflow does that after you finish.
