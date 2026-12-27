@@ -49,6 +49,11 @@
   "result": "added 393 days; closes differ by 0.30% at the median and 0.90% at the ninth decile over 31 days",
   "want_from": 1633651200
  },
+ "AEVO": {
+  "at": 1798353117,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640649600
+ },
  "AI": {
   "at": 1791680427,
   "result": "added 0 days; closes differ by 0.26% at the median and 0.74% at the ninth decile over 31 days",
@@ -750,9 +755,9 @@
   "want_from": 1634083200
  },
  "LAPTOP": {
-  "at": 1798267091,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640563200
+  "at": 1798353117,
+  "result": "not listed",
+  "want_from": 1640649600
  },
  "LCX": {
   "at": 1791378076,
@@ -1193,6 +1198,11 @@
   "at": 1791680427,
   "result": "no candles",
   "want_from": 1633996800
+ },
+ "SAHARA": {
+  "at": 1798353117,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640649600
  },
  "SAND": {
   "at": 1791378076,
@@ -1648,6 +1658,11 @@
   "at": 1791680427,
   "result": "added 26 days; closes differ by 0.21% at the median and 0.69% at the ninth decile over 31 days",
   "want_from": 1633996800
+ },
+ "ZORA": {
+  "at": 1798353117,
+  "result": "added 0 days; closes differ by 0.24% at the median and 0.43% at the ninth decile over 30 days",
+  "want_from": 1640649600
  },
  "ZRO": {
   "at": 1791378076,

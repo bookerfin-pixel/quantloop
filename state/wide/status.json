@@ -1,26 +1,27 @@
 {
  "coinbase": {
   "coins": 1,
-  "days_added": 1105,
+  "days_added": 0,
   "failed": [],
   "mismatch": [],
-  "not_listed": 2
+  "not_listed": 3
  },
  "funding": {
-  "days_added": 469,
+  "days_added": 96,
   "failed": [],
   "symbols": 96
  },
  "kraken": {
-  "days_added": 1157,
+  "days_added": 2213,
   "failed": [],
   "joined_today": [
-   "SUPER",
-   "LAPTOP"
+   "SAHARA",
+   "ZORA",
+   "AEVO"
   ],
-  "listed": 331,
-  "on_the_list": 332,
-  "pairs_read": 331,
+  "listed": 334,
+  "on_the_list": 335,
+  "pairs_read": 334,
   "pegged_skipped": [
    "APXUSD",
    "AUSD",
@@ -37,10 +38,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 151,
+  "qualified_today": 137,
   "quoted": 639,
   "quotes_failed": "",
-  "quotes_written": 330,
+  "quotes_written": 333,
   "unquoted": [
    "TRU"
   ],
@@ -59,7 +60,7 @@
    "ok": true
   }
  },
- "ran": 1798267091,
- "ran_utc": "2026-12-26 06:38Z",
+ "ran": 1798353117,
+ "ran_utc": "2026-12-27 06:31Z",
  "settings_not_used": []
 }
