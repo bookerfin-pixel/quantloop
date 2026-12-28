@@ -1,7 +1,7 @@
 {
  "coinbase": {
   "coins": 1,
-  "days_added": 0,
+  "days_added": 364,
   "failed": [],
   "mismatch": [],
   "not_listed": 3
@@ -12,18 +12,16 @@
   "symbols": 96
  },
  "kraken": {
-  "days_added": 2213,
+  "days_added": 1206,
   "failed": [],
   "joined_today": [
-   "SAHARA",
-   "ZORA",
-   "AEVO"
+   "DENT",
+   "BNKR"
   ],
-  "listed": 334,
-  "on_the_list": 335,
-  "pairs_read": 334,
+  "listed": 336,
+  "on_the_list": 337,
+  "pairs_read": 336,
   "pegged_skipped": [
-   "APXUSD",
    "AUSD",
    "CASH",
    "FIDD",
@@ -38,10 +36,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 137,
+  "qualified_today": 154,
   "quoted": 639,
   "quotes_failed": "",
-  "quotes_written": 333,
+  "quotes_written": 335,
   "unquoted": [
    "TRU"
   ],
@@ -60,7 +58,7 @@
    "ok": true
   }
  },
- "ran": 1798353117,
- "ran_utc": "2026-12-27 06:31Z",
+ "ran": 1798442578,
+ "ran_utc": "2026-12-28 07:22Z",
  "settings_not_used": []
 }

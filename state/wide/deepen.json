@@ -50,9 +50,9 @@
   "want_from": 1633651200
  },
  "AEVO": {
-  "at": 1798353117,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640649600
+  "at": 1798442578,
+  "result": "not listed",
+  "want_from": 1640736000
  },
  "AI": {
   "at": 1791680427,
@@ -264,6 +264,11 @@
   "result": "no candles",
   "want_from": 1633824000
  },
+ "BNKR": {
+  "at": 1798442578,
+  "result": "added 364 days; closes differ by 0.40% at the median and 0.70% at the ninth decile over 31 days",
+  "want_from": 1640736000
+ },
  "BONK": {
   "at": 1791378076,
   "result": "added 308 days; closes differ by 0.12% at the median and 0.26% at the ninth decile over 31 days",
@@ -408,6 +413,11 @@
   "at": 1794120080,
   "result": "added 218 days; closes differ by 0.37% at the median and 2.00% at the ninth decile over 31 days",
   "want_from": 1636416000
+ },
+ "DENT": {
+  "at": 1798442578,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640736000
  },
  "DGAI": {
   "at": 1795597672,
@@ -1200,9 +1210,9 @@
   "want_from": 1633996800
  },
  "SAHARA": {
-  "at": 1798353117,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640649600
+  "at": 1798442578,
+  "result": "not listed",
+  "want_from": 1640736000
  },
  "SAND": {
   "at": 1791378076,
