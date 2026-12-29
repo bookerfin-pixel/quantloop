@@ -24,6 +24,11 @@
   "result": "not listed",
   "want_from": 1637625600
  },
+ "ACH": {
+  "at": 1798529979,
+  "result": "added 1105 days; closes differ by 0.14% at the median and 0.45% at the ninth decile over 31 days",
+  "want_from": 1640822400
+ },
  "ACT": {
   "at": 1794208226,
   "result": "not listed",
@@ -415,9 +420,9 @@
   "want_from": 1636416000
  },
  "DENT": {
-  "at": 1798442578,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640736000
+  "at": 1798529979,
+  "result": "not listed",
+  "want_from": 1640822400
  },
  "DGAI": {
   "at": 1795597672,

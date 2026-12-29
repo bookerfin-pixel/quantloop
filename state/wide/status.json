@@ -1,10 +1,10 @@
 {
  "coinbase": {
   "coins": 1,
-  "days_added": 364,
+  "days_added": 1105,
   "failed": [],
   "mismatch": [],
-  "not_listed": 3
+  "not_listed": 1
  },
  "funding": {
   "days_added": 96,
@@ -12,16 +12,16 @@
   "symbols": 96
  },
  "kraken": {
-  "days_added": 1206,
+  "days_added": 1056,
   "failed": [],
   "joined_today": [
-   "DENT",
-   "BNKR"
+   "ACH"
   ],
-  "listed": 336,
-  "on_the_list": 337,
-  "pairs_read": 336,
+  "listed": 337,
+  "on_the_list": 338,
+  "pairs_read": 337,
   "pegged_skipped": [
+   "APXUSD",
    "AUSD",
    "CASH",
    "FIDD",
@@ -36,10 +36,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 154,
+  "qualified_today": 162,
   "quoted": 639,
   "quotes_failed": "",
-  "quotes_written": 335,
+  "quotes_written": 336,
   "unquoted": [
    "TRU"
   ],
@@ -58,7 +58,7 @@
    "ok": true
   }
  },
- "ran": 1798442578,
- "ran_utc": "2026-12-28 07:22Z",
+ "ran": 1798529979,
+ "ran_utc": "2026-12-29 07:39Z",
  "settings_not_used": []
 }
