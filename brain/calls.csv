@@ -24,3 +24,5 @@ C22,2026-12-27,BTC,above,52000,2027-01-10,0.3,BTC is near 50k after a 9 percent 
 C23,2026-12-27,m7,lower,,2027-01-27,0.55,m7 is Nvidia's perpetual against 30 days before and reads -6.3 percent; a month out it can easily drift back to flat or up so it is only a bit better than a coin flip to still read lower
 C24,2026-12-28,BTC,below,46000,2027-03-31,0.35,BTC is near 49k and the 52 week low is about 46.4k; by the end of March a close under 46k means the low has broken with a downtrend and stablecoin supply shrinking but a year long fall often bases so I give it a bit over a third
 C25,2026-12-28,m4,lower,,2027-01-28,0.6,m4 is stablecoin supply change over 30 days and reads -0.9 percent; a small shrink can flip to growth within a month but the trend has been down so a bit better than a coin flip to still read lower
+C26,2026-12-29,BTC,below,48000,2027-01-05,0.5,BTC is near 48k after the Cuba strike drop and Mt. Gox moving coins; a week out a close under 48k is a coin flip with fear still extreme
+C27,2026-12-29,ETH,above,1500,2027-02-01,0.5,ETH traded near 1540 to 1640 in early December and is weak against BTC; a month out a close above 1500 is a coin flip
