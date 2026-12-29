@@ -18309,3 +18309,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1798499451,challenger4,DOGE,0.047202,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.52 not below -2.0,0.191
 1798499451,challenger4,DOT,0.51605,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.59 not below -2.0,0.969
 1798499451,challenger4,LTC,39.715,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.05 not below -2.0,1.259
+1798503049,challenger4,BTC,48895.35,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.01
+1798503049,challenger4,ETH,1568.94,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +0.75 not below -2.0,0.51
+1798503049,challenger4,SOL,59.855,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.52 not below -2.0,0.835
+1798503049,challenger4,ADA,0.122631,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.15 not below -2.0,2.936
+1798503049,challenger4,AVAX,5.6025,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.77 not below -2.0,2.677
+1798503049,challenger4,LINK,7.531345,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.60 not below -2.0,2.144
+1798503049,challenger4,XRP,0.76853,0.25,0.25,0.2522,hold,"hold: weight change -0.002 below threshold 0.05 | stay long: ratio to BTC z -1.70 vs 720h mean (entry -2.0, exit -0.25); vol 56% -> weight 0.25",1.171
+1798503049,challenger4,DOGE,0.047271,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.48 not below -2.0,0.635
+1798503049,challenger4,DOT,0.51625,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.44 not below -2.0,2.906
+1798503049,challenger4,LTC,39.545,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.05 not below -2.0,1.264
