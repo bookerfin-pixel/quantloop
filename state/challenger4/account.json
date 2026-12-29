@@ -3,7 +3,7 @@
   "created_at": 1791912405,
   "day": "2026-12-29",
   "day_open_equity": 7707.078045501343,
-  "equity_rows": 1854,
+  "equity_rows": 1855,
   "fees_paid": 115.65126195345967,
   "fills_day": {
     "counts": {},
@@ -11,12 +11,12 @@
   },
   "halted_day": "2026-11-20",
   "initial_cash": 10000.0,
-  "last_bar": 1798578000,
-  "last_run_ts": 1798582248,
+  "last_bar": 1798581600,
+  "last_run_ts": 1798585847,
   "marks": {
     "XRP": [
-      0.750155,
-      1798582248
+      0.7499450000000001,
+      1798585847
     ]
   },
   "n_trades": 76,
