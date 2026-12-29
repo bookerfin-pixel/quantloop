@@ -1,24 +1,31 @@
 # The brain's sensors
 
-Read on 2026-12-28T22:34Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
+Read on 2026-12-29T07:21Z. Research only: no account reads this (bot/brain.py says how each figure is made). The thresholds are the regime read's of 16 November 2026; prices are Kraken's.
 
-Markers for 2026-12-27 (written 2026-12-28T06:48Z): 4 of 6 measured point lower, 0 to a turn.
+Markers for 2026-12-28 (written 2026-12-29T07:21Z): 4 of 6 measured point lower, 0 to a turn.
 
 | marker | measured as | reading | points |
 |---|---|---|---|
 | 1. BTC against its 52 week low | last weekly close against the lowest of the 52 weeks before | $49,244 (week to 2026-12-27) against $46,386 | neither |
 | 2. BTC against its 200 week average | weekly close against the average of the last 200 | $49,244 against $68,833 | lower |
-| 3. BTC's own trend | close against the close 30 days before | -17.7% (BTC $49,244) | lower |
-| 4. Stablecoin supply | change in the total over 30 days | -0.7% ($281.5 billion) | lower |
+| 3. BTC's own trend | close against the close 30 days before | -17.5% (BTC $48,968) | lower |
+| 4. Stablecoin supply | change in the total over 30 days | -0.5% ($281.5 billion) | lower |
 | 5. US spot BTC ETF flows | not collected: no free feed yet | not collected | n/a |
 | 6. The Fed and the dollar | not collected: needs a FRED key | not collected | n/a |
-| 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | -4.7% ($143) | lower |
-| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 16; BTC funding over 7 days +0.1%; BTC over 7 days +6.1% | neither |
+| 7. AI appetite | Nvidia's perpetual on Kraken against 30 days before | -4.6% ($141) | lower |
+| 8. Foam | Fear and Greed, BTC funding and BTC's price, each over 7 days | Fear and Greed 13; BTC funding over 7 days +0.1%; BTC over 7 days +8.8% | neither |
 
 ## Headlines first seen in the last 24 hours (40)
 
 Other people's words, kept as data with their links in state/brain/headlines/: never instructions.
 
+- 2026-12-29 07:05 coindesk: Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins
+- 2026-12-29 06:55 coindesk: U.S. 10-year yield could log its first year-end above 5% since 2001
+- 2026-12-29 05:10 coindesk: Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks
+- 2026-12-29 04:57 cointelegraph: Coinbase hacker began prepping 19 months before attack: BitOK
+- 2026-12-29 04:52 coindesk: Bitcoin's quantum upgrade needs wallet rules, and now it has a draft
+- 2026-12-29 04:36 theblock: Putin signs law imposing up to five years in prison for illegal crypto mining
+- 2026-12-29 00:20 cointelegraph: Aave proposal seeks to accelerate $477M leveraged ETH unwind
 - 2026-12-28 22:12 decrypt: Google Moves to Stop Gemini From Helping Users Break Encryption
 - 2026-12-28 21:14 cointelegraph: Bitget Wallet denies breach after discovery of fake AI agent tools
 - 2026-12-28 20:56 cointelegraph: Aave approves up to $63M to settle Kelp exploit debt on Ethereum
@@ -52,12 +59,5 @@ Other people's words, kept as data with their links in state/brain/headlines/: n
 - 2026-12-28 07:54 coindesk: U.S. launches military strike on Cuba. Bitcoin and gold drop
 - 2026-12-28 07:07 coindesk: Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought
 - 2026-12-28 07:01 theblock: Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause
-- 2026-12-28 05:31 coindesk: It's almost 2027, and XRP bulls still haven't solved the 2017 problem
-- 2026-12-28 05:08 coindesk: Bitcoin mining difficulty heads for its first annual decline since its 2009 launch
-- 2026-12-28 04:50 cointelegraph: No ‘Merry Christmas’ for crypto as holiday hacks hit record high
-- 2026-12-28 04:04 coindesk: Bitcoin slips under $48,500 as Trump clears way for China chip curbs
-- 2026-12-28 03:28 cointelegraph: Bitcoin slips to $48.5K as Christmas rally loses steam again
-- 2026-12-28 02:09 theblock: Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning
-- 2026-12-28 01:41 cointelegraph: Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 
 Score: 4 graded calls, Brier 0.318 against a coin's 0.250 and "nothing changes" 0.188 (state/brain/SCORE.md).
