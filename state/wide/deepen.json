@@ -194,6 +194,11 @@
   "result": "not listed",
   "want_from": 1635552000
  },
+ "AVNT": {
+  "at": 1798614900,
+  "result": "added 0 days; closes differ by 0.11% at the median and 0.28% at the ninth decile over 31 days",
+  "want_from": 1640908800
+ },
  "AXS": {
   "at": 1791680427,
   "result": "added 1105 days; closes differ by 0.09% at the median and 0.17% at the ninth decile over 31 days",
@@ -718,6 +723,11 @@
   "at": 1792213106,
   "result": "added 1105 days; closes differ by 0.18% at the median and 0.44% at the ninth decile over 31 days",
   "want_from": 1634515200
+ },
+ "JST": {
+  "at": 1798614900,
+  "result": "not listed, to be asked once more",
+  "want_from": 1640908800
  },
  "JTO": {
   "at": 1791421266,

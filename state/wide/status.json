@@ -1,7 +1,7 @@
 {
  "coinbase": {
   "coins": 1,
-  "days_added": 1105,
+  "days_added": 0,
   "failed": [],
   "mismatch": [],
   "not_listed": 1
@@ -12,14 +12,15 @@
   "symbols": 96
  },
  "kraken": {
-  "days_added": 1056,
+  "days_added": 1452,
   "failed": [],
   "joined_today": [
-   "ACH"
+   "JST",
+   "AVNT"
   ],
-  "listed": 337,
-  "on_the_list": 338,
-  "pairs_read": 337,
+  "listed": 339,
+  "on_the_list": 340,
+  "pairs_read": 339,
   "pegged_skipped": [
    "APXUSD",
    "AUSD",
@@ -36,10 +37,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 162,
-  "quoted": 639,
+  "qualified_today": 167,
+  "quoted": 638,
   "quotes_failed": "",
-  "quotes_written": 336,
+  "quotes_written": 338,
   "unquoted": [
    "TRU"
   ],
@@ -58,7 +59,7 @@
    "ok": true
   }
  },
- "ran": 1798529979,
- "ran_utc": "2026-12-29 07:39Z",
+ "ran": 1798614900,
+ "ran_utc": "2026-12-30 07:15Z",
  "settings_not_used": []
 }
