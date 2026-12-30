@@ -75,3 +75,4 @@ ts,account,pair,side,qty,price,ref_price,notional,fee,slippage_cost,reason,equit
 1796839858,challenger4,DOT,buy,2978.40884097,0.53640722,0.5361,1597.64000641,1.59764001,0.91502676,"enter long: ratio to BTC z -2.08 vs 720h mean (entry -2.0, exit -0.25); vol 144% -> weight 0.21",7661.5448352,3.73064727,5.73064727
 1796879444,challenger4,DOT,sell,2978.40884097,0.54517728,0.54545,1623.76081575,1.62376082,0.81228655,flat: ratio to BTC z -0.20 not below -0.25,7686.95691049,0.91667431,5.0
 1798477849,challenger4,XRP,buy,2529.22085261,0.75981472,0.759435,1921.73922762,1.92173923,0.96038942,"enter long: ratio to BTC z -2.03 vs 720h mean (entry -2.0, exit -0.25); vol 56% -> weight 0.25",7684.07478185,0.3291921,5.0
+1798647049,challenger4,DOGE,buy,41259.91423321,0.04637338,0.0463502,1913.36147933,1.91336148,0.95620264,"enter long: ratio to BTC z -2.09 vs 720h mean (entry -2.0, exit -0.25); vol 45% -> weight 0.25",7650.5763532,1.25134304,5.0
