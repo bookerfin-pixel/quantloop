@@ -1,6 +1,6 @@
 # The brain's score
 
-Read on 2026-12-29T20:03Z. The agent's calls in brain/calls.csv, each graded on its day by the bot's own closes or the markers row (bot/brain.py says how). 27 on file: 4 graded, 23 waiting for their day, 0 that could not be graded (a marker not measured on its day).
+Read on 2026-12-30T06:40Z. The agent's calls in brain/calls.csv, each graded on its day by the bot's own closes or the markers row (bot/brain.py says how). 28 on file: 4 graded, 24 waiting for their day, 0 that could not be graded (a marker not measured on its day).
 
 Brier score, lower is better: the calls 0.318; a coin (50% on everything) 0.250; "nothing changes" (what was true when the call was made stays true, at 75%) 0.188.
 
@@ -18,9 +18,9 @@ From brain/events.csv. The day: the close before the event to its own close; the
 | kind | events | the day, average | the week, average | size, day | size, week | up on the day |
 |---|---|---|---|---|---|---|
 | ai | 1 | +6.6% | +8.8% | 6.2 | 2.7 | 1 of 1 |
-| etf_flows | 4 | -0.6% | +7.3% | 1.2 | 2.1 | 1 of 4 |
-| hack | 11 | +1.0% | +6.8% | 2.6 | 2.0 | 6 of 11 |
-| inflation | 1 | -2.0% | n/a | 1.9 |  | 0 of 1 |
+| etf_flows | 5 | -0.9% | +7.3% | 1.2 | 2.1 | 1 of 5 |
+| hack | 12 | +0.8% | +6.8% | 2.5 | 2.0 | 6 of 12 |
+| inflation | 1 | -2.0% | +0.1% | 1.9 | 0.0 | 0 of 1 |
 | macro | 6 | +1.3% | +6.1% | 2.4 | 1.9 | 4 of 6 |
-| other | 7 | +0.0% | +8.1% | 1.2 | 2.3 | 2 of 7 |
-| regulation | 11 | +0.2% | +5.0% | 2.7 | 1.8 | 5 of 11 |
+| other | 7 | +0.0% | +6.1% | 1.2 | 1.7 | 2 of 7 |
+| regulation | 12 | -0.0% | +4.5% | 2.6 | 1.6 | 5 of 12 |
