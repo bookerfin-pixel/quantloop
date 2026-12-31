@@ -13389,3 +13389,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1798708253,challenger2,DOGE,0.04805,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,0.333
 1798708253,challenger2,DOT,0.54895,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,0.911
 1798708253,challenger2,LTC,41.51,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,2.409
+1798711867,challenger2,BTC,50859.65,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,0.01
+1798711867,challenger2,ETH,1632.255,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,0.031
+1798711867,challenger2,SOL,60.635,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,0.825
+1798711867,challenger2,ADA,0.129181,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,2.477
+1798711867,challenger2,AVAX,5.669,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,3.528
+1798711867,challenger2,LINK,7.685705,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,2.036
+1798711867,challenger2,XRP,0.75809,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,0.396
+1798711867,challenger2,DOGE,0.047929,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,0.574
+1798711867,challenger2,DOT,0.5467,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,1.829
+1798711867,challenger2,LTC,41.315,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | cash: holds nothing,1.21
