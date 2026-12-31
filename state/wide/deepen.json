@@ -489,6 +489,11 @@
   "result": "no candles",
   "want_from": 1633824000
  },
+ "ENJ": {
+  "at": 1798701555,
+  "result": "not used: only 0 days in common",
+  "want_from": 1640995200
+ },
  "ENSO": {
   "at": 1798007527,
   "result": "not listed",
@@ -725,9 +730,9 @@
   "want_from": 1634515200
  },
  "JST": {
-  "at": 1798614900,
-  "result": "not listed, to be asked once more",
-  "want_from": 1640908800
+  "at": 1798701555,
+  "result": "not listed",
+  "want_from": 1640995200
  },
  "JTO": {
   "at": 1791421266,

@@ -1,26 +1,27 @@
 {
  "coinbase": {
-  "coins": 1,
+  "coins": 0,
   "days_added": 0,
   "failed": [],
-  "mismatch": [],
+  "mismatch": [
+   "ENJ: only 0 days in common"
+  ],
   "not_listed": 1
  },
  "funding": {
-  "days_added": 96,
+  "days_added": 95,
   "failed": [],
-  "symbols": 96
+  "symbols": 95
  },
  "kraken": {
-  "days_added": 1452,
+  "days_added": 1059,
   "failed": [],
   "joined_today": [
-   "JST",
-   "AVNT"
+   "ENJ"
   ],
-  "listed": 339,
-  "on_the_list": 340,
-  "pairs_read": 339,
+  "listed": 340,
+  "on_the_list": 341,
+  "pairs_read": 340,
   "pegged_skipped": [
    "APXUSD",
    "AUSD",
@@ -37,10 +38,10 @@
    "USTABLES",
    "XLA"
   ],
-  "qualified_today": 167,
-  "quoted": 638,
+  "qualified_today": 197,
+  "quoted": 639,
   "quotes_failed": "",
-  "quotes_written": 338,
+  "quotes_written": 339,
   "unquoted": [
    "TRU"
   ],
@@ -59,7 +60,7 @@
    "ok": true
   }
  },
- "ran": 1798614900,
- "ran_utc": "2026-12-30 07:15Z",
+ "ran": 1798701555,
+ "ran_utc": "2026-12-31 07:19Z",
  "settings_not_used": []
 }
