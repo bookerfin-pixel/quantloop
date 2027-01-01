@@ -1,42 +1,44 @@
 {
  "failed": [],
  "fng": {
-  "added": 0,
+  "added": 1,
   "holes_left": 0,
-  "last": "2026-12-31",
+  "last": "2027-01-01",
   "revised": 0
  },
  "headlines": {
-  "coindesk": 4,
-  "cointelegraph": 7,
-  "decrypt": 3,
+  "coindesk": 0,
+  "cointelegraph": 1,
+  "decrypt": 0,
   "fed": 0,
-  "theblock": 8
+  "theblock": 1
  },
  "markers": {
-  "newest_close": "2026-12-30",
-  "written": []
+  "newest_close": "2026-12-31",
+  "written": [
+   "2026-12-31"
+  ]
  },
  "ok": true,
  "perps": {
   "read": 9
  },
- "ran": 1798746945,
- "ran_utc": "2026-12-31T19:55Z",
+ "ran": 1798787034,
+ "ran_utc": "2027-01-01T07:03Z",
  "red": false,
  "score": {
   "brier": 0.3525,
-  "calls": 30,
-  "events": 47,
+  "calls": 31,
+  "events": 50,
   "graded": 5,
   "stay_brier": 0.2625,
   "void": 0,
-  "waiting": 25
+  "waiting": 26
  },
  "stablecoins": {
-  "added": 0,
+  "added": 1,
   "holes_left": 0,
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "revised": 2129
  },
  "version": 1
