@@ -1119,6 +1119,11 @@
   "result": "added 0 days; closes differ by 0.33% at the median and 0.98% at the ninth decile over 31 days",
   "want_from": 1633651200
  },
+ "PROVE": {
+  "at": 1798789083,
+  "result": "added 24 days; closes differ by 0.19% at the median and 0.70% at the ninth decile over 31 days",
+  "want_from": 1641081600
+ },
  "PTB": {
   "at": 1792732825,
   "result": "not listed",
@@ -1434,6 +1439,11 @@
   "result": "added 0 days; closes differ by 0.49% at the median and 1.22% at the ninth decile over 31 days",
   "want_from": 1635206400
  },
+ "TRIA": {
+  "at": 1798789083,
+  "result": "added 0 days; closes differ by 0.37% at the median and 0.86% at the ninth decile over 31 days",
+  "want_from": 1641081600
+ },
  "TRU": {
   "at": 1795939000,
   "result": "added 1105 days; closes differ by 0.33% at the median and 1.01% at the ninth decile over 31 days",
@@ -1453,6 +1463,11 @@
   "at": 1791507774,
   "result": "not listed",
   "want_from": 1633824000
+ },
+ "TURBO": {
+  "at": 1798789083,
+  "result": "added 31 days; closes differ by 0.13% at the median and 0.52% at the ninth decile over 31 days",
+  "want_from": 1641081600
  },
  "UAI": {
   "at": 1791594078,
