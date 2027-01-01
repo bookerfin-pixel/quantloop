@@ -1,6 +1,6 @@
 # The funds lane
 
-Read on 2026-12-31T09:36Z, on daily bars to 2026-12-30. Research only: no account trades on this, no rule leans on it and nothing is promoted from here (bot/funds.py says how each figure is made). Prices are adjusted for splits and dividends, a decision taken on a close is filled at the next open, every fill pays 5 bps of what is traded, and idle cash earns the return of BIL, a Treasury bill fund. The prices themselves are not kept here: the source's terms forbid passing them on.
+Read on 2027-01-01T09:55Z, on daily bars to 2026-12-31. Research only: no account trades on this, no rule leans on it and nothing is promoted from here (bot/funds.py says how each figure is made). Prices are adjusted for splits and dividends, a decision taken on a close is filled at the next open, every fill pays 5 bps of what is traded, and idle cash earns the return of BIL, a Treasury bill fund. The prices themselves are not kept here: the source's terms forbid passing them on.
 
 ## On paper since first seen
 
@@ -8,11 +8,11 @@ Out of sample: the idea had not seen these days when it was written down. The ba
 
 | idea | what it is | first seen | days | net | basket | skill | daily skill t | fills | worst fall | holds now |
 |---|---|---|---|---|---|---|---|---|---|---|
-| F1 | slow trend on each of the sixteen funds | 2026-12-23 | 4 | -0.8% | -1.1% | +0.0% | +0.10 | 0 | -1.0% | DBC 7%, EEM 6%, EFA 6%, HYG 5%, IWM 6%, QQQ 7%, SPY 6%, USO 5%, UUP 7%, VNQ 6% |
-| F2 | constant mix: a third each in stocks, bonds and gold | 2026-12-23 | 4 | -1.1% | -1.4% | +0.3% | +1.01 | 0 | -1.4% | GLD 26%, IEF 37%, SPY 37% |
-| F3 | the same mix, each third held only while its trend is up | 2026-12-23 | 4 | -0.1% | -1.2% | +0.7% | +1.79 | 0 | -0.4% | SPY 33% |
-| F4 | yardstick: the S&P 500 fund, bought once and held | 2026-12-23 | 4 | -0.7% | -0.7% | -0.0% | -0.46 | 0 | -1.4% | SPY 100% |
-| F5 | yardstick: 60% stocks and 40% Treasuries, set back by the band | 2026-12-23 | 4 | -0.5% | -0.6% | +0.1% | +0.29 | 0 | -1.0% | IEF 39%, SPY 61% |
+| F1 | slow trend on each of the sixteen funds | 2026-12-23 | 5 | -0.7% | -1.6% | +0.5% | +0.94 | 0 | -1.0% | DBC 7%, EEM 6%, EFA 6%, HYG 5%, IWM 6%, QQQ 7%, SPY 6%, USO 6%, UUP 7%, VNQ 6% |
+| F2 | constant mix: a third each in stocks, bonds and gold | 2026-12-23 | 5 | -1.4% | -1.4% | +0.0% | +0.07 | 0 | -1.7% | GLD 27%, IEF 37%, SPY 36% |
+| F3 | the same mix, each third held only while its trend is up | 2026-12-23 | 5 | -0.4% | -1.4% | +0.6% | +1.29 | 0 | -0.7% | SPY 32% |
+| F4 | yardstick: the S&P 500 fund, bought once and held | 2026-12-23 | 5 | -1.5% | -1.5% | -0.0% | -0.99 | 0 | -2.3% | SPY 100% |
+| F5 | yardstick: 60% stocks and 40% Treasuries, set back by the band | 2026-12-23 | 5 | -1.4% | -1.5% | +0.1% | +0.18 | 0 | -1.9% | IEF 39%, SPY 61% |
 
 ## On history before that
 
@@ -44,20 +44,20 @@ F5 by year, the idea then its basket: 2008 -16% -14%; 2009 +14% +9%; 2010 +13% +
 
 | fund | what it holds | first bar | last bar | days | days with no bar |
 |---|---|---|---|---|---|
-| SPY | US large companies (S&P 500) | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| QQQ | US technology heavy (Nasdaq 100) | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| IWM | US small companies (Russell 2000) | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| EFA | Developed markets outside North America | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| EEM | Emerging markets | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| VNQ | US listed property | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| TLT | US Treasuries, 20 years and longer | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| IEF | US Treasuries, 7 to 10 years | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| LQD | US company bonds, investment grade | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| HYG | US company bonds, high yield | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| TIP | US Treasuries linked to inflation | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| GLD | Gold | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| SLV | Silver | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| DBC | A basket of commodities | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| USO | Crude oil | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| UUP | The US dollar against other currencies | 2007-06-01 | 2026-12-30 | 4927 | 0 |
-| BIL | cash: Treasury bills | 2007-06-01 | 2026-12-30 | 4927 | 0 |
+| SPY | US large companies (S&P 500) | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| QQQ | US technology heavy (Nasdaq 100) | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| IWM | US small companies (Russell 2000) | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| EFA | Developed markets outside North America | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| EEM | Emerging markets | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| VNQ | US listed property | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| TLT | US Treasuries, 20 years and longer | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| IEF | US Treasuries, 7 to 10 years | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| LQD | US company bonds, investment grade | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| HYG | US company bonds, high yield | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| TIP | US Treasuries linked to inflation | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| GLD | Gold | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| SLV | Silver | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| DBC | A basket of commodities | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| USO | Crude oil | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| UUP | The US dollar against other currencies | 2007-06-01 | 2026-12-31 | 4928 | 0 |
+| BIL | cash: Treasury bills | 2007-06-01 | 2026-12-31 | 4928 | 0 |
