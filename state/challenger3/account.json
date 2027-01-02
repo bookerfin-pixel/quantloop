@@ -1,18 +1,18 @@
 {
   "cash": 10000.0,
   "created_at": 1796429450,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "day_open_equity": 10000.0,
-  "equity_rows": 672,
+  "equity_rows": 673,
   "fees_paid": 0.0,
   "fills_day": {
     "counts": {},
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   },
   "halted_day": null,
   "initial_cash": 10000.0,
-  "last_bar": 1798840800,
-  "last_run_ts": 1798845057,
+  "last_bar": 1798844400,
+  "last_run_ts": 1798848643,
   "marks": {},
   "n_trades": 0,
   "name": "challenger3",

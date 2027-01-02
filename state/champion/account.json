@@ -1,18 +1,18 @@
 {
   "cash": 6362.310269059761,
   "created_at": 1789530957,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "day_open_equity": 6362.310269059761,
-  "equity_rows": 2563,
+  "equity_rows": 2564,
   "fees_paid": 809.7776819680676,
   "fills_day": {
     "counts": {},
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   },
   "halted_day": "2026-11-05",
   "initial_cash": 10000.0,
-  "last_bar": 1798840800,
-  "last_run_ts": 1798845057,
+  "last_bar": 1798844400,
+  "last_run_ts": 1798848643,
   "marks": {},
   "n_trades": 602,
   "name": "champion",
