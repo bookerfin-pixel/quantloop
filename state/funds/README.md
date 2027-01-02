@@ -1,6 +1,6 @@
 # The funds lane
 
-Read on 2027-01-01T09:55Z, on daily bars to 2026-12-31. Research only: no account trades on this, no rule leans on it and nothing is promoted from here (bot/funds.py says how each figure is made). Prices are adjusted for splits and dividends, a decision taken on a close is filled at the next open, every fill pays 5 bps of what is traded, and idle cash earns the return of BIL, a Treasury bill fund. The prices themselves are not kept here: the source's terms forbid passing them on.
+Read on 2027-01-02T09:20Z, on daily bars to 2026-12-31. Research only: no account trades on this, no rule leans on it and nothing is promoted from here (bot/funds.py says how each figure is made). Prices are adjusted for splits and dividends, a decision taken on a close is filled at the next open, every fill pays 5 bps of what is traded, and idle cash earns the return of BIL, a Treasury bill fund. The prices themselves are not kept here: the source's terms forbid passing them on.
 
 ## On paper since first seen
 
