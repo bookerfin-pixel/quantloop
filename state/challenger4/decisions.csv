@@ -19299,3 +19299,13 @@ ts,account,pair,price,signal_weight,target_weight,current_weight,action,reason,h
 1798855842,challenger4,DOGE,0.04391,0.25,0.25,0.2419,hold,"hold: weight change +0.008 below threshold 0.05 | stay long: ratio to BTC z -2.35 vs 720h mean (entry -2.0, exit -0.25); vol 55% -> weight 0.25",1.606
 1798855842,challenger4,DOT,0.50785,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.25 not below -2.0,0.985
 1798855842,challenger4,LTC,38.875,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.13 not below -2.0,1.286
+1798859442,challenger4,BTC,47312.85,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: BTC is the yardstick and is not held,0.011
+1798859442,challenger4,ETH,1547.08,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z +1.14 not below -2.0,1.228
+1798859442,challenger4,SOL,57.975,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.64 not below -2.0,0.862
+1798859442,challenger4,ADA,0.121008,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.09 not below -2.0,2.768
+1798859442,challenger4,AVAX,5.3355,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.53 not below -2.0,2.811
+1798859442,challenger4,LINK,7.198645,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.03 not below -2.0,3.174
+1798859442,challenger4,XRP,0.723025,0.25,0.25,0.2442,hold,"hold: weight change +0.006 below threshold 0.05 | stay long: ratio to BTC z -2.08 vs 720h mean (entry -2.0, exit -0.25); vol 43% -> weight 0.25",0.069
+1798859442,challenger4,DOGE,0.04393,0.25,0.25,0.242,hold,"hold: weight change +0.008 below threshold 0.05 | stay long: ratio to BTC z -2.31 vs 720h mean (entry -2.0, exit -0.25); vol 55% -> weight 0.25",0.239
+1798859442,challenger4,DOT,0.50505,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -1.35 not below -2.0,0.99
+1798859442,challenger4,LTC,38.7,0.0,0.0,0.0,hold,hold: weight change +0.000 below threshold 0.05 | flat: ratio to BTC z -0.19 not below -2.0,2.584
